@@ -1,0 +1,9 @@
+record-ways | records | 172 | 172 | agrees
+record-ways | returned at the qutrits, at the qubits, at both | (45, 51, 3) | (45, 51, 3) | agrees
+record-ways | 1/alpha(0) from these operators | 137.0359991896 | 137.036 | agrees, not found in the passage
+record-ways | the weights are the root of (P + 2A)(P + B) | 0 | 2.664535e-15 | agrees, not found in the passage
+order-shows | the difference is found | 1 | 1 | agrees
+order-shows | the sum is found | 0 | 0 | agrees
+one-map | told apart, the overlap less (root 3/2) cos[(a - b)t/2] | 0 | 1.110223e-16 | agrees, not found in the passage
+one-map | not told apart, the overlap | 0.8660 | 0.8660254 | agrees, not found in the passage
+8 numbers: 4 agree, 0 with another number of the passage, 4 not found there, 0 not printed there, 0 differ

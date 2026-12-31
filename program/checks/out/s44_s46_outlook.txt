@@ -1,0 +1,84 @@
+near-programs | M_W of minimal SU(5), % high | 5 | 4.974204 | agrees
+near-programs | M_Z, % high | 4 | 4.081792 | agrees
+near-programs | the top in 2018, % high, from | 3 | 3.272221 | agrees
+near-programs | to | 6 | 5.592945 | agrees
+near-programs | alpha_s of supersymmetric unification, sigma | 3.1 | 3.081633 | agrees, not found in the passage
+near-programs | pull of ainv | 0.6 | 0.598388 | agrees
+near-programs | pull of mu | 0.5 | 0.4804555 | agrees
+near-programs | pull of mp | 0.4 | 0.410217 | agrees
+near-programs | the rotation, from | 2.7 | 2.739726 | agrees
+near-programs | to | 4.9 | 4.859649 | agrees
+near-programs | the sum of the masses (meV) | 59.3 | 59.33906 | agrees
+near-programs | m_bb (meV) | 2.57 | 2.567009 | agrees
+near-programs | delta | 264 | 264.4869 | agrees
+tab_problems | the muon's moment with our proton | 13 | 13 | agrees
+tab_problems | with a measured hadron | 2.7 | 2.655172 | agrees
+tab_problems | the two exponents alike within, % | 7 | 6.6956 | agrees
+L sec:predictions | 1/alpha(0) | 137.035999189566 | 137.036 | agrees
+L sec:predictions | m_p/m_e | 1836.152673436940 | 1836.153 | agrees
+L sec:predictions | m_mu/m_e | 206.7682849 | 206.7683 | agrees
+L sec:predictions | G (1e-11 SI) | 6.674339121 | 6.674339 | agrees
+L sec:predictions | the electron's magnetic moment (1e-3) | 1.15965218034 | 1.159652 | agrees
+L sec:predictions | 1/alpha from the measured moment, tenth order as in 2018 | 137.035999166 | 137.036 | agrees, not found in the passage
+L sec:predictions | as since computed | 137.0359991595 | 137.036 | agrees, not found in the passage
+muon-remainders | the measured moment beside the theory at the alpha of ours, A5 = 6.737, errors | 1.5 | 1.505985 | agrees
+muon-remainders | the measured moment beside the theory at the alpha of ours, A5 = 5.88, errors | 1.9 | 1.951759 | agrees
+muon-remainders | the measured moment beside the theory at the alpha of rubidium, A5 = 6.737, errors | 2.6 | 2.574144 | agrees
+muon-remainders | the measured moment beside the theory at the alpha of rubidium, A5 = 5.88, errors | 3.0 | 3.019918 | agrees
+muon-remainders | the measured moment beside the theory at the alpha of cesium, A5 = 6.737, errors | 7.8 | 7.825453 | agrees
+muon-remainders | the measured moment beside the theory at the alpha of cesium, A5 = 5.88, errors | 7.4 | 7.379679 | agrees
+lean-results | solutions of the contact condition, ranks from one | 19 | 19 | agrees
+lean-results | with the theory's ranks | 11 | 11 | agrees
+lean-results | ordered fillings of the core | 3375 | 3375 | agrees
+lean-results | fillings of the core | 27 | 27 | agrees
+lean-results | interpretations | 125 | 125 | agrees
+lean-results | the proton's bare count, parts per million | 18.3 to 18.5 | 18.39845 | agrees
+lean-results | the muon's, % | 0.087 to 0.088 | 0.08767896 | agrees
+lean-results | v by the unit 36^3 - 16, % | 0.56 to 0.57 | 0.5691494 | agrees
+lean-results | v by the unit 36^3 - 3, % | 0.62 to 0.63 | 0.6252206 | agrees
+lean-results | v by the unit 36^3 - 11, % | 0.59 to 0.60 | 0.5907134 | agrees
+lean-results | 1/alpha against CODATA, errors | 0.5 to 0.7 | 0.598388 | agrees
+lean-results | m_p/m_e against CODATA, errors | 0.3 to 0.4 | 0.3418634 | agrees
+lean-results | 1/alpha, its last digits (1e-12) | 565 to 575 | 566.1605 | agrees
+lean-results | m_p/m_e, its last digits (1e-10) | 4365 to 4375 | 4369.397 | agrees
+lean-results | the quarks' ratios with the weight g of a step | 19.80 | 19.80294 | agrees
+lean-results | the quarks' ratios with the weight g of a step | 54.04 | 54.03671 | agrees
+lean-results | the quarks' ratios with the weight g of a step | 11.78 | 11.7841 | agrees
+lean-results | the quarks' ratios with the weight g of a step | 0.456 | 0.4557099 | agrees
+lean-results | with g = 1, where m_s/m_d is 19.91 | 11.78 | 11.78435 | agrees | one step's weight of 1.0021
+lean-results | m1 m2 m3 over kappa^2 (9/8) | 9 | 9 | agrees | 9/8
+lean-results | m_beta^2 over m_bb^2 (230/19) | 230 | 230 | agrees
+lean-results | sum rule without the closed state | 0.318 | 0.3174993 | agrees | |U_e1|^2 = 2/3
+lean-results | label triples of a ring | 729 | 729 | agrees
+lean-results | trivial ones | 81 | 81 | agrees
+lean-results | the others | 648 | 648 | agrees
+lean-results | G Lambda (1e-122) | 2.840139 | 2.840139 | agrees
+lean-results | bits of the horizon | 407.534 | 407.5345 | agrees
+lean-results | m_X (1e12 GeV) | 9.822 | 9.822117 | agrees
+lean-limits | the readout's dimension | 31104 | 31104 | agrees
+lean-results | the records' ways | 319 | 319 | agrees, not found in the passage
+lean-results | the nucleon's | 2871 | 2871 | agrees
+lean-results | the register | 46656 | 46656 | agrees
+sec:s-scripts | m_H with the direct top, errors | 34 | 33.82745 | agrees
+sec:s-scripts | the same, % | 1.8 | 1.847061 | agrees
+sec:s-scripts | its uncertainty then, % | 1.0 | 0.9163113 | agrees | by 0.59 GeV of the top
+sec:s-scripts | the direct mass above ours (GeV) | 1.07 | 1.067494 | agrees
+sec:s-scripts | the same, % | 0.62 | 0.6184999 | agrees
+sec:s-scripts | values that move with higher orders only: 60 less 33 and 14 | 13 | 13 | agrees
+sec:s-scripts | f_pi over m_N | 0.138 | 0.137991 | agrees
+sec:s-scripts | the measured | 0.139 | 0.1389472 | agrees
+sec:s-scripts | the bit scale by light (1e18 GeV) | 7.33 | 7.332171 | agrees
+sec:s-scripts | by lattice QCD | 7.11 | 7.108347 | agrees
+L sec:comparison | values that experiment tests | 27 | 27 | agrees
+L sec:comparison | the spread of chi-squared | 7 | 7.348469 | agrees
+L sec:comparison | within 1 | 19 | 19 | agrees
+L sec:comparison | their share | 70% | 0.7037037 | agrees
+L sec:comparison | within 2 | 26 | 26 | agrees
+L sec:comparison | their share | 96% | 0.962963 | agrees
+L sec:comparison | values that experiment tests | 53 | 53 | agrees
+L sec:comparison | the spread of chi-squared | 10 | 10.29563 | agrees
+L sec:comparison | within 1 | 40 | 40 | agrees
+L sec:comparison | their share | 75% | 0.754717 | agrees
+L sec:comparison | within 2 | 51 | 51 | agrees
+L sec:comparison | their share | 96% | 0.9622642 | agrees
+83 numbers: 79 agree, 0 with another number of the passage, 4 not found there, 0 not printed there, 0 differ

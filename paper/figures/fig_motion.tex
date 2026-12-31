@@ -1,0 +1,44 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  qb/.style={draw, circle, line width=0.8pt, fill=white, inner sep=0pt, minimum size=4mm, font=\footnotesize}, dk/.style={qb, fill=black, text=white},
+  k/.style={line width=1.3pt}, halo/.style={line width=16pt, black!22, line cap=round}, oval/.style={densely dashed, line width=0.7pt, rounded corners=8.5pt},
+  vel/.style={-{Stealth[length=6pt]}, line width=1.6pt, ctTick}, ax/.style={-{Stealth[length=5pt]}, line width=0.8pt}, vec/.style={-{Stealth[length=5.5pt]}, line width=1.2pt, ctTick},
+  card/.style={rounded corners=5pt}, hd/.style={font=\small, anchor=base west, inner sep=0pt}, lb/.style={font=\footnotesize, inner sep=0pt}, ln/.style={lb, anchor=base west}]
+\fill[card, ctTick!12] (0,0) rectangle (4.225,-6.2); \fill[card, ctTick!12] (4.375,0) rectangle (8.6,-6.2);
+\begin{scope}[shift={(0.5,-1.15)}]
+\draw[oval] (0.95,0.31) rectangle (2.27,-0.31);
+\draw[k] (0,0) -- (1.26,0) (1.96,0) -- (3.22,0);
+\node[dk] at (0,0) {$a$}; \node[qb] at (1.26,0) {$b$}; \node[dk] at (1.96,0) {$c$}; \node[qb] at (3.22,0) {$d$};
+\draw[vel] (0,0.43) -- (0.72,0.43); \node[lb, anchor=south] at (0.32,0.53) {$\vec u$};
+\draw[vel] (1.96,0.43) -- (2.42,0.43); \node[lb, anchor=south] at (2.14,0.53) {$\vec v_{k}$};
+\node[lb, anchor=north] at (0.6,-0.12) {$A$}; \node[lb, anchor=north] at (2.62,-0.12) {$B$};
+\draw[ax] (1.61,-0.45) -- (1.61,-1.05);
+\end{scope}
+\begin{scope}[shift={(0.5,-3.08)}]
+\draw[halo] (1.26,0) -- (1.96,0);
+\draw[k] (1.26,0) -- (1.96,0) (0,0) .. controls (0.6,-0.95) and (2.62,-0.95) .. (3.22,0);
+\node[dk] at (0,0) {$a$}; \node[qb] at (1.26,0) {$b$}; \node[qb] at (1.96,0) {$c$}; \node[qb] at (3.22,0) {$d$};
+\draw[vel] (0,0.43) -- (0.96,0.43); \node[lb, anchor=south] at (0.42,0.53) {$\vec u\oplus\vec v_{k}$};
+\node[lb, anchor=south] at (1.61,0.36) {$W_{k}$}; \node[lb, anchor=north] at (1.61,-0.80) {$AW_{k}B$};
+\end{scope}
+\node[hd] at (0.2,-4.63) {(a)~\textbf{Velocities}};
+\node[ln] at (0.2,-5.08) {A swap adds the motions}; \node[ln] at (0.2,-5.46) {of two pairs, as relativity}; \node[ln] at (0.2,-5.84) {adds two velocities.};
+\begin{scope}[shift={(4.95,-3.85)}, x=1.28cm, y=1.28cm]
+\fill[ctLight!22] (0,0) -- (0,2.45) -- (2.45,2.45) -- cycle;
+\draw[ctLight, line width=1.4pt] (0,0) -- (2.45,2.45);
+\draw[ax] (0,0) -- (2.75,0); \node[lb, anchor=south east] at (2.75,0.10) {$|\vec p|$};
+\draw[ax] (0,0) -- (0,2.75); \node[lb, anchor=west] at (0.09,2.68) {$E$};
+\draw[line width=1.1pt] plot[domain=0:1.32, samples=40, variable=\t] ({sinh(\t)},{cosh(\t)});
+\draw[black!50, line width=0.7pt, densely dashed] (0.75,1.25) -- (1.1667,2.3333) -- (0.4167,1.0833);
+\draw[vec] (0,0) -- (0.75,1.25); \draw[vec] (0,0) -- (0.4167,1.0833);
+\fill (1.1667,2.3333) circle (2.4pt); \node[lb, anchor=south] at (1.25,2.50) {$P_{1}+P_{2}$};
+\filldraw[fill=white, line width=0.9pt] (1.3333,1.6667) circle (2.4pt); \node[lb, anchor=north west] at (1.42,1.40) {$\vec u\oplus\vec v_{k}$};
+\node[lb, font=\scriptsize, anchor=west] at (0.795,1.115) {$P_{1}$}; \node[lb, font=\scriptsize, anchor=south east] at (0.38,1.14) {$P_{2}$};
+\end{scope}
+\node[hd] at (4.575,-4.63) {(b)~\textbf{Energy, momentum}};
+\node[ln] at (4.575,-5.08) {In a row (circle), the mass}; \node[ln] at (4.575,-5.46) {stays one. Side by side (dot),}; \node[ln] at (4.575,-5.84) {energy and momentum add.};
+\end{tikzpicture}
+\caption{\label{fig:motion}Motion in pairs (Sec.~\ref{sec:motion}). (a)~Two pairs whose ends $a$ and $c$ (black) are seen in motion, through the filters $A$ and $B$. A swap (dashed outline) with outcome $W_{k}$ (shaded) leaves $a$ and $d$ in one pair. (b)~The same two motions as energy and momentum, for two bodies of mass one (curve), in a row and side by side, with the light cone (amber) (Sec.~\ref{p:reading-motion}).}
+\end{figure}

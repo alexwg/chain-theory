@@ -1,0 +1,41 @@
+\begin{figure}[t]
+\definecolor{ctColor}{HTML}{D55E00}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  q/.style={draw, circle, line width=0.8pt, fill=white, inner sep=0pt, minimum size=5mm, font=\footnotesize},
+  k/.style={line width=1.4pt}, halo/.style={line width=19pt, black!18, line cap=round},
+  ln/.style={font=\footnotesize, inner sep=0pt, align=left}]
+\node[font=\small, anchor=base west, inner sep=0pt] at (0,-0.05) {(a)};
+\begin{scope}[shift={(0.95,0)}]
+\draw[densely dashed, line width=0.7pt, rounded corners=10.5pt] (0.83,0.38) rectangle (1.57,-1.48);
+\draw[k] (0,0) -- (1.2,0) (0,-1.1) -- (1.2,-1.1);
+\node[q] at (0,0) {$a$}; \node[q] at (1.2,0) {$b$}; \node[q] at (1.2,-1.1) {$c$}; \node[q] at (0,-1.1) {$d$};
+\draw[-{Stealth[length=5.5pt]}, line width=0.9pt] (1.80,-0.55) -- node[above, font=\footnotesize, inner sep=2.5pt] {swap} (2.58,-0.55);
+\begin{scope}[shift={(3.05,0)}]
+\draw[halo] (1.2,0) -- (1.2,-1.1);
+\draw[k] (0,0) -- (0,-1.1) (1.2,0) -- (1.2,-1.1);
+\node[q] at (0,0) {$a$}; \node[q] at (1.2,0) {$b$}; \node[q] at (1.2,-1.1) {$c$}; \node[q] at (0,-1.1) {$d$};
+\node[ln, anchor=north west] at (1.82,0.33) {$(b,c)$ is found\\and holds the\\outcome};
+\node[ln, anchor=south west] at (1.82,-1.42) {$(a,d)$ is left\\as another};
+\end{scope}
+\end{scope}
+\node[font=\small, anchor=base west, inner sep=0pt] at (0,-2.35) {(b)};
+\node[ln, anchor=base] at (4.95,-2.35) {phases that step by};
+\foreach \k/\t in {0/0,1/$\tfrac{1}{3}$ turn,2/$\tfrac{2}{3}$ turn} \node[ln, anchor=base] at (2.65+\k*2.3,-2.82) {\t};
+\node[ln, anchor=west] at (0,-3.55) {shift by 0}; \node[ln, anchor=west] at (0,-4.85) {shift by 1}; \node[ln, anchor=west] at (0,-6.15) {shift by 2};
+\begin{scope}[shift={(2.05,-3.2)}]
+\foreach \x in {0,1,2} \foreach \k in {0,1,2} {
+  \begin{scope}[shift={(\k*2.3,-\x*1.3)}]
+  \fill[black!7, rounded corners=4pt] (-0.42,0.22) rectangle (1.62,-0.92);
+  \node[font=\footnotesize, inner sep=0pt] at (-0.24,-0.35) {$b$}; \node[font=\footnotesize, inner sep=0pt] at (1.44,-0.35) {$c$};
+  \foreach \j in {0,1,2} {
+    \pgfmathtruncatemacro{\t}{mod(\j+\x,3)}\pgfmathsetmacro{\ph}{90-120*\j*\k}
+    \draw[ctColor, line width=1.3pt] (0,-\j*0.35) -- (1.0,-\t*0.35);
+    \fill (0,-\j*0.35) circle (1.7pt);
+    \draw[line width=0.6pt, fill=white] (1.13,-\t*0.35) circle (0.145);
+    \draw[line width=0.9pt] (1.13,-\t*0.35) -- ++(\ph:0.135);}
+  \end{scope}}
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:act}A swap and its outcomes. (a)~The links $(a,b)$ and $(c,d)$ become the pairs $(b,c)$ and $(a,d)$. (b)~The outcomes for two $(3,3)$ links, nine ways to align the three directions of $b$ (dots) with those of $c$ (dials, which show the phases). Each has the chance $\tfrac{1}{9}$ and leaves two full pairs (Secs.~\ref{p:act-complete-measurement} and~\ref{sec:s-lean}).}
+\end{figure}

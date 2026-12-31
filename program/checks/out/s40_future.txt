@@ -1,0 +1,59 @@
+end-state | the final rate | 55.7 | 55.68494 | agrees
+end-state | 1/H (Gyr) | 17.6 | 17.55937 | agrees
+end-state | its temperature (K) | 2.19e-30 | 2.193816e-30 | agrees
+end-state | its entropy | 3.32e122 | 3.318422e+122 | agrees
+end-state | the event horizon (Gly) | 16.7 | 16.70669 | agrees
+end-state | a source there is seen at | 1.87 | 1.870839 | agrees
+end-state | light as cold as the end (years) | 1.2e12 | 1.216769e+12 | agrees
+end-state | the largest black hole that evaporates (suns) | 2.8e22 | 2.81257e+22 | agrees, not found in the passage
+end-state | a black hole's life by photons (years) | 1.3e67 | 1.288209e+67 | agrees | Page's rate for photons, 3.371e-5
+last-told | the event horizon's share today | 0.905 | 0.9052385 | agrees
+last-told | bits left | 4.5e121 | 4.536678e+121 | agrees
+last-told | left at 32 billion years | 2e120 | 2.020112e+120 | agrees
+last-told | surprisal still to cross, over what is left, % more | 1 | 1.103435 | agrees
+everpresent | spread of the growth at the end of inflation | 4e-11 | 4.143493e-11 | agrees
+everpresent | at the final horizon | 2e-92 | 1.839598e-92 | agrees
+everpresent | 1/sqrt(V) today, Planck units | 1.5e-122 | 1.530699e-122 | agrees
+everpresent | Lambda | 2.8e-122 | 2.840139e-122 | agrees
+no-recurrence | nats that a kilogram takes | 3.0e69 | 2.967276e+69 | agrees
+matter-ends | pairs that a kilogram takes | 4.3e69 | 4.280874e+69 | agrees
+no-recurrence | the patch's heat (eV) | 2e-36 | 2.100538e-36 | agrees
+no-recurrence | below a kilogram | 1e71 | 2.670548e+71 | agrees | order of magnitude
+condensation-ends | mu (M_P) | 0.0206 | 0.02056086 | agrees | reduced Planck masses
+condensation-ends | spread over roll at the pivot | 4.6e-5 | 4.580987e-05 | agrees
+condensation-ends | the field there (M_P) | 0.65 | 0.6511386 | agrees
+condensation-ends | where the expansion stops accelerating | 9.5e-8 | 9.545205e-08 | agrees
+condensation-ends | the field there | 0.033 | 0.03340156 | agrees
+condensation-ends | eternal from (M_P) | 13.5 | 13.51404 | agrees
+condensation-ends | one from | 18.2 | 18.21701 | agrees
+condensation-ends | e-folds before the end | 9.9e6 | 9862074 | agrees
+condensation-ends | and | 3.3e7 | 3.256385e+07 | agrees
+condensation-ends | the same in bit scales | 4.5 | 4.48857 | agrees
+condensation-ends | nats that the horizon gains in an e-fold there | 12 | 12 | agrees
+condensation-ends | nats from the start back to there | 1.4e9 | 1.425378e+09 | agrees
+condensation-ends | half of it | 7e8 | 7.126888e+08 | agrees
+condensation-ends | a fall over one e-fold at the pivot, standard deviations | 2e4 | 21829.36 | agrees
+vacuum-late | exponent at 2e-4 | 1.3e5 | 131594.7 | agrees
+vacuum-late | exponent of Hawking and Moss, at most | 3.3e122 | 3.318422e+122 | agrees
+vacuum-late | at 1.1e-3 | 2.4e4 | 23926.31 | agrees
+vacuum-late | four-volume of our past light cone | 0.12 | 0.1228797 | agrees | in 1/H0^4
+vacuum-late | ln10 of a bubble's chance (below -10000) | 10000 | 10181.16 | agrees | -10^4: with the exponent at 1.1e-3
+matter-ends | the factor of the weak force at M_Z | 1e-161 | 3.596305e-162 | agrees | log10 = -161.4
+matter-ends | the vertex | 1e54 | 1.305987e+54 | agrees
+matter-ends | free from a deuteron (MeV) | 936 | 936.048 | agrees | less the antileptons
+matter-ends | neutrinos in the event horizon | 6e87 | 5.557363e+87 | agrees
+matter-ends | baryons | 4e78 | 4.180623e+78 | agrees
+matter-ends | relics | 2e66 | 2.123375e+66 | agrees
+matter-ends | the matter that thins holds back as many as the group (Gyr) | 144 | 143.5719 | agrees | by the Hubble horizon
+matter-ends | the Hubble horizon's share at 14 Gyr, % | 68 | 68.46639 | agrees
+matter-ends | the Hubble horizon's share at 20 Gyr, % | 88 | 87.70386 | agrees
+matter-ends | the Hubble horizon's share at 30 Gyr, % | 98 | 97.65254 | agrees
+matter-ends | the Hubble horizon's share at 50 Gyr, % | 99.9 | 99.92215 | agrees
+future-tests | velocity drift at z = 0.5 (cm/s a decade) | +2.4 | 2.440789 | agrees
+future-tests | velocity drift at z = 1 (cm/s a decade) | +2.2 | 2.154403 | agrees
+future-tests | velocity drift at z = 2 (cm/s a decade) | -0.2 | -0.2326224 | agrees
+future-tests | velocity drift at z = 3 (cm/s a decade) | -2.9 | -2.939547 | agrees
+future-tests | velocity drift at z = 4 (cm/s a decade) | -5.5 | -5.513312 | agrees
+future-tests | velocity drift at z = 5 (cm/s a decade) | -7.9 | -7.909147 | agrees
+future-tests | the drift changes sign at | 1.91 | 1.913705 | agrees
+58 numbers: 57 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

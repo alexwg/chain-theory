@@ -1,0 +1,39 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctColor}{HTML}{D55E00}
+\begin{tikzpicture}[every node/.style={font=\footnotesize},
+  q/.style={draw, circle, line width=0.7pt, fill=white, minimum size=5.6mm, inner sep=0pt},
+  aq/.style={q, fill=black!18}, site/.style={q, minimum size=4.4mm, font=\scriptsize},
+  str/.style={ctColor, line width=1.7pt, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\pgftransformxshift{3pt}\arrow{Stealth[length=6pt, width=6pt]}}}},
+  glu/.style={ctColor, line width=1.7pt}, hal/.style={ctColor!14, line width=9.2mm, line cap=round, line join=round},
+  lab/.style={align=center, anchor=base}, pan/.style={anchor=base west},
+  swp/.style={-{Stealth[length=5pt, width=4.6pt]}, line width=0.8pt}]
+\newcommand{\sing}[2]{\begin{scope}[on background layer]\draw[hal] (#1.center) -- (#2.center);\end{scope}}
+\newcommand{\bary}[3]{\begin{scope}[on background layer]\filldraw[hal, fill=ctColor!14] (#1.center) -- (#2.center) -- (#3.center) -- cycle;\end{scope}}
+\node[pan] at (0,1.25) {(a)};
+\node[site] (aJ) at (1.7,0) {3}; \foreach \k/\a in {1/90,2/210,3/330} {\node[q] (a\k) at ($(aJ)+(\a:0.98)$) {$q$}; \draw[str] (a\k) -- (aJ);} \bary{a1}{a2}{a3} \node[lab] at (1.7,-1.4) {baryon};
+\node[pan] at (3.5,1.25) {(b)};
+\node[q] (b1) at (4.6,0.95) {$q$}; \node[aq] (b2) at (5.9,0.95) {$\bar q$}; \draw[str] (b1) -- (b2); \sing{b1}{b2} \node[anchor=base west] at (6.5,0.87) {meson};
+\node[pan] at (3.5,-0.19) {(c)};
+\node[q] (c1) at (4.6,-0.49) {$q$}; \node[site] (g1) at (5.5,-0.49) {3}; \node[site] (g2) at (6.1,-0.49) {3}; \node[site] (g3) at (6.95,-0.49) {3}; \node[site] (g4) at (7.55,-0.49) {3};
+\draw[str] (c1) -- (g1); \draw[glu] (g1) -- (g2); \draw[str] (g2) -- (g3); \draw[glu] (g3) -- (g4); \draw[str] (g4) -- (8.45,-0.49); \sing{c1}{g4}
+\node[lab] at (4.6,-1.4) {quark}; \node[lab] at (5.8,-1.4) {gluon}; \node[lab] at (7.2,-1.4) {gluon}; \node[lab] at (8.2,-1.4) {open};
+\begin{scope}[shift={(0,-2.6)}]
+\node[pan] at (0,0.3) {(d)};
+\node[q] (d1) at (1.25,0) {$Q$}; \node[aq] (d2) at (2.5,0) {$\bar Q$}; \node[aq] (d3) at (1.25,-1.2) {$\bar q$}; \node[q] (d4) at (2.5,-1.2) {$q$};
+\draw[str] (d1) -- (d2); \draw[str] (d4) -- (d3); \sing{d1}{d2} \sing{d3}{d4} \node[lab] at (1.875,-2.05) {meson, light pair};
+\draw[swp] (3.5,-0.6) -- node[above] {color swap} (4.95,-0.6);
+\node[q] (e1) at (6.65,0) {$Q$}; \node[aq] (e2) at (7.9,0) {$\bar Q$}; \node[aq] (e3) at (6.65,-1.2) {$\bar q$}; \node[q] (e4) at (7.9,-1.2) {$q$};
+\draw[str] (e1) -- (e3); \draw[str] (e4) -- (e2); \sing{e1}{e3} \sing{e2}{e4} \node[lab] at (7.275,-2.05) {two mesons};
+\end{scope}
+\begin{scope}[shift={(0,-6.55)}]
+\node[pan] at (0,1.2) {(e)};
+\node[site] (fJ) at (1.65,0) {3}; \node[q] (f1) at (0.6,0) {$d$}; \node[q] (f2) at (1.65,1.05) {$u$}; \node[q] (f3) at (2.85,0) {$u$}; \foreach \k in {1,2,3} \draw[str] (f\k) -- (fJ); \bary{f1}{f2}{f3}
+\node[q] (f4) at (1.65,-1.2) {$d$}; \node[aq] (f5) at (2.85,-1.2) {$\bar d$}; \draw[str] (f4) -- (f5); \sing{f4}{f5} \node[lab] at (1.875,-2.05) {proton, light pair};
+\draw[swp] (3.5,-0.6) -- node[above] {color swap} (4.95,-0.6);
+\node[site] (hJ) at (6.7,0) {3}; \node[q] (h1) at (5.65,0) {$d$}; \node[q] (h2) at (6.7,1.05) {$u$}; \node[q] (h4) at (6.7,-1.2) {$d$}; \foreach \k in {1,2,4} \draw[str] (h\k) -- (hJ); \bary{h1}{h2}{h4}
+\node[q] (h3) at (7.9,0) {$u$}; \node[aq] (h5) at (7.9,-1.2) {$\bar d$}; \draw[str] (h3) -- (h5); \sing{h3}{h5} \node[lab] at (6.55,-2.05) {neutron}; \node[lab] at (7.9,-2.05) {$\pi^{+}$};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:stringbreak}How color forms singlets. Each arrow is a string, one $(3,3)$ link from a ket end, as a quark has, to a bra end. (a)~Three meet at one qutrit, the junction. (b)~One ends at an antiquark. (c)~A gluon, itself a $(3,3)$ pair, only passes the string on, so an end stays open. (d),~(e)~In a color swap, two strings trade partners. The proton changes a quark and keeps its junction (Sec.~\ref{p:reading-stringbreak}).}
+\end{figure}

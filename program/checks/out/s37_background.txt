@@ -1,0 +1,58 @@
+joint-test | omega_c by the angle, +- | 0.0002 | 0.0001889464 | agrees
+joint-test | the relic's mass by the angle, % | 0.03 | 0.03325357 | agrees | omega_c goes as m_X^4.75
+joint-test | the angle in errors | -2.8 | -2.75305 | agrees
+joint-test | the same, % | -0.063 | -0.06349164 | agrees
+joint-test | r_d (Mpc) | 147.03 | 147.025 | agrees
+joint-test | S_8 | 0.838 | 0.8379396 | agrees
+joint-test | 100 theta_MC at Planck 2018's best fit | 1.04089 | 1.040895 | agrees
+joint-test | H0 from the joint fit's angle and densities | 67.59 | 67.58544 | agrees
+joint-test | the hydrogen atoms' omega_b | 0.022485 | 0.022485 | agrees
+joint-test | the angle's own value less 0.00009 | 1.04066 | 1.04066 | agrees
+joint-test | error of the angle from f_BL | 0.00015 | 0.0001501083 | agrees
+joint-test | from the sphalerons | 0.00007 | 7.59493e-05 | agrees
+joint-test | from today's temperature | 0.00007 | 7.345415e-05 | agrees
+joint-test | Lambda takes away | 3.9 | 3.947552 | agrees
+joint-test | omega_c adds | 2.0 | 1.977385 | agrees
+joint-test | three neutrinos for one take | 0.5 | 0.4741868 | agrees
+joint-test | to remove it alone: Lambda larger by, % | 0.96 | 0.9616662 | agrees
+relic-not-made | the angle lower by the relics' states of negative energy, in errors | 0.25 | 0.253398 | agrees
+joint-test | omega_c larger by, % | 0.44 | 0.435594 | agrees
+joint-test | omega_b smaller by, % | 1.3 | 1.308823 | agrees
+joint-test | the temperature higher by, % | 0.20 | 0.1979893 | agrees
+joint-test | DESI's chi-squared, ours | 37 | 36.58453 | agrees
+joint-test | with Lambda larger by so much | 30 | 30.13569 | agrees
+joint-test | the Lambda that DESI asks for, % | 6.7 | 6.654884 | agrees
+joint-test | the angle there, in errors | 16 | 16.04406 | agrees
+joint-test | G over the laboratory's by the angle alone, the joint fit | 0.9969 | 0.9969159 | agrees
+joint-test | its error, with ours | 14 | 14.13671 | agrees | in the last digits
+joint-test | G over the laboratory's by the angle alone, Planck 2018 alone | 0.9961 | 0.9961247 | agrees
+joint-test | its error, with ours | 17 | 16.85594 | agrees | in the last digits
+joint-test | the angle's own error in G, % | 0.11 | 0.1122879 | agrees
+joint-test | f_BL's share of it, % | 0.07 | 0.07023062 | agrees
+joint-test | the sphalerons' share moves omega_b by | 0.2 | 0.2255408 | agrees | of Planck 2018's errors, 0.00015 and 0.00031
+joint-test | and the angle by | 0.25 | 0.2449978 | agrees
+joint-test | chi-squared of the five | 13.4 | 13.40928 | agrees
+joint-test | its p | 0.02 | 0.01983083 | agrees
+condensation-end | the angle, 0.000 e-folds to the heat | -3.0 | -3.043434 | agrees
+condensation-end | the chi-squared of the five | 15 | 14.92876 | agrees
+condensation-end | the angle, 0.017 e-folds to the heat | +2.5 | 2.451666 | agrees
+condensation-end | the chi-squared of the five | 37 | 37.36528 | agrees
+condensation-end | the least of it | 10 | 10.27846 | agrees
+closed-read-rules | share of relics by the ratio of the densities, over ours | 0.998 | 0.9983448 | agrees
+closed-read-rules | its error | 0.011 | 0.01117801 | agrees
+joint-test | the angle by itself | 7.6 | 7.579286 | agrees
+joint-test | the other four without it | 2.7 | 2.717435 | agrees
+joint-test | their p | 0.61 | 0.6061671 | agrees
+lists-parts | the constants without the angle | 23.4 | 23.43459 | agrees
+lists-parts | their number | 26 | 26 | agrees
+lists-parts | their p | 0.61 | 0.6082613 | agrees
+joint-test | tau would add | below 0.2 | 0.1794298 | agrees
+joint-test | by Planck 2018 alone | 18.4 | 18.38936 | agrees
+joint-test | its p | 0.002 | 0.002496006 | agrees
+joint-test | lower with the other set of the joint fit by | 0.6 | 0.5634907 | agrees
+joint-test | the later combination, in errors | -3.5 | -3.479676 | agrees
+joint-test | left with an unknown error of 0.21 in each band, sigma | 1.4 | 1.447885 | agrees | by its own estimate; 0.200/0.148 = 1.35
+joint-test | an error that distinguishes zero from 0.200 at 5 sigma | 0.04 | 0.04 | agrees
+joint-test | N_eff in errors | +1.9 | 1.866667 | agrees
+joint-test | the same, % | +7.9 | 7.943262 | agrees
+57 numbers: 57 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

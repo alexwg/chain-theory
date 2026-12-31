@@ -1,0 +1,56 @@
+\begin{figure}[!tb]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctYuk}{HTML}{CC79A7}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\footnotesize, inner sep=0pt},
+  site/.style={draw, circle, line width=0.7pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.6mm}, d4/.style={site, minimum size=5.7mm}, dark/.style={black!35, line width=2.4pt},
+  tick/.style={ctTick, line width=1.1pt}, cutt/.style={ctTick, line width=2.6pt}, body/.style={circle, fill=black, minimum size=4.6mm},
+  dot/.style={circle, fill=black, minimum size=2.2mm}, hz/.style={black!75, line width=0.7pt, dash pattern=on 3.2pt off 2pt},
+  pan/.style={anchor=base west}, lb/.style={anchor=base, align=center}]
+\node[pan] at (0,0) {(a)~\textbf{One closing}};
+\draw[hz] (5.00,-0.18) -- (5.00,-2.38);
+\node[lb, anchor=base east] at (4.84,-0.38) {our side}; \node[lb, anchor=base west] at (5.16,-0.38) {beyond the horizon};
+\node[pan] at (0,-1.00) {before};
+\draw[tick] (1.45,-0.92) -- (3.50,-0.92) (6.50,-0.92) -- (8.45,-0.92);
+\draw[tick, densely dotted] (1.15,-0.92) -- (1.45,-0.92);
+\draw[cutt] (3.50,-0.92) -- (6.50,-0.92);
+\foreach \x in {1.80,2.65,3.50,6.50,7.35,8.20} \node[d2] at (\x,-0.92) {2};
+\node[pan] at (0,-1.90) {after};
+\draw[tick] (1.45,-1.82) -- (8.45,-1.82); \draw[tick, densely dotted] (1.15,-1.82) -- (1.45,-1.82);
+\foreach \y in {-0.92,-1.82} \draw[tick, densely dotted] (8.45,\y) -- (8.60,\y);
+\foreach \x in {1.80,2.65,3.50,6.50,7.35,8.20} \node[d2] at (\x,-1.82) {2};
+\node[body] (B) at (4.25,-1.82) {}; \node[body] at (5.75,-1.82) {};
+\node[lb, anchor=base west] at (5.22,-2.36) {a like body};
+\node[pan] at (0,-2.86) {(b)~\textbf{On our side}};
+\draw[line width=0.5pt, -{Stealth[length=4.5pt, width=4.2pt]}] (B) .. controls (4.05,-2.75) and (3.30,-3.15) .. (2.50,-3.42);
+\draw[line width=2.2pt, -{Stealth[length=7.5pt, width=7.5pt]}] (B) .. controls (4.45,-2.85) and (5.2,-3.10) .. (6.05,-3.42);
+\begin{scope}[shift={(1.65,-4.32)}]
+  \node[d4] (H) at (0,0) {4}; \node[d2] (a) at (-0.55,0.66) {2}; \node[d2] (b) at (0.55,0.66) {2};
+  \node[d2] (c) at (-0.90,0) {2}; \node[d2] (d) at (0.90,0) {2};
+  \draw[dark] (H) -- (a) (H) -- (b) (H) -- (c) (H) -- (d); \draw[tick] (a) -- (b);
+  \draw[tick] (c) -- (-1.55,0) (d) -- (1.55,0);
+\end{scope}
+\node[lb] at (1.65,-4.98) {a \textbf{relic}, once in $7\times10^{12}$};
+\foreach \x in {5.06,5.38,5.70} \node[dot, fill=ctColor!75] at (\x,-3.84) {};
+\node[lb] at (6.50,-3.92) {or}; \node[dot, fill=ctYuk] at (7.50,-3.84) {};
+\node[lb] at (5.38,-4.40) {three quarks}; \node[lb] at (7.50,-4.40) {an antilepton};
+\node[lb] at (6.30,-4.98) {\textbf{matter} otherwise};
+\node[pan] at (0,-5.52) {(c)~\textbf{Twelve in each horizon, all of one sign}};
+\node[pan] at (0,-6.08) {units of $B-L$};
+\foreach \k in {0,...,11} \node[dot] at (2.720+0.2075+0.415*\k,-6.00) {};
+\node[pan] at (0,-6.62) {their kinds};
+\fill[ctColor!60] (2.720,-6.740) rectangle (5.079,-6.360);
+\fill[ctColor!32] (5.079,-6.740) rectangle (7.438,-6.360);
+\fill[ctYuk!85] (7.438,-6.740) rectangle (7.700,-6.360);
+\node[lb] at (3.899,-6.60) {$u_{R}d_{R}d_{R}$}; \node[lb] at (6.258,-6.60) {$QQd_{R}$}; \node[lb, anchor=base west] at (7.780,-6.62) {$\bar{\ell}\bar{\phi}$};
+\node[pan] at (0,-7.16) {after the scattering};
+\fill[ctColor!60] (2.720,-7.280) rectangle (4.969,-6.900);
+\fill[ctColor!32] (4.969,-7.280) rectangle (7.029,-6.900);
+\fill[ctYuk!85] (7.029,-7.280) rectangle (7.082,-6.900);
+\node[lb, anchor=base west] at (7.182,-7.16) {$\valCosNBL{}$};
+\node[pan] at (0,-7.70) {as baryons};
+\fill[black!60] (2.720,-7.820) rectangle (4.172,-7.440);
+\node[lb, anchor=base west] at (4.272,-7.70) {$3.50$, so $\eta=\valCosEta{}\times10^{-10}$};
+\end{tikzpicture}
+\caption{\label{fig:closing}How matter and dark matter form at the end of inflation. (a)~A closing takes one pair that the horizon cuts (thick) and puts a body of spin $\tfrac{1}{2}$ at each of its ends (schematic). (b)~The one on our side is a relic or, nearly always, ordinary matter. (c)~The units of $B-L$ that twelve closings make, by kind, with $27$, $27$, and $3$ equally likely multiplets, and what the scattering and the sphalerons leave of them, to scale (Sec.~\ref{p:scattering-share}).}
+\end{figure}

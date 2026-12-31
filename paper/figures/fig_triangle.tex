@@ -1,0 +1,40 @@
+\begin{figure}[t]
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctWeak}{HTML}{009E73}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm, ax/.style={line width=0.5pt, black!60}, tk/.style={font=\scriptsize, inner sep=0pt}, tx/.style={font=\footnotesize, inner sep=1pt}]
+\path (0,0.1) rectangle (8.6,5.3);
+\begin{scope}\clip (0.95,1.02) rectangle (8.35,5.2);
+\fill[ctColor!20] (1.52,1.02) -- (2.523,3.064) -- (7.27,1.02) -- cycle;
+\fill[ctTick, fill opacity=0.20] (1.52,1.02) -- (4.869,7.053) -- (4.38,7.299) -- cycle;
+\fill[ctWeak, fill opacity=0.24] (7.27,1.02) -- (0.366,3.885) -- (0.414,3.998) -- cycle;
+\end{scope}
+\draw[ax] (0.95,1.02) -- (8.35,1.02);
+\draw[ctColor, line width=1.8pt, line join=round] (1.52,1.02) -- (2.523,3.064) -- (7.27,1.02);
+\draw[black!55, line width=0.5pt, rounded corners=1.5pt] (2.277,2.871) rectangle (2.861,3.224);
+\draw[black!55, line width=0.5pt] (2.861,3.194) -- (4.7,4.87) (2.861,2.901) -- (4.7,2.95);
+\begin{scope}\clip[rounded corners=5pt] (4.7,2.85) rectangle (8.2,4.97);
+\fill[white] (4.7,2.85) rectangle (8.2,4.97); \fill[ctColor!20] (0.188,-8.254) -- (6.207,4.008) -- (34.688,-8.254) -- cycle;
+\fill[ctTick, fill opacity=0.20] (0.188,-8.254) -- (20.283,27.942) -- (17.347,29.423) -- cycle;
+\fill[ctWeak, fill opacity=0.24] (34.688,-8.254) -- (-6.736,8.939) -- (-6.448,9.616) -- cycle;
+\draw[ctColor, line width=1.8pt, line join=round] (0.188,-8.254) -- (6.207,4.008) -- (34.688,-8.254);
+\end{scope}
+\draw[black!55, line width=0.5pt, rounded corners=5pt] (4.7,2.85) rectangle (8.2,4.97);
+\path[fill=ctColor, draw=ctColor!65!black, line width=0.4pt] (6.207,4.008) circle (2.6pt); \path[fill=white, draw=black, line width=1pt] (6.273,3.812) circle (2.4pt);
+\node[tx, anchor=west, text=ctColor!62!black] at (6.367,4.128) {\textbf{ours}};
+\draw[black, line width=0.5pt] (6.343,3.732) -- (6.63,3.27); \node[tx, anchor=base west] at (6.32,3.01) {measured};
+\node[tx] at (2.54,1.27) {$\phi_{3}=\valGammaAngle{}^{\circ}$};
+\node[tx] at (5.49,1.27) {$\phi_{1}=23.3^{\circ}$};
+\node[tx] at (2.923,2.214) {$\phi_{2}=\valAlphaAngle{}^{\circ}$};
+\node[tx, anchor=east, text=ctTick!62!black] at (3.15,4.95) {$\phi_{3}$ measured};
+\node[tx, anchor=south west, text=ctWeak!62!black] at (1.05,3.624) {$\phi_{1}$ measured};
+\draw[ax] (1.52,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (1.52,0.71) {$0$};
+\draw[ax] (4.395,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (4.395,0.71) {$0.5$};
+\draw[ax] (7.27,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (7.27,0.71) {$1$};
+\draw[ax] (0.95,1.02) -- ++(-0.07,0); \node[tk, anchor=east] at (0.83,1.02) {$0$};
+\draw[ax] (0.95,2.17) -- ++(-0.07,0); \node[tk, anchor=east] at (0.83,2.17) {$0.2$};
+\draw[ax] (0.95,3.32) -- ++(-0.07,0); \node[tk, anchor=east] at (0.83,3.32) {$0.4$};
+\draw[ax] (0.95,4.47) -- ++(-0.07,0); \node[tk, anchor=east] at (0.83,4.47) {$0.6$};
+\draw[ax] (0.95,1.02) -- (0.95,5.2); \node[tx, anchor=base] at (4.65,0.3) {$\bar{\rho}$}; \node[tx] at (0.24,3.11) {$\bar{\eta}$};
+\end{tikzpicture}
+\caption{\label{fig:triangle}The unitarity triangle of the quarks in the $(\bar{\rho},\bar{\eta})$ plane. Ours is shaded, and the bands are the measured $1\sigma$ regions of $\phi_{3}$, $\valGammaAngleMeas{}(2.3)^{\circ}$, and $\sin2\phi_{1}$, $\valSinTwoBetaMeas{}(11)$, which cross at the measured apex (circle)~\cite{hflav2026ut,cms2026s2b,belle2026s2b,debruyn2025}. The measured $\phi_{2}$, not drawn, is $(\valAlphaAngleMeas{}^{+11.8}_{-4.7})^{\circ}$~\cite{zlebcik2026,charles2017}, and ours lies $0.6\sexp^{\dagger}$ ($8.6\%$) above it.}
+\end{figure}

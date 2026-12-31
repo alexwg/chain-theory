@@ -1,0 +1,247 @@
+qcd-scales | Lambda3 at 0.1183 | 338.0 | 337.5466 | agrees | the paper gives it at other quark masses
+qcd-scales | Lambda4 | 295.3 | 294.8702 | agrees
+qcd-scales | Lambda5 | 212.5 | 212.1532 | agrees
+qcd-scales | alpha_s from 344.4 MeV | 0.11876 | 0.1187583 | agrees
+qcd-scales | Lambda3 | 350 | 350.2926 | agrees
+qcd-scales | Lambda5 | 222 | 222.1115 | agrees
+qcd-scales | Lambda6 | 95 | 94.80698 | agrees
+qcd-scales | 2 loops, Lambda3 larger by, % | 7.4 | 7.37381 | agrees
+qcd-scales | 3 loops, Lambda3 larger by, % | 1.2 | 1.154677 | agrees
+qcd-scales | 4 loops, Lambda3 larger by, % | 0.3 | 0.2729449 | agrees
+qcd-scales | our own m_c and m_b, MeV | 0.4 | 0.2823073 | agrees
+qcd-scales | d ln Lambda3/d alpha_s | 43.5 | 43.35467 | agrees
+qcd-scales | the error of alpha_s | 0.00006 | 5.644281e-05 | agrees
+qcd-scales | in %, for 0.00006 | 0.3 | 0.261 | agrees
+qcd-scales | Lambda3 over the nucleon | 0.373 | 0.3733379 | agrees
+qcd-scales | our m_s below the lattice's at the nucleon's point, % | 0.3 | 0.2795839 | agrees
+qcd-scales | our m_ud above it, % | 0.1 | 0.1046578 | agrees
+qcd-scales | the nucleon lighter by, % | 0.01 | 0.008022114 | agrees
+qcd-scales | Lambda3 | 350 | 350.2926 | agrees
+qcd-scales | Lambda5 | 222 | 222.1115 | agrees
+qcd-scales | r_0, fm | 0.456 | 0.4557263 | agrees
+qcd-scales | sqrt sigma | 456 | 455.8273 | agrees
+qcd-scales | T_c | 162 | 161.9764 | agrees
+qcd-scales | Lambda3, errors | 1.2 | 1.229255 | agrees
+qcd-scales | Lambda3, % | 3.6 | 3.63685 | agrees
+qcd-scales | Lambda5, errors | 1.2 | 1.138943 | agrees
+qcd-scales | Lambda5, % | 4.4 | 4.277722 | agrees
+qcd-scales | r_0, errors | -4.0 | -3.992696 | agrees
+qcd-scales | r_0, % | -3.1 | -3.057585 | agrees
+qcd-scales | sqrt sigma, errors | 1.5 | 1.546757 | agrees
+qcd-scales | sqrt sigma, % | 2.4 | 2.433101 | agrees
+qcd-scales | T_c, errors | 7.0 | 6.960664 | agrees
+qcd-scales | T_c, % | 2.6 | 2.64664 | agrees
+qcd-scales | T_c sqrt(8 t0) | 0.327 | 0.3273815 | agrees
+qcd-scales | T_c, the mean | 157.8 | 157.7931 | agrees
+qcd-scales | at the lattice's point, Lambda3 | 340 | 339.6545 | agrees
+qcd-scales | at the lattice's point, r_0 | 0.470 | 0.4699997 | agrees
+qcd-scales | at the lattice's point, sqrt sigma | 442 | 441.9843 | agrees
+qcd-scales | at the lattice's point, T_c | 157 | 156.8743 | agrees
+qcd-scales | the nucleon, MeV | 968 | 967.659 | agrees
+qcd-scales | above, % | 3.1 | 3.132023 | agrees
+qcd-scales | times the lattice's error | 1.4 | 1.366015 | agrees
+qcd-scales | chi^2 | 1.9 | 1.865997 | agrees
+qcd-scales | good to 1% | 3 | 3.132023 | agrees
+qcd-scales | alpha_s = 0.1185 asks for | 0.363 | 0.3634323 | agrees
+qcd-scales | its error | 0.008 | 0.007861159 | agrees
+qcd-scales | the exponent | -46.96 | -46.96373 | agrees
+qcd-scales | the power's logarithm | 1.21 | 1.205159 | agrees
+qcd-scales | two loops, MeV | 98.3 | 98.29692 | agrees
+qcd-scales | one loop, MeV | 29.5 | 29.45411 | agrees
+qcd-scales | five loops, MeV | 98.5 | 98.49047 | agrees
+qcd-scales | every coupling running, MeV | 95 | 94.80698 | agrees
+confinement-tests | the two-loop term | -100.7 | -100.6667 | agrees
+confinement-tests | where it stops | 0.042 | 0.0416105 | agrees
+confinement-tests | 6/g_3^2 | 25 | 24.98171 | agrees
+confinement-tests | a sheet | 37.5 | 37.5 | agrees
+confinement-tests | Z_3's own | 0.67 | 0.670035 | agrees
+junction-number | quarks | 1.6 | 1.630435 | agrees
+nucleons | states | 5832 | 5832 | agrees
+nucleons | g_A/5 | -0.2551 | -0.25506 | agrees
+nucleons | errors | 5.0 | 4.996471 | agrees
+nucleons | % | 25 | 24.98235 | agrees
+nucleons | epsilon at F/D = 0.58 | 0.431 | 0.43115 | agrees
+nucleons | a | 0.148 | 0.1479386 | agrees
+nucleons | g_A | 1.278 | 1.27841 | agrees
+nucleons | Delta Sigma | 0.407 | 0.4074074 | agrees
+nucleons | Delta s | -0.064 | -0.06376152 | agrees
+nucleons | d - u | 0.116 | 0.1155644 | agrees
+nucleons | 81 g_A + 25 g_8 | 118.5 | 118.5185 | agrees
+nucleons | 11/27 | 0.407 | 0.4074074 | agrees
+nucleons | 100/81 | 1.235 | 1.234568 | agrees
+nucleons | 325/243 | 1.337 | 1.337449 | agrees
+nucleons | 49/81 | 0.60 | 0.6049383 | agrees
+nucleons | 290/243 | 1.19 | 1.193416 | agrees
+emission-probability-flips-count | a at one | 0.1111 | 0.1111111 | agrees
+nucleons | F - D by the measured g_A | -0.333 | -0.3332656 | agrees
+nucleons | its error | 0.003 | 0.002756 | agrees
+nucleons | with 1.250(8) | -0.280 | -0.2796296 | agrees
+nucleons | errors | 3.5 | 3.529412 | agrees
+nucleons | % | 18 | 17.64706 | agrees
+nucleons | the left side | 114.9 | 114.884 | agrees
+nucleons | its error | 1.2 | 1.045916 | agrees
+nucleons | below, % | 3.0 | 3.037975 | agrees
+nucleons | 8% lower | 8 | 8.20459 | agrees
+nucleons | 15% low | 15 | 15 | agrees
+nucleons | the suppression | 0.4336 | 0.4335945 | agrees
+nucleons | its error | 0.0057 | 0.005658728 | agrees
+nucleons | F/D | 0.580 | 0.5804545 | agrees
+nucleons | F - D | -0.339 | -0.3392944 | agrees
+nucleons | a, with g_A | 0.1488 | 0.148796 | agrees
+nucleons | Delta Sigma, with g_A | 0.403 | 0.4030699 | agrees
+nucleons | d - u, with g_A | 0.116 | 0.1161362 | agrees
+junction-records | ways that m_p/m_e asks for | 318.997 | 318.9971 | agrees
+nucleon-moments | larger than the measured, % | 2.7 | 2.746903 | agrees
+nucleon-moments | g_A of the lattice, errors | 1.8 | 1.75 | agrees
+nucleon-moments | % | 1.1 | 1.12 | agrees
+nucleon-moments | mu_p, % | 0.8 | 0.8327377 | agrees
+nucleon-moments | mu_n, % | 2.7 | 2.688366 | agrees
+nucleon-moments | their ratio | -1.49 | -1.487745 | agrees
+nucleon-moments | % | 1.9 | 1.907445 | agrees
+nucleon-moments | 3 g_A/5 | 0.77 | 0.76518 | agrees
+nucleon-moments | errors, first | 2.4 | 2.380557 | agrees
+nucleon-moments | errors, second | 3.5 | 3.549341 | agrees
+nucleon-moments | % | 0.2 | 0.2426664 | agrees
+nucleon-moments | %, second | 2.3 | 2.271578 | agrees
+nucleon-moments | below the count, errors | 0.9 | 0.8142857 | agrees
+nucleon-moments | % | 17 | 17.14286 | agrees
+spin-shares | the mean of B_g | -0.005 | -0.004865442 | agrees
+spin-shares | -C_F alpha_s/3pi | -0.04 | -0.04244132 | agrees
+hadrons | m_s/m_ud | 27.22 | 27.22077 | agrees
+hadrons | m_ud | 3.405 | 3.404981 | agrees
+hadrons | below three flavors, errors | 1.7 | 1.660233 | agrees
+hadrons | % | 0.7 | 0.731897 | agrees
+hadrons | omega, % | -1.6 | -1.551972 | agrees
+hadrons | pi+, % | -0.5 | -0.5036831 | agrees
+hadrons | K+, % | -0.6 | -0.5568361 | agrees
+hadrons | Lambda, % | -0.8 | -0.8158191 | agrees
+hadrons | eta, % | 0.6 | 0.6292049 | agrees
+hadrons | J/psi, % | 0.0 | -0.004182127 | agrees
+hadrons | Upsilon, % | -0.2 | -0.2088618 | agrees
+low-energy-constants | r_M_n, % | -4.7 | -4.671019 | agrees
+low-energy-constants | c_1, % | -17 | -16.81431 | agrees
+low-energy-constants | tau_pi+, % | 5.1 | 5.113014 | agrees
+hadrons | the largest miss, % | 1.6 | 1.551972 | agrees
+hadrons | BMW's charge | 1.05 | 1.045643 | agrees
+hadrons | its error | 0.13 | 0.1311128 | agrees
+hadrons | the mean | 1.077 | 1.077149 | agrees
+hadrons | its error | 0.054 | 0.05382497 | agrees
+hadrons | QCD's part | 2.75 | 2.753889 | agrees
+hadrons | its error | 0.14 | 0.138078 | agrees
+hadrons | the sum | 1.75 | 1.753889 | agrees
+hadrons | its error | 0.21 | 0.2112913 | agrees
+hadrons | above, % | 36 | 35.61891 | agrees
+hadrons | its own uncertainty, % | 12 | 11.97263 | agrees
+hadrons | m_d - m_u, in the lattice's unit | 2.557 | 2.556995 | agrees | 2.551 in ours
+hadrons | m_d - m_u, in ours | 2.551 | 2.550888 | agrees
+hadrons | the sum with 1.106(43) | 1.80 | 1.828042 | agrees
+hadrons | its error | 0.18 | 0.1941371 | agrees
+hadrons | with light -0.75 | 2.00 | 2.004 | agrees
+hadrons | of the miss, the mass difference | 0.15 | 0.15435 | agrees
+hadrons | the charge | 0.08 | 0.069039 | agrees
+hadrons | ours above, errors | 0.8 | 0.8166667 | agrees
+hadrons | % | 6 | 6.099585 | agrees
+hadrons | m_u/m_d for 2.41 | 0.48 | 0.478016 | agrees
+low-energy-constants | m_N sqrt(8 t0) | 1.955 | 1.955681 | agrees
+low-energy-constants | the later fit | 1.958 | 1.958455 | agrees
+low-energy-constants | sqrt t0 at our nucleon | 0.1455 | 0.1454995 | agrees | with the nucleon of QCD alone, 937.5 MeV
+low-energy-constants | f_pi | 129.5 | 129.4731 | agrees
+low-energy-constants | f_pi from the Omega | 128.7 | 128.8559 | agrees | sqrt t0 0.14389(81)
+low-energy-constants | measured over our |V_ud| | 130.5 | 130.4553 | agrees
+low-energy-constants | tau(pi+) at the measured mass | 26.5 | 26.49388 | agrees
+low-energy-constants | % | 1.8 | 1.793877 | agrees
+low-energy-constants | the gamma gamma mean | 7.44 | 7.435747 | agrees
+low-energy-constants | its error | 0.20 | 0.1952818 | agrees
+nucleons-splitting-letter-terms | the scalar charge | 0.769 | 0.7688712 | agrees
+nucleons-splitting-letter-terms | the lattice's charge where the counts stand | 0.793 | 0.7929081 | agrees
+nucleons-splitting-letter-terms | its error | 0.040 | 0.03975584 | agrees
+nucleons-splitting-letter-terms | m_d - m_u of the counts | 3.460 | 3.459942 | agrees
+nucleons-splitting-letter-terms | the term | 2.66 | 2.660294 | agrees
+nucleons-splitting-letter-terms | the check | 1.36 | 1.360294 | agrees
+nucleons-splitting-letter-terms | % | 5.2 | 5.177676 | agrees
+nucleons-splitting-letter-terms | with 0.58 | 2.1 | 2.080294 | agrees
+nucleons-splitting-letter-terms | with 0.75 | 1.9 | 1.910294 | agrees
+nucleons-splitting-letter-terms | m_n/m_e | 1838.81 | 1838.815 | agrees
+nucleons-splitting-letter-terms | ppm | 71 | 71.27014 | agrees
+nucleons-splitting-letter-terms | the Sigmas | 5.3 | 5.320589 | agrees
+nucleons-splitting-letter-terms | the Xis, QCD's part | 2.7 | 2.660294 | agrees
+nucleons-splitting-letter-terms | the Xis | 3.8 | 3.800294 | agrees
+nucleons-splitting-letter-terms | low by, % | 34 | 34.15113 | agrees
+nucleons-splitting-letter-terms | % | 45 | 44.52125 | agrees
+nucleons-splitting-letter-terms | the pattern | 3.1 | 3.109619 | agrees
+nucleons-splitting-letter-terms | the pattern | 2.1 | 2.109619 | agrees
+nucleons-splitting-letter-terms | the Sigmas | 8.3 | 8.271587 | agrees
+nucleons-splitting-letter-terms | the Xis | 6.8 | 6.751587 | agrees
+splittings-one-response | ratio | 3.03 | 3.031735 | agrees
+splittings-one-response | ratio | 2.03 | 2.031735 | agrees
+splittings-one-response | the ratio of the masses | 35.0 | 34.99842 | agrees
+splittings-one-response | n - p | 3.58 | 3.575304 | agrees
+splittings-one-response | n - p over the lattice's | 1.42 | 1.418771 | agrees
+splittings-one-response | Sigma | 10.84 | 10.83937 | agrees
+splittings-one-response | Sigma over the lattice's | 1.34 | 1.339848 | agrees
+splittings-one-response | Xi | 7.26 | 7.26407 | agrees
+splittings-one-response | Xi over the lattice's | 1.31 | 1.313575 | agrees
+splittings-one-response | the Sigma's charge, BMW | 3.36 | 3.356846 | agrees
+splittings-one-response | the mean | 3.40 | 3.401768 | agrees
+splittings-one-response | the mean, Xi | 2.19 | 2.199352 | agrees | from the rounded charges
+splittings-one-response | its error, stretched | 0.31 | 0.3131046 | agrees
+splittings-one-response | Xi | 0.32 | 0.3146433 | agrees
+splittings-one-response | the Sigmas | 8.70 | 8.6938 | agrees
+splittings-one-response | above, % | 8 | 7.673267 | agrees
+splittings-one-response | below, % | 2 | 1.605839 | agrees
+splittings-one-response | the Xis | 6.74 | 6.73983 | agrees
+splittings-one-response | one charge | 8.6 | 8.59152 | agrees
+splittings-one-response | one charge | 10.2 | 10.17686 | agrees
+splittings-one-response | one charge | 7.0 | 7.03175 | agrees
+splittings-one-response | asked for by the Sigma | 3.16 | 3.159953 | agrees
+splittings-one-response | four flavors, errors | 0.4 | 0.4166667 | agrees
+splittings-one-response | three, errors | 1.6 | 1.578947 | agrees
+splittings-one-response | % | 2 | 2.197802 | agrees
+splittings-one-response | % | 7 | 6.593407 | agrees
+coupling-events-closure | the count alone misses by, ppm | 18.40 | 18.39844 | agrees
+coupling-events-closure | no event | 18.4 | 18.39844 | agrees
+coupling-events-closure | the string's share, two thirds | 14.8 | 14.83525 | agrees
+coupling-events-closure | Poisson, ppm | 0.14 | 0.1360304 | agrees
+coupling-events-closure | errors, two lines, 1e6 | 1 | 1.05952 | agrees
+coupling-events-closure | 172/N, 1e5 errors | 4.6 | 4.66082 | agrees
+coupling-events-closure | 319/N, 1e6 errors | -1.1 | -1.059311 | agrees
+coupling-events-closure | half a crossing, 1e5 errors | 8 | 7.96419 | agrees
+coupling-events-closure | 1 - e^-alpha, 1e3 errors | 8 | 7.805391 | agrees
+coupling-events-closure | alpha/(1+alpha), 1e4 | 1.6 | 1.550591 | agrees
+coupling-events-closure | alpha + alpha^2, 1e4 | -1.6 | -1.585512 | agrees
+coupling-events-closure | a join at every two slots, ppm | -35 | -35.24248 | agrees
+coupling-events-closure | a join at none, ppm | 17.6 | 17.62124 | agrees
+coupling-events-closure | the pairs that differ, ppm | -17.6 | -17.62124 | agrees
+coupling-events-closure | yes and no both recorded, ppm | -5.9 | -5.873746 | agrees
+coupling-events-closure | the pair ket alone, ppm | 11.7 | 11.74749 | agrees
+coupling-events-closure | nothing lost at three, ppm | 0.8 | 0.7771951 | agrees
+coupling-events-closure | one set of events, ppm | 0.4 | 0.3885941 | agrees
+coupling-events-closure | recorded at the other as well, ppm | -54 | -53.25234 | agrees
+coupling-events-closure | one passage for all, ppm | 18.4 | 18.39844 | agrees
+coupling-events-closure | a third at each, ppm | 16.4 | 16.40214 | agrees
+coupling-events-closure | the same in errors, 1e4 | 2.3 | 2.229744 | agrees
+coupling-events-closure | the ratio | 1836.152673437 | 1836.153 | agrees
+coupling-events-closure | errors | 0.4 | 0.410217 | agrees
+coupling-events-closure | the alpha^5 term, 1e-8 | 1.27 | 1.266526 | agrees
+coupling-events-closure | the coefficient of alpha^4 | -0.002 | -0.00209342 | agrees
+coupling-events-closure | its error | 0.006 | 0.006145821 | agrees
+coupling-events-closure | alpha^6 in errors | 0.01 | 0.008664645 | agrees
+coupling-events-closure | one way left on each, m_mu/m_e | 202.1 | 202.1342 | agrees
+coupling-events-closure | (2.55) | 2.55 | 2.550457 | agrees
+flavor-closure | the Lambda, MeV | 1741 | 1741.157 | agrees
+flavor-closure | % | 56 | 56.04791 | agrees
+flavor-closure | a step, MeV | 5.9 | 5.882584 | agrees
+flavor-closure | of it | 0.22 | 0.2192085 | agrees
+flavor-closure | MeV | 0.0173 | 0.01726421 | agrees
+flavor-closure | of the uncertainty | 0.08 | 0.08238095 | agrees
+flavor-closure | of the electromagnetic part | 0.108 | 0.108125 | agrees
+weak-cloud | G_F m_p^2, 1e-5 | 1.03 | 1.026822 | agrees
+weak-cloud | x eV over | 0.016 | 0.01635197 | agrees
+junction-number | one slope for the four, chi^2 | 5.0 | 5.039695 | agrees
+coupling-events-closure | alpha's measurements with two thirds at the qutrit, 1/alpha(0) | 225 | 225.1419 | agrees
+coupling-events-closure | each quark's own charge, ppm | 16.6 | 16.64101 | agrees
+coupling-events-closure | one event at the records of light, 1/alpha(0) | 137.0385 | 137.0385 | agrees
+coupling-events-closure | m_mu/m_e, errors | 827 | 827.0731 | agrees
+coupling-events-closure | three events at each corner, ppm | 2.3 | 2.331563 | agrees
+coupling-events-closure | the ways of the third | 957 | 957 | agrees
+246 numbers: 246 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

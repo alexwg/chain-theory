@@ -1,0 +1,200 @@
+horizon-acts | bits of a solar mass | 1.5e77 | 1.51323e+77 | agrees
+horizon-figure | its temperature, K | 6.2e-8 | 6.17026e-08 | agrees
+horizon-acts | a sphere's cut, second term | 0.14 | 0.1438045 | agrees
+horizon-acts | bits that an electron adds | 1.4e17 | 1.386495e+17 | agrees
+horizon-acts | GW250114 added, bits | 2e80 | 1.87804e+80 | agrees
+settling | its pairs | 5.2e80 | 5.155394e+80 | agrees
+settling | its temperature, K | 8.3e-10 | 8.326143e-10 | agrees
+settling | ringing, Hz | 270 | 271.4127 | agrees
+settling | its time, ms | 1.9 | 1.879439 | agrees
+settling | share left for new pairs | 0.16 | 0.1606783 | agrees
+settling | gain, pairs | 2.8e78 | 2.937399e+78 | agrees
+settling | gain, percent, from the printed pairs | 0.5% | 0.005431204 | agrees
+four-laws | electron's charge over its mass, 10^21 | 2e21 | 2.040982e+21 | agrees
+four-laws | extremal by Lambda, suns | 1e22 | 2.149417e+22 | agrees
+settling | a relic, pairs | 43.6 | 43.61935 | agrees
+settling | temperature of inflation's horizon, K | 3.8e24 | 3.76988e+24 | agrees
+settling | m_X over H_e | 4.8 | 4.811991 | agrees
+settling | time, s | 1.1e-37 | 1.07489e-37 | agrees
+settling | temperature of the final horizon, K | 2.2e-30 | 2.193975e-30 | agrees
+settling | bodies thin, 10^9 years | 5.9 | 5.852698 | agrees
+settling | light thins | 4.4 | 4.389523 | agrees
+settling | its pairs | 4.8e122 | 4.787471e+122 | agrees
+settling | x today | 0.094 | 0.09445842 | agrees
+settling | pairs held back by a sun | 8.5e99 | 8.511515e+99 | agrees
+settling | e-folds to one pair | 95 | 94.62256 | agrees
+settling | the same, 10^12 years | 1.7 | 1.661392 | agrees
+settling | count higher with light, at 1.000 of today | 0.03% | 0.0002879622 | agrees
+settling | count higher with light, at 0.036 of today | 0.5% | 0.005551039 | agrees
+settling | relics carried off in an e-fold | 95% | 0.9502129 | agrees
+what-act-rule-fixes | bits left, one swap at each step | 33 | 32.88869 | agrees | means only
+what-act-rule-fixes | five swaps | 21 | 20.89028 | agrees
+what-act-rule-fixes | bits to say who is swapped | 2e79 | 1.928941e+79 | agrees
+black-hole-log | spin of the ends at 0.5 of the greatest | 0.25% | 0.002521161 | agrees
+black-hole-log | spin of the ends at 1.0 of the greatest | 3.5% | 0.03511525 | agrees
+black-hole-log | singlets' constant | 2e-6 | 2.250656e-06 | agrees
+black-hole-log | slope, from 10^5 to 10^6 | -1.499991 | -1.499991 | agrees
+black-hole-log | slope at J_z=0, the same | -0.499999 | -0.499999 | agrees
+black-hole-log | multiplets of J = root N, over 2J + 1 singlets | 0.135 | 0.1350652 | agrees
+black-hole-log | local term, photon | -0.28889 | -0.2888889 | agrees
+black-hole-log | local term, two neutrinos | -0.21111 | -0.2111111 | agrees
+black-hole-log | local term, three | -0.17222 | -0.1722222 | agrees
+black-hole-log | local term, every species | -1.62778 | -1.627778 | agrees
+black-hole-log | local term, singlets, by mass | -2.28889 | -2.288889 | agrees
+black-hole-log | local term, Sen's | 1.71111 | 1.711111 | agrees
+black-hole-log | correction, a solar mass | -25 | -25.30411 | agrees
+black-hole-log | over A/4G | 2e-76 | 2.412462e-76 | agrees
+black-hole-log | wave of the third neutrino, um | 4 | 3.936299 | agrees
+horizon-figure | cut at half a radius | 1.13 | 1.126261 | agrees
+horizon-figure | flat space's | 2.25 | 2.25 | agrees
+closed-read-rules | bits that record the ways | 12.1 | 12.13218 | agrees
+closed-read-rules | bits of the final horizon measured at once | 407.5 | 407.5345 | agrees
+closed-read-rules | share outside at 10^6 pairs | 0.996 | 0.9955311 | agrees
+closed-read-rules | the photon has left | 0.02 | 0.0197252 | agrees
+closed-read-rules | around a muon | 0.52 | 0.518842 | agrees
+closed-read-rules | chances with returns | 1.02 | 1.021458 | agrees
+closed-read-rules | the lack | 9e-120 | 9.376558e-120 | agrees
+closed-read-rules | Lambda smaller by a first wave | 0.28% | 0.00279937 | agrees
+closed-read-rules | 100 theta with a first wave | -0.0002 | -0.0001929078 | agrees
+closed-read-rules | without the inner spheres | -0.0007 | -0.000690311 | agrees
+closed-read-rules | Lambda with 39 places | 3 | 2.951348 | agrees
+closed-read-rules | turn while light goes to the start | 1e-21 | 1.317217e-21 | agrees
+closed-read-rules | dock of a muon | 14 | 14.37313 | agrees
+closed-read-rules | paths from the first wave | 332 | 331.818 | agrees
+closed-read-rules | the 172 records, ways | 319 | 319 | agrees
+closed-read-rules | ways, muon over electron | 206.587 | 206.587 | agrees
+closed-read-rules | ways at each insertion | 67.1 | 67.06276 | agrees
+closed-read-rules | neutrinos with a shared weight, lighter | 70 | 70.14062 | agrees
+closed-read-rules | counts of the leptons | 3509 | 3509.236 | agrees
+closed-read-rules | one place more at home, parts in 10^4 | 2 | 2.227668 | agrees
+closed-read-rules | to a part in | 5e9 | 5.403309e+09 | agrees
+closed-read-rules | electron at the price | 5e-6 | 4.639991e-06 | agrees
+closed-read-rules | zero at the price | 5e18 | 5.227479e+18 | agrees
+closed-read-rules | a last proton's photon | 0.97 | 0.9725786 | agrees
+closed-read-rules | A_s with the root | 0.41 | 0.410608 | agrees
+closed-read-rules | Lambda with unlike ways | 1.5% | 0.01515152 | agrees
+closed-read-rules | A_s with unlike ways | 2.105 | 2.105062 | agrees
+closed-read-rules | the angle with unlike ways, sigma | +1.6 | 1.578699 | agrees
+closed-read-rules | ours, sigma | -2.8 | -2.75305 | agrees
+closed-read-rules | tie of unlike pairs, bits | 0.02 | 0.02169507 | agrees
+closed-read-rules | like pair in the masses | 1.0000000005 | 1 | agrees
+closed-read-rules | its error, 10^-10 | 12 | 11.95559 | agrees
+closed-read-rules | start by the measured Lambda | 0.99 | 0.9859657 | agrees
+closed-read-rules | omega_b with 16 placements | 0.030 | 0.03048895 | agrees
+closed-read-rules | running coupling, power of ten | 6.28 | 6.285109 | agrees
+closed-read-rules | a W alone, 1/ | 30 | 29.58364 | agrees
+closed-read-rules | near its mean by chance | 7e-5 | 7.357589e-05 | agrees
+closed-read-rules | level one half | 59.5 | 59.51398 | agrees
+closed-read-rules | independent tries | 36.5 | 36.52406 | agrees
+closed-read-rules | one try an e-fold | 36.8 | 36.82546 | agrees
+closed-read-rules | one wave more, Lambda | 7.4 | 7.389056 | agrees
+closed-read-rules | between charges, 10^-10 | 0.9 | 0.9169954 | agrees
+closed-read-rules | its error | 1.5 | 1.532444 | agrees
+closed-read-rules | passages on the plateau, by A_s | 0.98 | 0.9784205 | agrees
+closed-read-rules | on the path | 1.00005 | 1.000052 | agrees
+closed-read-rules | for the neutrinos | 1.002 | 1.001874 | agrees
+closed-read-rules | overlap after a radian | 0.96 | 0.9588511 | agrees
+closed-read-rules | growing chances end after | 84.97 | 84.96995 | agrees
+closed-read-rules | each record on the rest | 137.53 | 137.5335 | agrees
+closed-read-rules | moments of a slot, c | -0.00002 | -2.699247e-05 | agrees
+closed-read-rules | state with alpha after none | 0.797 | 0.7965542 | agrees
+closed-read-rules | the 35 count as | 27.9 | 27.8794 | agrees
+closed-read-rules | G smaller by | 1.2e3 | 1237.196 | agrees
+closed-read-rules | first flight | 0.00980 | 0.009800473 | agrees
+closed-read-rules | second | 0.00970 | 0.009704424 | agrees
+closed-read-rules | waves an octave apart | 0.45 | 0.4501582 | agrees
+closed-read-rules | QED's number, power of ten | 67.9 | 67.94072 | agrees
+closed-read-rules | on e-folds of area | 25.5 | 25.54362 | agrees
+closed-read-rules | soft photons of one turn by one unit, over alpha | 0.199 | 0.1992845 | agrees
+closed-read-rules | with it, power of ten | 478 | 478.2487 | agrees
+closed-read-rules | with it on e-folds of area | 180 | 179.6104 | agrees
+closed-read-rules | both states weigh, omega_b | 0.0217 | 0.02171419 | agrees
+closed-read-rules | both states weigh, the ratio | 2.53 | 2.531564 | agrees
+closed-read-rules | one state in both, the ratio | 2.66 | 2.657278 | agrees
+closed-read-rules | at the closing alone | 1.27 | 1.265782 | agrees
+closed-read-rules | tied outcomes, least | 1.4 | 1.38084 | agrees
+closed-read-rules | tied outcomes, most | 2.1 | 2.148251 | agrees
+closed-read-rules | one of twelve drawn | 1.38 | 1.38084 | agrees
+closed-read-rules | omega_b with 6 closings | 0.0109 | 0.01085709 | agrees
+closed-read-rules | omega_b with 5 closings | 0.0090 | 0.00896287 | agrees
+closed-read-rules | omega_b with 1 closings | 0.0017 | 0.00165407 | agrees
+closed-read-rules | each bit at all twelve | 0.0198 | 0.01984884 | agrees
+closed-read-rules | the relic's 36^2 ways again | 0.016 | 0.01607572 | agrees
+closed-read-rules | A_s with the 12 in the measurement | 7.2 | 7.168007 | agrees
+closed-read-rules | tie by shared bits | 4e-13 | 4.070329e-13 | agrees
+closed-read-rules | zero with a height of one bit | 8e4 | 82944 | agrees
+closed-read-rules | chance of a bit | 4e-9 | 4e-09 | agrees
+closed-read-rules | all twelve with a try at each bit | 0.004 | 0.004070043 | agrees
+closed-read-rules | thinned since the pivot, e to | 163 | 163.29 | agrees
+closed-read-rules | H at the pivot over the end | 1.048 | 1.0479 | agrees
+closed-read-rules | horizon of the least plateau, bits | 1.48e14 | 1.47664e+14 | agrees
+closed-read-rules | lower far up by | 9% | 0.08933196 | agrees
+closed-read-rules | cells joining in an e-fold | 6e20 | 5.824608e+20 | agrees
+closed-read-rules | too many relics, 10^19 | 5e19 | 4.85384e+19 | agrees
+closed-read-rules | one chance a bit | 1e13 | 1.351242e+13 | agrees
+closed-read-rules | closings by omega_c | 0.999 | 0.9985308 | agrees
+closed-read-rules | units by A_s | 1.02 | 1.022055 | agrees
+closed-read-rules | chances with a try an e-fold | 1e-11 | 7.992646e-12 | agrees
+closed-read-rules | chance of a unit | 1.9e-10 | 1.850718e-10 | agrees
+closed-read-rules | units at the pivot, over a full relic | 1000 | 1003.915 | agrees
+closed-read-rules | at the stop | 2.6 | 2.604345 | agrees
+closed-read-rules | zero with one pair to a unit, at 1.995 times H | 0.47 | 0.4678139 | agrees
+closed-read-rules | the same at 1.22 times | 0.29 | 0.2860817 | agrees
+closed-read-rules | one unit on 4 pi bits, M_a | 0.32 | 0.3183099 | agrees
+closed-read-rules | one unit on one bit | 1.13 | 1.128379 | agrees
+closed-read-rules | black hole of radius 1/m_X, g | 13.5 | 13.52655 | agrees
+closed-read-rules | share of that energy | 4% | 0.04318674 | agrees
+closed-read-rules | ticks alone, share 0.9: the ratio | 12% | 0.1194513 | agrees
+closed-read-rules | A_s | 5% | 0.05200722 | agrees
+closed-read-rules | Lambda | 11% | 0.1111111 | agrees
+closed-read-rules | a relic every time, too many | 7e12 | 6.756211e+12 | agrees
+closed-read-rules | black hole whose bits close, g | 31 | 30.94383 | agrees
+closed-read-rules | states of motion of a gas | 0.18 | 0.1782532 | agrees
+closed-read-rules | the ratio with them | 0.95 | 0.9473369 | agrees
+closed-read-rules | in the weight too | 6.1 | 6.076479 | agrees
+closed-read-rules | omega_b | 0.0249 | 0.02489822 | agrees
+closed-read-rules | zero for matter's weight | 2e4 | 16930.87 | agrees
+closed-read-rules | heat at the price of the top, GeV | 3e9 | 3.062951e+09 | agrees
+closed-read-rules | heat at the price of the electron, GeV | 5e6 | 4605005 | agrees
+closed-read-rules | heat at the price of the heaviest neutrino, GeV | 1e3 | 1262.876 | agrees
+closed-read-rules | H at the top's price, GeV | 13 | 13.18066 | agrees
+closed-read-rules | its bits | 4e36 | 3.888666e+36 | agrees
+reading-closedreads | sphere of 67^2 pairs, links | 19 | 18.90035 | agrees
+reading-closedreads | G Lambda, percent | -1.4% | -0.01384079 | agrees
+reading-closedreads | with DESI, sigma | -4.0 | -3.970039 | agrees
+reading-closedreads | the same, percent | -5% | -0.05043848 | agrees
+reading-closedreads | m_X root G | 8.045e-7 | 8.045069e-07 | agrees
+reading-closedreads | H_e over M_P | 8.38e-7 | 8.381561e-07 | agrees
+reading-closedreads | n_s against 0.9649 | +1.8 | 1.789042 | agrees
+reading-closedreads | the same, percent | +0.78% | 0.00778731 | agrees
+reading-closedreads | n_s against 0.9679 | +1.4 | 1.367871 | agrees
+reading-closedreads | the same, percent | +0.47% | 0.00466368 | agrees
+reading-closedreads | n_s against 0.9744 | -0.7 | -0.684836 | agrees
+reading-closedreads | the same, percent | -0.2% | -0.002038202 | agrees
+reading-closedreads | the angle against another group | -3.5 | -3.479676 | agrees
+reading-closedreads | the same, percent | -0.070% | -0.0007021341 | agrees
+cosmo-open | horizons to a relic | 6e11 | 5.630176e+11 | agrees
+cosmo-open | relics that we see at the end | 4e67 | 4.429143e+67 | agrees
+cosmo-open | units for the relic's measurement | 5e9 | 5.403309e+09 | agrees
+cosmo-open | units for a tau, more than | 1e24 | 1.156957e+27 | agrees | the least is the top, 1.2e27
+cosmo-open | the angle, three e-folds before | 0.3% | 0.003172803 | agrees
+cosmo-open | its errors | 14 | 13.75754 | agrees
+cosmo-open | five before | 0.006% | 5.811191e-05 | agrees
+cosmo-open | its errors | 0.3 | 0.2519781 | agrees
+cosmo-open | units five e-folds before | 4% | 0.03979269 | agrees
+cosmo-open | units nine before | 7% | 0.07056242 | agrees
+cosmo-open | e-folds for a factor of 3900, below nine | 8.3 | 8.268732 | agrees
+cosmo-open | one pair around all that we see, e-folds before | 16 | 16.31298 | agrees
+cosmo-open | radius of one bit | 0.28 | 0.2820948 | agrees
+cosmo-open | e-folds from 0.46 M_a | 1.1e3 | 1087.367 | agrees
+cosmo-open | from 1.54 M_a | 1.4e5 | 136647.7 | agrees
+cosmo-open | from 0.28 M_a | 160 | 156.7633 | agrees
+cosmo-open | one unit on 4 pi bits, e-folds | 260 | 249.1936 | agrees | slow roll; the start at rest adds some
+cosmo-open | as many units as bits, M_P | 3.4 | 3.397287 | agrees
+cosmo-open | e-folds before the end | 4e4 | 39384.46 | agrees
+cosmo-open | entropy of the throat's horizon | 1.02e14 | 1.02251e+14 | agrees | H far up is 1.0484 of that at the end
+cosmo-open | throat, bit lengths | 3.4e6 | 3426226 | agrees
+cosmo-open | one cell for all that we see, e-folds before | 15.5 | 15.52444 | agrees
+cosmo-open | pairs of quaternionic qubits | 28 | 28 | agrees, not found in the passage
+cosmo-open | products | 36 | 36 | agrees
+199 numbers: 198 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

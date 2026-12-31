@@ -1,0 +1,209 @@
+\begin{figure*}[tp]
+\centering
+\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctHiggs}{HTML}{56B4E9}
+\begin{tikzpicture}[every node/.style={font=\scriptsize, inner sep=1.5pt},
+  st/.style={circle, fill=black!25, inner sep=0pt, minimum size=1.3mm}, trk/.style={line width=0.5pt, black!25},
+  ket/.style={circle, draw=black, fill=black, line width=0.6pt, inner sep=0pt, minimum size=2.8mm}, bra/.style={ket, fill=white}, non/.style={ket, draw=black!45, fill=black!18},
+  leg/.style={line width=1.1pt, black!70, line cap=round}, bod/.style={rounded corners=2mm, draw=black!75, fill=black!8, line width=0.7pt, inner sep=0pt, minimum width=7mm, minimum height=4.4mm},
+  gho/.style={bod, densely dashed, fill=white}, hop/.style={-{Stealth[length=1.5mm, width=1.4mm]}, line width=0.6pt, black!55, densely dashed},
+  tu/.style={-{Stealth[length=1.7mm, width=1.6mm]}, line width=0.9pt, line cap=round}, go/.style={-{Stealth[length=1.7mm, width=1.6mm]}, line width=0.9pt},
+  q/.style={circle, fill=white, line width=0.8pt, inner sep=0pt}, q2/.style={q, minimum size=3mm}, q3/.style={q, minimum size=3.6mm}, q4/.style={q, minimum size=4.2mm},
+  hg/.style={q4, draw=ctHiggs, fill=ctHiggs!22}, stub/.style={ctHiggs, line width=2.2pt, densely dotted}, cl/.style={ctHiggs, line width=3pt},
+  hd/.style={circle, fill=ctHiggs, draw=white, line width=0.4pt, inner sep=0pt, minimum size=2mm},
+  po/.style={{Stealth[length=1.2mm, width=1.1mm]}-{Stealth[length=1.2mm, width=1.1mm]}, line width=0.7pt},
+  ax/.style={-{Stealth[length=1.2mm, width=1.1mm]}, line width=0.4pt, black!55}, wl/.style={line width=1.1pt, line cap=round, line join=round},
+  wv/.style={line width=1pt, decorate, decoration={snake, amplitude=0.5mm, segment length=2mm}}, ti/.style={font=\footnotesize, anchor=west, inner sep=0pt}]
+\begin{scope}[shift={(0,0)}]
+\node[ti] at (-0.2,1.78) {(a) \textbf{Weyl}: a fermion without a condensate};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\begin{scope}[opacity=0.28, transparency group]
+\draw[leg] (0.49,0.66) .. controls (0.39,0.50) and (0,0.50) .. (0,0.2) (0.49,0.66) .. controls (0.59,0.50) and (0.78,0.50) .. (0.78,0.2) (0.49,0.66) -- (0.54,1.0);
+\node[bod] at (0.54,1.16) {}; \node[ket] at (0,0.16) {}; \node[non] at (0.78,0.16) {};
+\end{scope}
+\draw[hop] (0.03,0.33) .. controls (0.25,0.86) and (1.31,0.86) .. (1.52,0.34);
+\begin{scope}[opacity=0.55, transparency group]
+\draw[leg] (1.27,0.66) .. controls (1.17,0.50) and (0.78,0.50) .. (0.78,0.2) (1.27,0.66) .. controls (1.37,0.50) and (1.56,0.50) .. (1.56,0.2) (1.27,0.66) -- (1.32,1.0);
+\node[bod] at (1.32,1.16) {}; \node[non] at (0.78,0.16) {}; \node[ket] at (1.56,0.16) {};
+\end{scope}
+\draw[hop] (0.81,0.33) .. controls (1.03,0.86) and (2.09,0.86) .. (2.3,0.34);
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (2.05,0.66) .. controls (1.95,0.50) and (1.56,0.50) .. (1.56,0.2) (2.05,0.66) .. controls (2.15,0.50) and (2.34,0.50) .. (2.34,0.2) (2.05,0.66) -- (2.1,1.0);
+\node[bod] at (2.1,1.16) {}; \node[ket] at (1.56,0.16) {}; \node[non] at (2.34,0.16) {};
+\end{scope}
+\draw[hop] (1.59,0.33) .. controls (1.81,0.86) and (2.87,0.86) .. (3.08,0.34);
+\draw[go] (3.3,1.16) -- ++(0.75,0) node[right, inner sep=1pt] {$c$};
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[wl] (6.6,0) -- (8.1,1.5);
+\end{scope}
+\begin{scope}[shift={(9.25,0)}]
+\node[ti] at (-0.2,1.78) {(b) \textbf{Dirac}: the electron, muon, and tau, and the quarks};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\begin{scope}[opacity=0.28, transparency group]
+\draw[leg] (0.49,0.66) .. controls (0.39,0.50) and (0,0.50) .. (0,0.2) (0.49,0.66) .. controls (0.59,0.50) and (0.78,0.50) .. (0.78,0.2) (0.49,0.66) -- (0.54,1.0);
+\node[bod] at (0.54,1.16) {}; \node[bra] at (0,0.16) {}; \node[ket] at (0.78,0.16) {};
+\end{scope}
+\draw[hop] (0.03,0.33) .. controls (0.25,0.86) and (1.31,0.86) .. (1.52,0.34);
+\begin{scope}[opacity=0.55, transparency group]
+\draw[leg] (1.27,0.66) .. controls (1.17,0.50) and (0.78,0.50) .. (0.78,0.2) (1.27,0.66) .. controls (1.37,0.50) and (1.56,0.50) .. (1.56,0.2) (1.27,0.66) -- (1.32,1.0);
+\node[bod] at (1.32,1.16) {}; \node[ket] at (0.78,0.16) {}; \node[bra] at (1.56,0.16) {};
+\end{scope}
+\draw[hop] (0.81,0.33) .. controls (1.03,0.86) and (2.09,0.86) .. (2.3,0.34);
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (2.05,0.66) .. controls (1.95,0.50) and (1.56,0.50) .. (1.56,0.2) (2.05,0.66) .. controls (2.15,0.50) and (2.34,0.50) .. (2.34,0.2) (2.05,0.66) -- (2.1,1.0);
+\node[bod] at (2.1,1.16) {}; \node[bra] at (1.56,0.16) {}; \node[ket] at (2.34,0.16) {};
+\end{scope}
+\draw[tu] (2.84,0.92) .. controls (3.64,0.92) and (3.64,0.3) .. (2.84,0.3);
+\node[hg] at (3.44,0.61) {4};
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (4.19,0.66) .. controls (4.09,0.50) and (3.9,0.50) .. (3.9,0.2) (4.19,0.66) .. controls (4.29,0.50) and (4.68,0.50) .. (4.68,0.2) (4.19,0.66) -- (4.14,1.0);
+\node[bod] at (4.14,1.16) {}; \node[ket] at (3.9,0.16) {}; \node[bra] at (4.68,0.16) {};
+\end{scope}
+\draw[go] (3.72,1.16) -- ++(-0.42,0);
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[wl] (6.75,0) -- (7.3,0.55) -- (7,0.85) -- (7.45,1.3) -- (7.25,1.5);
+\node[hd] at (7.3,0.55) {};
+\node[hd] at (7,0.85) {};
+\node[hd] at (7.45,1.3) {};
+\end{scope}
+\begin{scope}[shift={(0,-2.62)}]
+\node[ti] at (-0.2,1.78) {(c) \textbf{Majorana}: the neutrinos};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\begin{scope}[opacity=0.28, transparency group]
+\draw[leg] (0.49,0.66) .. controls (0.39,0.50) and (0,0.50) .. (0,0.2) (0.49,0.66) .. controls (0.59,0.50) and (0.78,0.50) .. (0.78,0.2) (0.49,0.66) -- (0.54,1.0);
+\node[bod] at (0.54,1.16) {}; \node[ket] at (0,0.16) {}; \node[non] at (0.78,0.16) {};
+\end{scope}
+\draw[hop] (0.03,0.33) .. controls (0.25,0.86) and (1.31,0.86) .. (1.52,0.34);
+\begin{scope}[opacity=0.55, transparency group]
+\draw[leg] (1.27,0.66) .. controls (1.17,0.50) and (0.78,0.50) .. (0.78,0.2) (1.27,0.66) .. controls (1.37,0.50) and (1.56,0.50) .. (1.56,0.2) (1.27,0.66) -- (1.32,1.0);
+\node[bod] at (1.32,1.16) {}; \node[non] at (0.78,0.16) {}; \node[ket] at (1.56,0.16) {};
+\end{scope}
+\draw[hop] (0.81,0.33) .. controls (1.03,0.86) and (2.09,0.86) .. (2.3,0.34);
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (2.05,0.66) .. controls (1.95,0.50) and (1.56,0.50) .. (1.56,0.2) (2.05,0.66) .. controls (2.15,0.50) and (2.34,0.50) .. (2.34,0.2) (2.05,0.66) -- (2.1,1.0);
+\node[bod] at (2.1,1.16) {$\nu$}; \node[ket] at (1.56,0.16) {}; \node[non] at (2.34,0.16) {};
+\end{scope}
+\draw[tu] (2.84,0.97) .. controls (3.74,0.97) and (3.74,0.25) .. (2.84,0.25);
+\node[hg] at (3.515,0.84) {4};
+\node[hg] at (3.515,0.38) {4};
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (4.19,0.66) .. controls (4.09,0.50) and (3.9,0.50) .. (3.9,0.2) (4.19,0.66) .. controls (4.29,0.50) and (4.68,0.50) .. (4.68,0.2) (4.19,0.66) -- (4.14,1.0);
+\node[bod] at (4.14,1.16) {$\bar\nu$}; \node[non] at (3.9,0.16) {}; \node[bra] at (4.68,0.16) {};
+\end{scope}
+\draw[go] (3.72,1.16) -- ++(-0.42,0);
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[wl] (6.7,0) -- (7.3,0.6) -- (6.9,1) -- (7.4,1.5);
+\node[hd] at (7.22,0.6) {}; \node[hd] at (7.38,0.6) {};
+\node[hd] at (6.82,1) {}; \node[hd] at (6.98,1) {};
+\node at (6.83,0.42) {$\nu$}; \node at (7.33,0.86) {$\bar\nu$}; \node at (6.98,1.34) {$\nu$};
+\end{scope}
+\begin{scope}[shift={(9.25,-2.62)}]
+\node[ti] at (-0.2,1.78) {(d) \textbf{The relic}: the dark matter};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\begin{scope}[opacity=0.28, transparency group]
+\draw[leg] (0.49,0.66) .. controls (0.39,0.50) and (0,0.50) .. (0,0.2) (0.49,0.66) .. controls (0.59,0.50) and (0.78,0.50) .. (0.78,0.2) (0.49,0.66) -- (0.54,1.0);
+\node[gho] at (0.54,1.16) {}; \node[bra] at (0,0.16) {}; \node[ket] at (0.78,0.16) {};
+\end{scope}
+\draw[hop] (0.03,0.33) .. controls (0.25,0.86) and (1.31,0.86) .. (1.52,0.34);
+\begin{scope}[opacity=0.55, transparency group]
+\draw[leg] (1.27,0.66) .. controls (1.17,0.50) and (0.78,0.50) .. (0.78,0.2) (1.27,0.66) .. controls (1.37,0.50) and (1.56,0.50) .. (1.56,0.2) (1.27,0.66) -- (1.32,1.0);
+\node[gho] at (1.32,1.16) {}; \node[ket] at (0.78,0.16) {}; \node[bra] at (1.56,0.16) {};
+\end{scope}
+\draw[hop] (0.81,0.33) .. controls (1.03,0.86) and (2.09,0.86) .. (2.3,0.34);
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (2.05,0.66) .. controls (1.95,0.50) and (1.56,0.50) .. (1.56,0.2) (2.05,0.66) .. controls (2.15,0.50) and (2.34,0.50) .. (2.34,0.2) (2.05,0.66) -- (2.1,1.0);
+\node[gho] at (2.1,1.16) {}; \node[bra] at (1.56,0.16) {}; \node[ket] at (2.34,0.16) {};
+\end{scope}
+\draw[tu] (2.84,0.92) .. controls (3.64,0.92) and (3.64,0.3) .. (2.84,0.3);
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (4.19,0.66) .. controls (4.09,0.50) and (3.9,0.50) .. (3.9,0.2) (4.19,0.66) .. controls (4.29,0.50) and (4.68,0.50) .. (4.68,0.2) (4.19,0.66) -- (4.14,1.0);
+\node[gho] at (4.14,1.16) {}; \node[ket] at (3.9,0.16) {}; \node[bra] at (4.68,0.16) {};
+\end{scope}
+\draw[go] (3.72,1.16) -- ++(-0.42,0);
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[wl] (6.7,0) -- (7.2,0.5) -- (6.85,0.85) -- (7.3,1.3) -- (7.1,1.5);
+\end{scope}
+\begin{scope}[shift={(0,-5.24)}]
+\node[ti] at (-0.2,1.78) {(e) \textbf{Maxwell}: the photon and the gluons};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\draw[white, line width=2.4pt] (0,0) -- (0.78,0); \fill[white] (0,0) circle (0.15) (0.78,0) circle (0.2);
+\begin{scope}[opacity=0.3, transparency group]\draw[ctLight, line width=1.8pt] (0,0) -- (0.78,0); \node[q2, draw=ctLight] at (0,0) {2}; \node[q3, draw=ctLight] at (0.78,0) {3};\end{scope}
+\draw[white, line width=2.4pt] (1.56,0) -- (2.34,0); \fill[white] (1.56,0) circle (0.15) (2.34,0) circle (0.2);
+\begin{scope}[opacity=0.55, transparency group]\draw[ctLight, line width=1.8pt] (1.56,0) -- (2.34,0); \node[q2, draw=ctLight] at (1.56,0) {2}; \node[q3, draw=ctLight] at (2.34,0) {3};\end{scope}
+\draw[white, line width=2.4pt] (3.12,0) -- (3.9,0); \fill[white] (3.12,0) circle (0.15) (3.9,0) circle (0.2);
+\begin{scope}[opacity=1, transparency group]\draw[ctLight, line width=1.8pt] (3.12,0) -- (3.9,0); \node[q2, draw=ctLight] at (3.12,0) {2}; \node[q3, draw=ctLight] at (3.9,0) {3};\end{scope}
+\draw[hop, black!55] (0.39,0.2) .. controls (0.59,0.72) and (1.75,0.72) .. (1.95,0.2);
+\draw[hop, black!55] (1.95,0.2) .. controls (2.15,0.72) and (3.31,0.72) .. (3.51,0.2);
+\fill[white] (4.68,0) circle (0.12); \draw[go] (4.12,0) -- ++(0.5,0) node[right, inner sep=1.5pt, fill=white] {$c$};
+\draw[fill=black!6, draw=black!35, line width=0.4pt] (3.51,0.86) ellipse (0.15 and 0.42);
+\draw[po] (3.51,0.44) -- (3.51,1.28); \draw[po] (3.37,0.66) -- (3.65,1.06);
+\node[anchor=west, align=left] at (3.8,0.92) {two polarizations,\\across its way};
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[wv, ctLight] (6.6,0) -- (8.05,1.45);
+\end{scope}
+\begin{scope}[shift={(9.25,-5.24)}]
+\node[ti] at (-0.2,1.78) {(f) \textbf{Proca}: the $W$ and the $Z$};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\draw[white, line width=2.4pt] (0,0) -- (0.78,0); \fill[white] (0,0) circle (0.15) (0.78,0) circle (0.2);
+\begin{scope}[opacity=0.45, transparency group]\draw[ctWeak, line width=2.6pt] (0,0) -- (0.78,0); \node[q2, draw=ctWeak] at (0,0) {2}; \node[q4, draw=ctWeak] at (0.78,0) {4};\end{scope}
+\draw[white, line width=2.4pt] (1.56,0) -- (2.34,0); \fill[white] (1.56,0) circle (0.15) (2.34,0) circle (0.2);
+\begin{scope}[opacity=1, transparency group]\draw[ctWeak, line width=2.6pt] (1.56,0) -- (2.34,0); \node[q2, draw=ctWeak] at (1.56,0) {2}; \node[q4, draw=ctWeak] at (2.34,0) {4};\end{scope}
+\draw[hop, black!55] (0.39,0.2) .. controls (0.59,0.72) and (1.75,0.72) .. (1.95,0.2);
+\draw[tu] (2.74,0.36) .. controls (3.64,0.36) and (3.64,-0.36) .. (2.74,-0.36);
+\node[hg] at (3.415,0.23) {4};
+\node[hg] at (3.415,-0.23) {4};
+\draw[white, line width=2.4pt] (4.68,0) -- (5.46,0); \fill[white] (4.68,0) circle (0.15) (5.46,0) circle (0.2);
+\begin{scope}[opacity=1, transparency group]\draw[ctWeak, line width=2.6pt] (4.68,0) -- (5.46,0); \node[q2, draw=ctWeak] at (4.68,0) {2}; \node[q4, draw=ctWeak] at (5.46,0) {4};\end{scope}
+\fill[white] (3.9,0) circle (0.12); \draw[trk] (3.7,0) -- (4.1,0); \draw[go] (4.42,0) -- ++(-0.62,0);
+\draw[fill=black!6, draw=black!35, line width=0.4pt] (1.95,0.86) ellipse (0.15 and 0.42);
+\draw[po] (1.47,0.86) -- (2.43,0.86);
+\draw[po] (1.95,0.44) -- (1.95,1.28); \draw[po] (1.81,0.66) -- (2.09,1.06);
+\node[anchor=west, align=left] at (2.5,0.92) {and a third,\\along its way};
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[wv, ctWeak] (6.7,0) -- (7.3,0.6);
+\draw[wv, ctWeak] (7.3,0.6) -- (6.9,1);
+\draw[wv, ctWeak] (6.9,1) -- (7.4,1.5);
+\node[hd] at (7.22,0.6) {}; \node[hd] at (7.38,0.6) {};
+\node[hd] at (6.82,1) {}; \node[hd] at (6.98,1) {};
+\end{scope}
+\begin{scope}[shift={(0,-7.86)}]
+\node[ti] at (-0.2,1.78) {(g) \textbf{Klein--Gordon}: the Higgs boson};
+\draw[trk] (-0.2,0) -- (5.66,0);
+\foreach \i in {0,...,7} \node[st] at (0.78*\i,0) {};
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (0.49,0.66) .. controls (0.39,0.50) and (0,0.50) .. (0,0.2) (0.49,0.66) .. controls (0.59,0.50) and (0.78,0.50) .. (0.78,0.2) (0.49,0.66) -- (0.54,1.0);
+\node[bod] at (0.54,1.16) {}; \node[bra] at (0,0.16) {}; \node[ket] at (0.78,0.16) {};
+\end{scope}
+\draw[tu] (1.14,0.92) .. controls (1.94,0.92) and (1.94,0.3) .. (1.14,0.3);
+\begin{scope}[opacity=1, transparency group]
+\draw[leg] (4.97,0.66) .. controls (4.87,0.50) and (4.68,0.50) .. (4.68,0.2) (4.97,0.66) .. controls (5.07,0.50) and (5.46,0.50) .. (5.46,0.2) (4.97,0.66) -- (4.92,1.0);
+\node[bod] at (4.92,1.16) {}; \node[ket] at (4.68,0.16) {}; \node[bra] at (5.46,0.16) {};
+\end{scope}
+\draw[tu] (4.32,0.92) .. controls (3.52,0.92) and (3.52,0.3) .. (4.32,0.3);
+\draw[cl] (1.74,0.61) -- (3.72,0.61);
+\node[hg] at (1.74,0.61) {4};
+\node[hg] at (3.72,0.61) {4};
+\node[anchor=south] at (2.73,0.77) {one $(4,4)$ link};
+\draw[ax] (6.15,-0.1) -- ++(0.42,0) node[right, inner sep=1pt] {$x$}; \draw[ax] (6.15,-0.1) -- ++(0,0.42) node[above, inner sep=1pt] {$t$};
+\draw[ctHiggs, line width=1.8pt, densely dashed] (6.95,0.35) -- (7.45,1.1);
+\draw[wl] (6.6,0) -- (6.95,0.35) -- (6.55,0.75); \draw[wl] (7.8,0.75) -- (7.45,1.1) -- (7.8,1.45);
+\node[hd] at (6.95,0.35) {};
+\node[hd] at (7.45,1.1) {};
+\end{scope}
+\begin{scope}[shift={(9.25,-7.86)}]
+\node[ket] at (0,1.62) {}; \node[bra] at (0,1.2) {}; \node[non] at (0,0.78) {}; \node[hg] at (0,0.3) {4};
+\node[anchor=west] at (0.3,1.62) {a dock that is a ket end};
+\node[anchor=west] at (0.3,1.2) {a dock that is a bra end};
+\node[anchor=west] at (0.3,0.78) {the other end, not measured};
+\node[anchor=west] at (0.3,0.3) {an inserted end, one end of a $(4,4)$ link of the condensate};
+\draw[hop] (4.75,1.5) .. controls (4.95,1.78) and (5.25,1.78) .. (5.45,1.5); \node[anchor=west] at (5.65,1.62) {a hop};
+\draw[tu] (4.9,1.36) .. controls (5.4,1.36) and (5.4,1.0) .. (4.9,1.0); \node[anchor=west] at (5.65,1.18) {a turn};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:walks}The kinds of walk (Table~\ref{tab:walks}), schematic, with the particles that later sections find to move so. Left, the particle along its links, its earlier positions faint. Right, its path in spacetime. Every hop runs at the speed of light, so only turns slow a particle. (a)--(d)~A body walks on its two ends. (e),~(f)~A carrier is a pair that is passed on whole, here the photon's and the $W$'s. (g)~The Higgs boson makes no hops. It is one link of the condensate, and two turns, at two points, take its two ends.}
+\end{figure*}

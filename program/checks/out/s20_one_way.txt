@@ -1,0 +1,18 @@
+one-rule-phases | the step from in to out | 120 | 120 | agrees
+one-rule-phases | the step where a hub is shed, with the relay | 60 | 60 | agrees
+one-rule-phases | the phase of the first step | 90 | 90 | agrees
+one-rule-phases | the phase of the second step | 30 | 30 | agrees
+one-rule-phases | the neutrinos' eta | 120 | 120 | agrees
+one-rule-phases | the same with the other way | -120 | -120 | agrees
+turn-moved-on | the part of the three that goes neither way | 0.833 | 0.8333333 | agrees
+turn-moved-on | the part of the five that goes neither way | 0 | 0.0 | agrees
+turn-moved-on | the nine states of the ring | 9 | 9 | agrees
+turn-moved-on | with those that a real rotation makes of them | 9 | 9 | agrees
+turn-moved-on | a complex change of basis leads out of the nine | True | True | agrees
+ring-one-site | the octet states that go one way | 8 | 8 | agrees
+ring-one-site | with those that a complex change of basis makes of them | 8 | 8 | agrees
+one-rule-phases | an operator that goes one way round a corner of a singlet ring makes a ring of the same way | True | True | agrees
+one-rule-phases | the sign of J for one way and for the other | (1, -1) | (1, -1) | agrees
+one-rule-phases | delta where J is positive | 264 | 264.4869 | agrees
+one-rule-phases | delta where J is negative | 96 | 95.51311 | agrees
+17 numbers: 17 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

@@ -1,0 +1,73 @@
+far-pairs | even chance at, 1/M_a | 1.5 | 1.489392 | agrees
+far-pairs | chance at 5/M_a | 6e-39 | 5.829518e-39 | agrees
+far-pairs | one second, power of ten | 171 | 171.3363 | agrees
+far-pairs | a, m^2 | 7.24e-70 | 7.242779e-70 | agrees
+monogamy-links | one end | 1.585 | 1.584963 | agrees
+monogamy-links | two ends of one junction | 1.585 | 1.584963 | agrees
+monogamy-links | one of each | 2.918 | 2.918296 | agrees
+monogamy-links | I_3 of two junctions | -1.082 | -1.081704 | agrees
+monogamy-links | I_3 of a ququart | 0.245 | 0.2451125 | agrees
+large-wormholes | bits in the Sun's matter | 3e58 | 3.428347e+58 | agrees
+large-wormholes | bits of its horizon | 1.5e77 | 1.51323e+77 | agrees
+old-hole-ends | light through a shell, us | 10 | 9.850982 | agrees
+old-hole-ends | curvature in one bit | 3e-76 | 2.876705e-76 | agrees
+old-hole-ends | ticks for two trillionths of a meter | 5e22 | 4.500571e+22 | agrees
+old-hole-ends | ln N, about | 1.8e2 | 177.7133 | agrees
+old-hole-ends | matter through the final horizon, suns a second | 1.3e5 | 126971.6 | agrees
+old-hole-ends | time for a bit, r_s/c | 4e2 | 409.9205 | agrees
+old-hole-ends | partner still inside | 0.004 | 0.003831954 | agrees
+old-hole-ends | Kerr, volume for each v | 24.6 | 24.61572 | agrees
+old-hole-ends | records of ten suns, power of ten | 237 | 237.2277 | agrees
+old-hole-ends | curvature near the center | 1.54 | 1.539601 | agrees
+old-hole-ends | volume ahead, over t^4 | 0.39 | 0.3889634 | agrees
+old-hole-ends | time left at 1/a | 1.24 | 1.240806 | agrees
+old-hole-ends | of a tick, the spacing | 0.75 | 0.75144 | agrees
+old-hole-ends | records ahead | 0.12 | 0.1243489 | agrees
+old-hole-ends | none | 0.88 | 0.8830717 | agrees
+old-hole-ends | one over the inner surface gravity, us | 39 | 39.43152 | agrees
+old-hole-ends | a factor of ten, ms | 0.09 | 0.09079443 | agrees
+old-hole-ends | black hole of one bit, Planck masses | 0.235 | 0.2348593 | agrees
+old-hole-ends | of two | 0.332 | 0.3321412 | agrees
+old-hole-ends | bits of half a unit of spin | 4.5 | 4.53236 | agrees
+old-hole-ends | six bits, Planck masses | 0.575 | 0.5752855 | agrees
+old-hole-ends | the same, J | 1.1e9 | 1.125305e+09 | agrees
+old-hole-ends | radius at half its bits | 0.71 | 0.7071068 | agrees
+old-hole-ends | mass of two bits, kg | 7e-9 | 7.228836e-09 | agrees
+old-hole-ends | ways of a thing of this mass, bits | 3.2e61 | 3.166768e+61 | agrees
+old-hole-ends | remnants excluded above, kg | 2.3e22 | 2.348637e+22 | agrees
+old-hole-ends | its radius, um | 35 | 34.88271 | agrees
+old-hole-ends | slow leak of 5e11 kg, years | 4e28 | 3.600808e+28 | agrees
+old-hole-ends | in the age of the universe, 10^7 kg | 1 | 1.244281 | agrees
+old-hole-ends | proton in a sum over geometries, years, power of ten | 45 | 44.80432 | agrees
+old-hole-ends | bits at half of 100 ends | 49.6 | 49.59097 | agrees
+old-hole-ends | at the end | 90.7 | 90.67629 | agrees
+old-hole-ends | pairings of 8 ends | 105 | 105 | agrees
+old-hole-ends | pairs of what fell in | 3e39 | 2.97377e+39 | agrees
+sec:s-cosmology | entropy for each photon | 7.077 | 7.077086 | agrees
+sec:s-cosmology | binding of helium | 0.18% | 0.001834693 | agrees
+beginning | energy in a horizon, GeV | 4e25 | 3.65124e+25 | agrees
+first-loop | ticks severed by half of 48 qubits | 24 | 24.51064 | agrees
+first-loop | qubits alone by chance, power of ten | -29 | -28.8136 | agrees
+first-loop | a line of 20 ways, times as common, 10^9 | 1e9 | 1.196845e+09 | agrees
+first-loop | energy of the plateau, M_a^4 | 3e-14 | 2.819245e-14 | agrees
+first-loop | one unit on 4 pi bits, M_a | 0.32 | 0.3183099 | agrees
+first-loop | above the zero, times | 35 | 35.22741 | agrees
+first-loop | one unit on 22 bits, M_a | 0.24 | 0.2405712 | agrees
+first-loop | body thinned by e to | 240 | 240 | agrees
+first-loop | e-folds on the plateau, one unit on 22 bits, at least | 80 | 81.37916 | agrees
+cosmo-open | e-folds on the plateau at M_a | 2.4e4 | 24296.2 | agrees
+cosmo-open | one unit on 4 pi bits, e-folds | 260 | 266.2003 | agrees
+cosmo-open | on 20 bits | 115 | 114.8651 | agrees
+cosmo-open | on 22 bits | 98 | 97.69315 | agrees
+shape-of-space | light of today comes farther by | 0.33 | 0.3617474 | agrees | a third
+shape-of-space | e-folds of a flat start | 4.4e3 | 4376.39 | agrees
+shape-of-space | width today, power of ten | 1870 | 1867.355 | agrees
+shape-of-space | the largest | 7600 | 7569.281 | agrees
+shape-of-space | the smallest | 40 | 39.78616 | agrees
+shape-of-space | difference of the quadrupole, power of ten | -155 | -155.7447 | agrees
+shape-of-space | the whole at least wider by, power of ten | 15 | 15.39897 | agrees
+growth-follows | entropy of an electron today | 2.2e39 | 2.236504e+39 | agrees
+growth-follows | times more by the growth | 1e6 | 3592132 | agrees
+least-flux-beginning | excess if each drew its sign, power of ten | -40 | -40.23658 | agrees
+least-flux-beginning | loops at random | 0.111 | 0.1111111 | agrees
+72 numbers: 72 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

@@ -1,0 +1,75 @@
+\begin{figure*}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctWeak}{HTML}{009E73}
+\begin{tikzpicture}[x=1cm, y=1cm, every node/.style={font=\footnotesize},
+  site/.style={draw, circle, line width=0.7pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.6mm}, d3/.style={site, minimum size=4.3mm}, d4/.style={site, minimum size=5.2mm},
+  dk/.style={d2, fill=black, text=white}, dark/.style={black!35},
+  kout/.style={-{Stealth[length=5pt, width=4.8pt]}, line width=0.9pt}, kin/.style={{Stealth[length=5pt, width=4.8pt]}-, line width=0.9pt},
+  wv/.style={ctTick, line width=1.1pt}, sp/.style={ctTick, line width=1.3pt, -{Stealth[length=4.4pt, width=4.6pt]}},
+  bd/.style={inner sep=0pt, anchor=base}, bl/.style={bd, anchor=base west}, br/.style={bd, anchor=base east}]
+\newcommand{\band}[7]{\fill[#1] (#2,{#3+#4}) .. controls ({(#2+5.1)/2},{#3+#4}) and ({(#2+5.1)/2},{#5+#6}) .. (5.1,{#5+#6}) -- (#7,{#5+#6}) -- (#7,{#5-#6})
+  -- (5.1,{#5-#6}) .. controls ({(#2+5.1)/2},{#5-#6}) and ({(#2+5.1)/2},{#3-#4}) .. (#2,{#3-#4}) -- cycle;}
+\newcommand{\blue}{
+  \fill[ctTick!14] (6.3,1.9) .. controls (5.75,1.9) and (5.75,1.445) .. (5.1,1.445) -- (5.1,0.275)
+    .. controls (6.025,0.275) and (6.025,0.51) .. (6.95,0.51) -- (6.95,0.65) -- cycle;
+  \foreach \y in {1.28,0.86,0.44} \fill[ctTick!14] (5.11,\y-0.165) rectangle (0.2,\y+0.165);
+  \foreach \y in {1.07,0.65} \fill[white] (5.55,\y) -- (5.09,\y+0.045) -- (5.09,\y-0.045) -- cycle;}
+\newcommand{\body}{
+  \coordinate (A) at (7.95,1.8); \coordinate (C) at (7.15,1.65); \coordinate (B) at (7.7,1.0); \coordinate (w) at (6.3,1.9); \coordinate (v) at (6.95,0.65);
+  \band{ctWeak!32}{6.95}{0.69}{0.045}{1.75}{0.165}{-0.02}
+  \draw[dark, line width=2.4pt] (A) -- (B) -- (C) -- cycle; \draw[line width=1pt] (C) -- (w) (B) -- (v);}
+\newcommand{\sites}{
+  \draw[dark, line width=1.9pt] (K) -- (P) (K) -- (R) (K) -- (D); \draw[line width=0.6pt] (P) -- (R);
+  \node[d4] at (K) {4}; \foreach \p in {A,B,C} \node[d3] at (\p) {3};
+  \foreach \p in {P,R,D} \node[d2] at (\p) {2}; \foreach \p in {w,v} \node[dk] at (\p) {2};
+  \draw[kout] (6.11,1.9) -- (5.68,1.9); \draw[kin] (6.76,0.65) -- (6.33,0.65);}
+\foreach \s in {-1,1} {
+\begin{scope}[xscale=\s]
+  \coordinate (K) at (7.95,2.62); \coordinate (P) at (8.65,2.97); \coordinate (R) at (8.7,2.22); \coordinate (D) at (6.85,2.75);
+  \blue
+  \band{black!14}{6.85}{2.81}{0.06}{2.98}{0.165}{-0.02}
+  \band{ctLight!22}{6.85}{2.69}{0.06}{2.57}{0.165}{-0.02}
+  \band{ctLight!55}{6.3}{1.93}{0.06}{2.24}{0.085}{-0.02}
+  \band{ctLight!55}{6.95}{0.77}{0.035}{2.08}{0.085}{-0.02}
+  \body \draw[dark, line width=3.6pt] (A) -- (K); \sites \draw[kout] (6.66,2.75) -- (6.23,2.75);
+\end{scope}
+\begin{scope}[xscale=\s, yscale=-1]
+  \coordinate (S) at (7.65,2.6); \coordinate (K) at (8.05,3.35); \coordinate (P) at (8.65,2.88); \coordinate (R) at (8.7,3.66); \coordinate (D) at (6.95,3.45);
+  \blue
+  \band{ctLight!55}{6.3}{1.95}{0.05}{2.16}{0.058}{-0.02}
+  \band{ctLight!55}{6.95}{0.77}{0.035}{2.05}{0.058}{-0.02}
+  \band{ctLight!55}{7.65}{2.48}{0.04}{2.27}{0.058}{-0.02}
+  \band{ctColor!45}{7.65}{2.58}{0.05}{2.57}{0.165}{-0.02}
+  \band{black!14}{7.65}{2.68}{0.04}{2.98}{0.165}{-0.02}
+  \band{ctLight!22}{7.65}{2.755}{0.03}{3.31}{0.085}{-0.02}
+  \band{ctLight!22}{6.95}{3.45}{0.05}{3.47}{0.085}{-0.02}
+  \body \draw[dark, line width=2.4pt] (A) -- (S); \draw[dark, line width=3.6pt] (S) -- (K);
+  \draw[ctColor, line width=2pt, -{Stealth[length=6.4pt, width=6.4pt]}] (S) -- (6.35,2.6);
+  \node[d3] at (S) {3}; \sites \draw[kin] (6.76,3.45) -- (6.33,3.45);
+\end{scope}}
+\foreach \y/\t/\v in {2.98/{lepton number}/$1$, 2.57/{hypercharge}/{$-1/2$}, 2.16/{electric charge}/$-1$, 1.75/{weak isospin}/{$-1/2$},
+  -1.75/{weak isospin}/{$-1/2$}, -2.16/{electric charge}/{$-1/3$}, -2.57/{color}/red, -2.98/{baryon number}/{$1/3$}, -3.39/{hypercharge}/{$+1/6$}} {
+  \node[bd] at (0,\y-0.08) {\t}; \foreach \x in {-4.82,4.82} \node[bd] at (\x,\y-0.08) {\v};}
+\foreach \y/\t/\a/\b in {1.28/energy/8/4, 0.86/momentum/7/1, 0.44/spin/{+1/2}/{-1/2}, -0.44/spin/{-1/2}/{+1/2}, -0.86/momentum/3/9, -1.28/energy/7/11} {
+  \node[bd] at (-4.82,\y-0.08) {$\a$}; \node[bd] at (4.82,\y-0.08) {$\b$};
+  \node[bl] at (-4.38,\y-0.08) {\t}; \node[br] at (4.38,\y-0.08) {\t};}
+\foreach \y/\p/\q in {1.28/8/4, 0.86/7/1, -0.86/3/9, -1.28/7/11} {
+  \draw[wv] plot[domain=-2.75:-0.3, samples=120] (\x,{\y+0.11*sin(360*\p*(\x+2.75)/2.45)});
+  \draw[wv] plot[domain=0.3:2.75, samples=120] (\x,{\y+0.11*sin(360*\q*(\x-0.3)/2.45)});}
+\foreach \y/\s in {0.44/1, -0.44/-1} \foreach \x in {0.65,1.125,1.6,2.075,2.55} {
+  \draw[sp] (-\x,{\y-0.13*\s}) -- (-\x,{\y+0.13*\s}); \draw[sp] (\x,{\y+0.13*\s}) -- (\x,{\y-0.13*\s});}
+\fill[black!22, rounded corners=6pt] (-0.3,-1.15) rectangle (0.3,1.15);
+\draw[ctLight, line width=3pt] (0,0.8) -- (0,-0.8);
+\node[d2] at (0,0.8) {2}; \node[d3] at (0,-0.8) {3};
+\draw[dashed, line width=0.7pt, rounded corners=8pt] (-0.42,-1.3) rectangle (0.42,1.3);
+\foreach \x in {-3.05,3.05} \node[bd] at (\x,-0.08) {sum: energy $15$, momentum $10$, spin $0$};
+\node[bd] at (0,3.4) {{\small\textbf{one swap}} turns no end, and nothing records its time, its point, or its basis};
+\node[bd, font=\small] at (-8.0,3.4) {\textbf{before}}; \node[bd, font=\small] at (8.0,3.4) {\textbf{after}};
+\foreach \x in {-8.02,8.02} {\node[bd] at (\x,0.32) {\textbf{electron}}; \node[bd] at (\x,-0.39) {\textbf{down quark}};}
+\node[bd] at (-6.75,3.06) {dark doublet}; \node[bd] at (-6.75,-3.85) {dark doublet};
+\node[bd] at (-6.55,2.2) {dock}; \node[bd] at (-6.7,-2.3) {dock};
+\node[bd] at (-6.95,-0.08) {weak docks}; \node[bd] at (-7.1,-3.12) {string};
+\end{tikzpicture}
+\caption{\label{fig:conserved}Where the pairs hold the conserved quantities, and why a swap keeps them. An electron and a down quark (Fig.~\ref{fig:webs}) exchange a photon, the pair that the swap finds (shaded). Each band leads from the ends that show a quantity to the same ends after the swap. Arrows leave ket ends and enter bra ends, and every end stays what it is, so each body keeps its charges. Energy and momentum, the turns of the phase per time and per length (waves, with chosen values), and angular momentum, here the spins, pass from body to body, and only their sums stay (Theorem~\ref{thm:kept}).}
+\end{figure*}

@@ -1,0 +1,30 @@
+\begin{figure*}[tp]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\scriptsize},
+ pan/.style={font=\small,anchor=north west,inner sep=0pt}, ti/.style={anchor=north,inner sep=0pt,align=center},
+ body/.style={circle,fill=black,draw=black,line width=0.8pt,inner sep=0pt,minimum size=5.5pt}, open/.style={body,fill=white}, ah/.style={-{Stealth[length=3.6pt,width=3.4pt]}},
+ rec/.style={circle,fill=black,inner sep=0pt,minimum size=3pt}, ray/.style={ctLight,line width=0.9pt,decorate,decoration={snake,amplitude=1.1pt,segment length=5pt,post length=3pt}}]
+\newcommand{\ra}{\draw[line width=1.1pt] (155:0.42) -- (-25:0.42); \node[body] at (155:0.42) {}; \node[body] at (-25:0.42) {}; \draw[black!70,line width=0.5pt,ah] (-14:0.55) arc (-14:22:0.55); \draw[black!70,line width=0.5pt,ah] (166:0.55) arc (166:202:0.55);}
+\newcommand{\rb}{\draw[line width=1.1pt,dash pattern=on 2.6pt off 1.6pt] (65:0.42) -- (245:0.42); \node[open] at (65:0.42) {}; \node[open] at (245:0.42) {};}
+\newcommand{\arms}{\foreach \a/\b/\w/\c in {0.78/1.02/1.7/100,1.02/1.26/1.5/90,1.26/1.50/1.3/75,1.50/1.74/1.1/58,1.74/1.98/0.9/40,1.98/2.22/0.8/24}
+ {\foreach \s in {250,70} {\draw[ctTick!\c,line cap=round,line width=\w pt] plot[domain=\a:\b,samples=26,variable=\t] ({\s-300*\t}:\t);}}}
+\newcommand{\darms}{\foreach \a/\b/\w/\c/\x/\y/\z in {0.78/1.02/1.7/100/3.071/2.413/1.535,1.02/1.26/1.5/90/3.306/2.598/1.653,1.26/1.5/1.3/75/3.099/2.435/1.550,1.5/1.74/1.1/58/3.266/2.566/1.633,1.74/1.98/0.9/40/3.120/2.451/1.560,1.98/2.22/0.8/24/3.248/2.552/1.624}
+ {\foreach \s in {340,160} {\draw[ctTick!\c,line width=\w pt,dash pattern=on \x pt off \y pt,dash phase=\z pt] plot[domain=\a:\b,samples=60,variable=\t] ({\s-300*\t}:\t);}}}
+\newcommand{\hd}[1]{{\footnotesize\textbf{#1}}\\[1pt]}
+\begin{scope}
+\node[pan] at (-2.75,2.2) {(a)}; \darms\arms\rb\ra
+\node[ti] at (0,-2.5) {\hd{If the metric were quantized}each alternative would radiate};
+\end{scope}
+\begin{scope}[shift={(6,0)}]
+\node[pan] at (-2.75,2.2) {(b)}; \rb\ra
+\node[ti] at (0,-2.5) {\hd{In our theory}one geometry follows the mean, whose quadrupole is still};
+\end{scope}
+\begin{scope}[shift={(12,0)}]
+\node[pan] at (-2.75,2.2) {(c)}; \arms\ra
+\draw[ray,ah] (-0.5,0.3) -- (-2.15,1.2); \node[rec] at (-2.25,1.25) {}; \node[anchor=south] at (-2.25,1.3) {record};
+\node[ti] at (0,-2.5) {\hd{Once a record separates the two}the wave is that of the one recorded};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:waves}Gravitational waves without quanta. A rotor turns in two equally likely alternatives, a quarter turn apart (solid and dashed), which no record separates in (a) and (b). The arms are the crests of its waves. In the mean, the turning quadrupoles of the two alternatives cancel, so in (b), no quadrupole wave is sent [Eq.~(\ref{eq:meanwave})].}
+\end{figure*}

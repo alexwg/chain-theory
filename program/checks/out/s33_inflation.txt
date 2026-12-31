@@ -1,0 +1,218 @@
+primordial-perturbations | coasting, share of the amplitude | 0.15% | 0.001531018 | agrees
+primordial-perturbations | A_s if V0-V falls as the power 1 | 0.25 | 0.2526816 | agrees
+primordial-perturbations | A_s if V0-V falls as the power 3 | 10 | 10.1464 | agrees
+primordial-perturbations | power that the measured A_s asks for | 1.994 | 1.994261 | agrees
+primordial-perturbations | its error | 0.006 | 0.005980156 | agrees
+primordial-perturbations | two units together, A_s | 33 | 32.60157 | agrees
+primordial-perturbations | the same, n_s | 0.969 | 0.9692686 | agrees
+primordial-perturbations | the same on the run | 2.64 | 2.639035 | agrees
+primordial-perturbations | V there | 0.62 | 0.6210736 | agrees
+primordial-perturbations | half the units at the zero | 2.98 | 2.982549 | agrees
+primordial-perturbations | mass inside a spread source, H | 84 | 84.28219 | agrees
+primordial-perturbations | source out to 1.16, sigma | -2 | -2.287627 | agrees
+primordial-perturbations | the same, percent | -2% | -0.02513519 | agrees
+primordial-perturbations | source out to twice | 1.77 | 1.76733 | agrees
+primordial-perturbations | n_s for q=4/3, Planck 2018's error | +2.5 | 2.516782 | agrees
+primordial-perturbations | the same, latest fit | +1.5 | 1.505853 | agrees
+primordial-perturbations | n_s for q=8/5, Planck 2018's error | +1.3 | 1.340102 | agrees
+primordial-perturbations | the same, latest fit | +0.1 | 0.0938367 | agrees
+primordial-perturbations | n_s for q=5/3, Planck 2018's error | +1.0 | 1.04014 | agrees
+primordial-perturbations | the same, latest fit | -0.3 | -0.2661179 | agrees
+primordial-perturbations | n_s for q=3/2, Planck 2018's error | +1.8 | 1.789042 | agrees
+primordial-perturbations | the same, latest fit | +0.6 | 0.6325645 | agrees
+primordial-perturbations | root of V harmonic | 1.54 | 1.542692 | agrees
+primordial-perturbations | square of V harmonic | 2.97 | 2.971575 | agrees
+primordial-perturbations | e-folds from the pivot to the end | 54.43 | 54.4277 | agrees
+primordial-perturbations | reheating, 10^15 GeV | 1.21 | 1.209847 | agrees
+primordial-perturbations | H at the pivot over the end | 1.048 | 1.0479 | agrees
+primordial-perturbations | n_s | 0.9724 | 0.972414 | agrees
+primordial-perturbations | n_s, leading | 0.97244 | 0.9724417 | agrees
+primordial-perturbations | first term of the e-folds | 54.38 | 54.38091 | agrees
+primordial-perturbations | second term | 0.05 | 0.04678842 | agrees
+primordial-perturbations | the same by the free fall | 0.05 | 0.04635509 | agrees
+primordial-perturbations | units at the zero | 5.40e9 | 5.403309e+09 | agrees
+primordial-perturbations | the plateau's own H over the pivot's | 0.05% | 0.0004981433 | agrees
+primordial-perturbations | with the H of the end | 2.23 | 2.233105 | agrees
+primordial-perturbations | A_s, units in fours | 4.18 | 4.180343 | agrees
+primordial-perturbations | A_s, counted with one half | 2.55 | 2.546153 | agrees
+primordial-perturbations | A_s, spread at the exit; two e-folds | 1.53 | 1.531892 | agrees
+primordial-perturbations | A_s, three e-folds | 1.26 | 1.26449 | agrees
+primordial-perturbations | A_s, an e-fold of area | 2.98 | 2.982549 | agrees
+primordial-perturbations | A_s, a hundred relics | 0.27 | 0.2692614 | agrees
+primordial-perturbations | A_s, units of the coupling G m^2 | 4.44 | 4.443723 | agrees
+primordial-perturbations | horizon's bits over the relic's sphere | 23 | 23.15526 | agrees
+primordial-perturbations | A_s, no mass recorded | 0.50 | 0.49717 | agrees
+primordial-perturbations | A_s, the plateau's own horizon | 0.56 | 0.5627628 | agrees
+primordial-perturbations | radius of the sphere by A_s, 1 sigma | 1.000 | 0.999544 | agrees | A_s goes as the radius to -0.962
+primordial-perturbations | radius of the sphere by A_s, 1 sigma | 1.023 | 1.022649 | agrees | A_s goes as the radius to -0.962
+primordial-perturbations | chance that a relic holds a quantum, by A_s, over ours | 0.98 | 0.9784216 | agrees
+primordial-perturbations | its error | 0.02 | 0.0226129 | agrees
+primordial-perturbations | where the formula is taken, e-folds before k = aH | 0.73 | 0.7296372 | agrees
+primordial-perturbations | bits of a black hole as heavy as a relic | 1e-11 | 1.173394e-11 | agrees
+primordial-perturbations | spheres side by side | 100 | 111.4229 | agrees
+primordial-perturbations | path on the electron's own sphere | 48 | 48.07877 | agrees
+primordial-perturbations | crossed with | 0.35 | 0.3508477 | agrees
+primordial-perturbations | Lambda with a mass recorded, power of ten | 41.8 | 41.76069 | agrees
+primordial-perturbations | taken by a black sphere, l=0 | 0.90 | 0.8973145 | agrees
+primordial-perturbations | taken by a black sphere, l=1 | 0.04 | 0.04260995 | agrees
+primordial-perturbations | taken by a black sphere, l=2 | 2e-4 | 0.0001934502 | agrees
+primordial-perturbations | zero on a horizon, M_a | 1.13 | 1.128379 | agrees
+primordial-perturbations | one unit, A_s too high by | 7e4 | 73507.21 | agrees
+primordial-perturbations | zero out of reach, units | 3e14 | 2.756722e+14 | agrees
+primordial-perturbations | number times coupling at the zero | 1e-4 | 0.0001510323 | agrees
+primordial-perturbations | factor of the exact modes | 0.988 | 0.9874612 | agrees
+primordial-perturbations | lowered by, percent | 0.8% | 0.008573088 | agrees
+primordial-perturbations | tau | 0.064 | 0.06381346 | agrees
+primordial-perturbations | tau, sigma | 0.9 | 0.8816317 | agrees
+primordial-perturbations | tau, percent | 9% | 0.08711182 | agrees
+primordial-perturbations | frees at the pivot, H | 0.0029 | 0.00292403 | agrees
+primordial-perturbations | counts above the zero, over it, down to which a quantum fits | 3e-5 | 2.72084e-05 | agrees
+relic-sphere | chance to miss at the whole count below the zero | 6e-11 | 6.046652e-11 | agrees
+relic-sphere | a quantum found at the zero, if all places counted alike | 0.63 | 0.6322625 | agrees
+primordial-perturbations | standard deviations of a perturbation of 0.7 | 15000 | 15153.92 | agrees
+primordial-perturbations | speed of sound that the measured A_s asks for | 1.01 | 1.010544 | agrees
+primordial-perturbations | its error | 0.01 | 0.01098745 | agrees
+primordial-perturbations | mass along the roll, H^2 | -0.041 | -0.0413375 | agrees
+primordial-perturbations | nats that the horizon gains in an e-fold | 9.3e8 | 9.25558e+08 | agrees | slow roll, 2/A_s; the exact roll gives 9.53e+08
+primordial-perturbations | their spread | 4.3e4 | 43024.6 | agrees | exact roll 4.37e+04
+primordial-perturbations | the size 2/S, too small | 1e5 | 109198.4 | agrees
+primordial-perturbations | nats from the far plateau to the pivot | 1e11 | 1.007499e+11 | agrees
+primordial-perturbations | change of dS/dN in one nat, of itself | 3e-11 | 2.977672e-11 | agrees
+primordial-perturbations | record 0.73 e-folds earlier | 2% | 0.02011758 | agrees
+primordial-perturbations | mass across the roll, H^2 | 0.014 | 0.01377917 | agrees
+primordial-perturbations | non-Gaussianity | 0.011 | 0.01148264 | agrees
+primordial-perturbations | the same by the tilt | 0.011 | 0.01149418 | agrees
+primordial-perturbations | a unit frees H, e-folds before the end | 0.16 | 0.1591549 | agrees
+condensation-end | bits of the plateau's horizon | 1.5e14 | 1.47664e+14 | agrees
+condensation-end | in motion at the pivot | 0.15% | 0.001531018 | agrees
+condensation-end | in motion at the stop | 82% | 0.819524 | agrees
+condensation-end | in motion at the zero | 91% | 0.9097614 | agrees
+condensation-end | heat kept, in H | 23 | 22.64295 | agrees
+condensation-end | from the stop to the zero | 0.0071 | 0.0071195 | agrees
+condensation-end | to the heat | 9e-4 | 0.0009155087 | agrees
+condensation-end | A_s before the 0.4% | 2.142 | 2.142333 | agrees
+condensation-end | A_s, end at the stop | 2.116 | 2.116103 | agrees
+condensation-end | A_s, end 0.005 later | 2.131 | 2.130687 | agrees
+condensation-end | energy of a Hubble volume, GeV | 3.7e25 | 3.65124e+25 | agrees
+condensation-end | units at the stop | 1.4e10 | 1.424799e+10 | agrees
+condensation-end | for each, H_e | 1.3e3 | 1255.471 | agrees
+condensation-end | quanta of the plasma | 1.0e10 | 1.014537e+10 | agrees
+condensation-end | each at so many temperatures | 3 | 2.97469 | agrees
+condensation-end | quanta of motion for each of the plasma | 400 | 372.812 | agrees
+condensation-end | Lambda's share of the plateau | 3e-109 | 3.084384e-109 | agrees
+condensation-end | 100 theta falls by, for each s | 0.10 | 0.1015195 | agrees
+condensation-end | 0.01 as matter, densities | 0.7% | 0.007471945 | agrees
+condensation-end | the same, the angle in Planck 2018's errors | 2.5 | 2.456116 | agrees
+condensation-end | 0.1 as matter, omega_b, sigma | 17 | 17.12707 | agrees | 11 by Planck 2018's 0.00015; the same section's 6.6 and 1.7 take today's 0.000095
+condensation-end | 0.1, vacuum to radiation, sigma | 33 | 33.0166 | agrees | the same
+condensation-end | s by Planck's three values | -0.0052 | -0.00562261 | agrees | our own errors taken without their ties
+condensation-end | its error | 0.0025 | 0.002739542 | agrees
+condensation-end | as matter | 0.0035 | 0.003466667 | agrees
+condensation-end | motion allowed | 0.004 | 0.003748407 | agrees
+condensation-end | left by the least time | 4.6e-4 | 0.0004577543 | agrees
+condensation-end | motion that the data would like, 10^-3 | 2.6 | 2.60867 | agrees
+condensation-end | its error | 1.2 | 1.19285 | agrees
+condensation-end | the angle at a sudden end, sigma | -3.0 | -3.043494 | agrees
+condensation-end | densities higher by | 0.07% | 0.0006866315 | agrees
+condensation-end | the angle, heat at the worst moment, Planck 2018's errors | -4.2 | -4.243984 | agrees
+condensation-end | densities, lowest | -0.35% | -0.003546926 | agrees
+condensation-end | densities, highest | 0.12% | 0.001223223 | agrees
+condensation-end | the last 0.004 | 0.13% | 0.001223223 | agrees
+condensation-end | plateau lower at most | 2.4% | 0.02346077 | agrees
+condensation-end | A_s, closings and heat at the stop, Planck 2018's errors | 0.6 | 0.5853298 | agrees
+condensation-end | at the zero | 1.5 | 1.477875 | agrees
+condensation-end | a wait as matter, two of Planck's errors | 0.007 | 0.007116434 | agrees | with the 0.4% taken off
+condensation-end | relics, share of the energy | 5e-25 | 4.777964e-25 | agrees
+condensation-end | 4 more kinds, share | 3.6% | 0.03611738 | agrees
+condensation-end | in N_eff | 0.11 | 0.1070885 | agrees
+condensation-end | densities | 2.8% | 0.02797343 | agrees
+condensation-end | omega_b, sigma | 6.6 | 6.630583 | agrees
+condensation-end | 1 more kinds, share | 0.9% | 0.009280742 | agrees
+condensation-end | in N_eff | 0.03 | 0.02677212 | agrees
+condensation-end | densities | 0.7% | 0.007017566 | agrees
+condensation-end | omega_b, sigma | 1.7 | 1.663384 | agrees
+condensation-end | a unit near the zero, H_e | 3600 | 3638.921 | agrees
+condensation-end | three quanta to a closing | 4e-9 | 3.548415e-09 | agrees
+condensation-end | curvature at the zero, H_e | 216 | 216.3372 | agrees
+condensation-end | decay by gravity, a hundred kinds | 3e-5 | 2.830113e-05 | agrees
+condensation-end | bits through the middle of 32 | 4.50 | 4.501753 | agrees
+condensation-end | a final horizon | 1.2e3 | 1222.603 | agrees
+condensation-end | units free less than H until, before the stop | 0.4 | 0.3773352 | agrees
+condensation-end | least time, e-folds | 9.2e-4 | 0.0009155087 | agrees
+condensation-end | densities at 0.017 e-folds | 1.3% | 0.01275 | agrees
+condensation-end | energy of the ball, H_e | 1.7e3 | 1715.763 | agrees
+condensation-end | 1/T over E | 0.6 | 0.6366198 | agrees
+condensation-end | a cycle of the heat, e-folds | 3.5e-3 | 0.003533526 | agrees
+condensation-end | way of the motion | 0.1 | 0.1090679 | agrees
+condensation-end | the zero: H ratio | 1.048 | 1.0479 | agrees
+condensation-end | the zero: A_s | 2.142 | 2.142333 | agrees
+condensation-end | the zero: sigma | +1.5 | 1.477988 | agrees
+condensation-end | the zero: percent | +2.1% | 0.02069184 | agrees
+condensation-end | 0.0 before the stop: H ratio | 1.035 | 1.035223 | agrees
+condensation-end | 0.0 before the stop: A_s | 2.116 | 2.116103 | agrees
+condensation-end | 0.0 before the stop: sigma | +0.6 | 0.5853298 | agrees
+condensation-end | 0.0 before the stop: percent | +0.8% | 0.008194617 | agrees
+condensation-end | 0.1 before the stop: H ratio | 1.013 | 1.013297 | agrees
+condensation-end | 0.1 before the stop: A_s | 2.076 | 2.075744 | agrees
+condensation-end | 0.1 before the stop: sigma | -0.8 | -0.7881513 | agrees
+condensation-end | 0.1 before the stop: percent | -1.1% | -0.01103412 | agrees
+condensation-end | 0.5 before the stop: H ratio | 1.006 | 1.005553 | agrees
+condensation-end | 0.5 before the stop: A_s | 2.082 | 2.082169 | agrees
+condensation-end | 0.5 before the stop: sigma | -0.6 | -0.5694781 | agrees
+condensation-end | 0.5 before the stop: percent | -0.8% | -0.007972694 | agrees
+condensation-end | 1.0 before the stop: H ratio | 1.004 | 1.003601 | agrees
+condensation-end | 1.0 before the stop: A_s | 2.106 | 2.106495 | agrees
+condensation-end | 1.0 before the stop: sigma | +0.3 | 0.2583702 | agrees
+condensation-end | 1.0 before the stop: percent | +0.4% | 0.003617183 | agrees
+condensation-end | 1.9 before the stop: H ratio | 1.002 | 1.002362 | agrees
+condensation-end | 1.9 before the stop: A_s | 2.155 | 2.155354 | agrees
+condensation-end | 1.9 before the stop: sigma | +1.9 | 1.921099 | agrees
+condensation-end | 1.9 before the stop: percent | +2.7% | 0.02689539 | agrees
+condensation-end | 3.0 before the stop: H ratio | 1.002 | 1.001729 | agrees
+condensation-end | 3.0 before the stop: A_s | 2.217 | 2.217463 | agrees
+condensation-end | 3.0 before the stop: sigma | +4.0 | 4.034762 | agrees
+condensation-end | 3.0 before the stop: percent | +5.6% | 0.05648666 | agrees
+condensation-end | units leaving: sigma | -0.6 | -0.6092695 | agrees
+condensation-end | units leaving: percent | -0.9% | -0.008529773 | agrees
+condensation-end | tilt moves by at most | 0.0014 | 0.001418438 | agrees
+condensation-end | greatest before the end | 0.07 | 0.07392 | agrees
+condensation-end | half of them in the last | 0.28 | 0.28212 | agrees
+condensation-end | nine tenths in the last | 0.84 | 0.83994 | agrees
+condensation-end | count 1.01 | 1.01 | 1.008261 | agrees
+condensation-end | H_e moves by | -0.03% | -0.0002912833 | agrees
+condensation-end | omega_b moves by | -0.04% | -0.0004368931 | agrees
+condensation-end | count 2.05 | 2.05 | 2.051801 | agrees
+condensation-end | H_e moves by | -2.5% | -0.02480189 | agrees
+condensation-end | omega_b moves by | -3.7% | -0.03697119 | agrees
+condensation-end | count 2.84 | 2.84 | 2.84234 | agrees
+condensation-end | H_e moves by | -3.6% | -0.03563419 | agrees
+condensation-end | omega_b moves by | -5.3% | -0.05297224 | agrees
+condensation-end | sum at the stop | 1.4 | 1.395187 | agrees
+condensation-end | on the plateau | 3.7 | 3.676051 | agrees
+condensation-end | energy of the last stage, M_a | 5e6 | 4979752 | agrees
+condensation-end | units that go | 9e9 | 8.844677e+09 | agrees
+condensation-end | in bit lengths | 2.5e4 | 25574.18 | agrees
+condensation-end | swaps | 3300 | 3288.628 | agrees
+condensation-end | entropy, closings at the stop | 0.35% | 0.003553231 | agrees
+condensation-end | climbs to | 2.8 | 2.803772 | agrees
+condensation-end | back after | 0.12 | 0.1152191 | agrees
+condensation-end | energy left | 0.92 | 0.9216718 | agrees
+condensation-end | densities lower, 1 returns | 25% | 0.2475966 | agrees
+condensation-end | A_s, 1 returns, the closings at the heat | 2.22 | 2.222584 | agrees
+condensation-end | densities lower, 2 returns | 36% | 0.3644201 | agrees
+condensation-end | A_s, 2 returns, the closings at the heat | 2.29 | 2.295335 | agrees
+condensation-end | densities lower, 3 returns | 44% | 0.4376742 | agrees
+condensation-end | A_s, 3 returns, the closings at the heat | 2.35 | 2.359308 | agrees
+condensation-end | count zero after the stop | 0.015 | 0.0155195 | agrees
+condensation-end | climbs to | 2.2 | 2.222265 | agrees
+condensation-end | count after 0.05 | 4.9 | 4.937606 | agrees
+perturbations-recorded | A_s if recorded at the end alone | 1.92 | 1.923229 | agrees
+perturbations-recorded | lower by | 10% | 0.1022725 | agrees
+perturbations-recorded | cone after one e-fold | 0.63 | 0.6321206 | agrees
+perturbations-recorded | after three | 0.95 | 0.9502129 | agrees
+perturbations-recorded | one unit more, of the plateau | 2e-10 | 1.850718e-10 | agrees
+perturbations-recorded | units at the zero size later, over j_end | 1.1 | 1.099189 | agrees
+perturbations-recorded | today, power of ten | 108 | 108.3463 | agrees
+perturbations-recorded | spread at the bit scale, mu | 16 | 16.47939 | agrees
+no-tensors | tensors of a quantized metric | 7.3e-5 | 7.326113e-05 | agrees
+217 numbers: 217 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

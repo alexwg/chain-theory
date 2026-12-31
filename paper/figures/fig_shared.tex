@@ -1,0 +1,47 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctYuk}{HTML}{CC79A7}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\footnotesize, inner sep=0pt},
+  qd/.style={line width=0.8pt, fill=white}, copy/.style={line width=0.5pt, rounded corners=3.4pt},
+  pale/.style={copy, fill=black!8, draw=black!45}, stub/.style={black!45, line width=0.7pt},
+  lv/.style={line width=1.4pt}, on/.style={fill=black}, off/.style={fill=white, draw=black, line width=0.6pt},
+  s2/.style={draw, circle, line width=0.8pt, fill=white, minimum size=3.9mm}, s3/.style={s2, minimum size=4.6mm}, s4/.style={s2, minimum size=5.4mm},
+  hd/.style={font=\small, anchor=base west}]
+\node[hd] at (0,0.90) {(a)~\textbf{A pair}}; \node[hd] at (0,-1.42) {(b)~\textbf{A shared qutrit}};
+\node[hd] at (6.75,0.90) {\textbf{in short}};
+\draw[qd] (1.55,0) circle (0.60); \draw[qd] (4.75,0) circle (0.48);
+\filldraw[copy, fill=ctLight!22, draw=ctLight!80!black] (1.65,0.39) rectangle (1.91,-0.39) (4.49,0.26) rectangle (4.75,-0.26);
+\draw[lv, ctLight] (1.78,0.25) -- (4.62,0.125) (1.78,0) -- (4.62,-0.125);
+\foreach \p in {(1.78,0.25),(1.78,0),(4.62,0.125),(4.62,-0.125)} \path[on] \p circle (0.055);
+\path[off] (1.78,-0.25) circle (0.055);
+\node[anchor=base] at (3.24,0.43) {$m=\min(3,2)=2$}; \node[anchor=west] at (2.32,-0.40) {left over};
+\draw[black!60, line width=0.4pt] (2.26,-0.38) -- (1.88,-0.28);
+\node[anchor=base] at (1.55,-0.90) {a qutrit}; \node[anchor=base] at (4.75,-0.90) {a qubit};
+\draw[line width=2.2pt, ctLight] (6.95,0) -- (7.95,0); \node[s3] at (6.95,0) {3}; \node[s2] at (7.95,0) {2};
+\begin{scope}[shift={(2.86,-2.76)}]
+\draw[qd] (0,0) circle (0.96) (-2.24,0) circle (0.48) (2.48,0) circle (0.68) (0,-2.14) circle (0.62);
+\draw[stub] (-2.56,0) -- (-2.86,0) (2.98,0) -- (3.36,0) (2.48,0.50) -- (2.48,0.86) (2.48,-0.50) -- (2.48,-0.86)
+  (0,-2.14) ++(210:0.42) -- ++(210:0.38) (0,-2.14) ++(330:0.42) -- ++(330:0.38);
+\filldraw[pale] (-2.65,0.20) rectangle (-2.45,-0.20) (2.89,0.20) rectangle (3.09,-0.20) (2.30,0.42) rectangle (2.70,0.62) (2.30,-0.42) rectangle (2.70,-0.62);
+\foreach \a in {210,330} \filldraw[pale, shift={(0,-2.14)}, rotate=\a] (0.34,-0.20) rectangle (0.54,0.20);
+\filldraw[copy, fill=ctLight!22, draw=ctLight!80!black] (-0.81,0.39) rectangle (-0.55,-0.39) (-2.20,0.26) rectangle (-1.94,-0.26);
+\filldraw[copy, fill=ctYuk!22, draw=ctYuk!80!black] (0.55,0.39) rectangle (0.81,-0.39) (1.92,0.51) rectangle (2.18,-0.51);
+\filldraw[copy, fill=ctColor!18, draw=ctColor!80!black] (-0.39,-0.55) rectangle (0.39,-0.81) (-0.39,-1.64) rectangle (0.39,-1.90);
+\draw[lv, ctLight] (-0.68,0.25) -- (-2.07,0.125) (-0.68,0) -- (-2.07,-0.125);
+\draw[lv, ctYuk] (0.68,0.25) -- (2.05,0.375) (0.68,0) -- (2.05,0.125) (0.68,-0.25) -- (2.05,-0.125);
+\draw[lv, ctColor] (-0.25,-0.68) -- (-0.25,-1.77) (0,-0.68) -- (0,-1.77) (0.25,-0.68) -- (0.25,-1.77);
+\foreach \p in {(-0.68,0.25),(-0.68,0),(-2.07,0.125),(-2.07,-0.125),(0.68,0.25),(0.68,0),(0.68,-0.25),(2.05,0.375),(2.05,0.125),(2.05,-0.125),
+  (-0.25,-0.68),(0,-0.68),(0.25,-0.68),(-0.25,-1.77),(0,-1.77),(0.25,-1.77)} \path[on] \p circle (0.055);
+\path[off] (-0.68,-0.25) circle (0.055) (2.05,-0.375) circle (0.055);
+\node[align=center] at (0,0.05) {one\\qutrit};
+\node[anchor=base] at (-1.36,0.38) {$m=2$}; \node[anchor=base] at (1.38,0.50) {$m=3$}; \node[anchor=west] at (0.42,-1.24) {$m=3$};
+\node[align=left, anchor=north west] at (-2.86,-1.06) {three copies\\of it, one for\\each pair};
+\end{scope}
+\begin{scope}[shift={(7.45,-2.76)}]
+\draw[stub] (-0.72,0) -- (-1.10,0) (0.74,0) -- (1.15,0) (0.74,0) -- (0.74,0.44) (0.74,0) -- (0.74,-0.44) (0,-0.84) -- ++(210:0.40) (0,-0.84) -- ++(330:0.40);
+\draw[line width=2.2pt, ctLight] (0,0) -- (-0.72,0); \draw[line width=4.5pt, ctYuk] (0,0) -- (0.74,0); \draw[line width=3.4pt, ctColor] (0,0) -- (0,-0.84);
+\node[s3] at (0,0) {3}; \node[s2] at (-0.72,0) {2}; \node[s4] at (0.74,0) {4}; \node[s3] at (0,-0.84) {3};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:shared}Shared qudits. (a)~A pair is entangled on $m$ levels (dots, joined by lines), as many as its smaller end has [Eq.~(\ref{eq:pair})]. (b)~A shared qudit has one copy of itself for each of its pairs, $d$ in all, and gray marks the further pairs of the partners (Sec.~\ref{p:valence-law-exclusion}). On the right, the same in the short form of later figures, with the dimension in each circle and each pair in the color of its type (Fig.~\ref{fig:types}).}
+\end{figure}

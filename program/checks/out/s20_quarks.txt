@@ -1,0 +1,257 @@
+formula | the open color twice, m_b/m_s | 144 | 143.6673 | agrees
+formula | six colors beside each record, 1/alpha(0) | 22.8 | 22.83933 | agrees
+formula | |V_us| with the label at 2.250 | 0.32 | 0.3198269 | agrees
+formula | |V_us| with the label at 0.667 | 0.09 | 0.09088906 | agrees
+formula | |V_us| with the label at 1.000 | 0.15 | 0.1474586 | agrees
+formula | |V_us| with the label at 1.732 | 0.256 | 0.2563508 | agrees
+formula | m_s/m_d with the label kept | 92 | 92.37274 | agrees
+formula | answers | 0.984 | 0.984375 | agrees | 63/64
+formula | latest data, label 1.494 | 90 | 92.70383 | agrees
+formula | label 1.506, published | 22 | 22.0254 | agrees
+formula | label 1.506, latest | 153 | 152.7974 | agrees
+closure-first-power | one way more in each quark network, latest | 112 | 112.2898 | agrees
+against-data | the ways weigh 6.08, latest | 105 | 104.7424 | agrees | the total
+formula | m_c/m_s with sqrt(8/9) | 11.54 | 11.54441 | agrees
+formula | errors | -6.2 | -6.197288 | agrees
+formula | with no share | 11.30 | 11.29581 | agrees
+formula | the top without its share, m_t/m_b | 129 | 129.3112 | agrees
+formula | |V_cb| with the entry as it is | 0.052 | 0.05151834 | agrees
+formula | the top with its string closed, GeV | 37 | 36.60545 | agrees | running mass
+formula | 319 ways alike, 1/alpha | 97.5 | 97.5047 | agrees
+formula | share 151/319, m_c/m_s | 12.13 | 12.12544 | agrees
+formula | M_d 12 | 0.1967 | 0.1967038 | agrees
+formula | M_d 23 | 2.8059 | 2.805915 | agrees
+formula | M_d 33 | 47.045 | 47.0448 | agrees
+formula | M_u 11 | 0.0672 | 0.0671988 | agrees
+formula | M_u 12 | 0.9453 | 0.9452915 | agrees
+formula | M_u 22 | 11.771 | 11.77142 | agrees
+formula | M_u 23 | 66.059 | 66.0592 | agrees
+formula | M_u 33 | 2803.5 | 2803.531 | agrees
+formula | eigenvalue | -0.04412 | -0.04412278 | agrees
+formula | eigenvalue | 0.8738 | 0.8737609 | agrees
+formula | eigenvalue | 47.215 | 47.21516 | agrees
+formula | eigenvalue | -0.0201 | -0.02010719 | agrees
+formula | eigenvalue | 10.30 | 10.29649 | agrees
+formula | eigenvalue | 2805.1 | 2805.093 | agrees
+formula | balance | 5.975 | 5.975338 | agrees
+formula | balance | 0.885 | 0.8852353 | agrees
+formula | balance | 7.563 | 7.562538 | agrees
+formula | the step and back | 0.0875 | 0.08747794 | agrees
+formula | 1% more in the entry, % | -3.3 | -3.313745 | agrees
+formula | 1% more in the step, % | 8.7 | 8.652161 | agrees
+formula | first order | 0.436 | 0.4363995 | agrees
+formula | exact | 0.4557 | 0.4557099 | agrees
+formula | with the leptons' ways | 0.453 | 0.4529336 | agrees
+formula | m_u/m_d that m_s/m_ud asks for | 0.456 | 0.4555637 | agrees, not found in the passage
+formula | error | 0.004 | 0.004279496 | agrees
+factors | (9/4)^1 | 2.250 | 2.25 | agrees
+factors | (9/4)^2 | 5.063 | 5.0625 | agrees
+factors | (9/4)^3 | 11.391 | 11.39062 | agrees
+factors | a carried link once | 2.3 | 2.325136 | agrees
+factors | kept | 0.02 | 0.01792063 | agrees
+factors | not met | 0.46 | 0.4592861 | agrees
+factors | the leg's once | 5.2 | 5.231556 | agrees
+factors | the top's string once | 26 | 26.40444 | agrees
+factors | a share for each measurement | 5.4 | 5.406448 | agrees
+factors | the label's mean 7/16, step stronger, % | 0.8 | 0.7905261 | agrees
+factors | latest data | 70 | 69.62632 | agrees
+factors | nine finds, |V_us| | 0.263 | 0.2634205 | agrees
+factors | over the whole network | 0.4464 | 0.4463976 | agrees
+factors | m_c/m_s with 7/16 | 12.5 | 12.53048 | agrees
+factors | a value near 0.4425 | 55 | 54.74372 | agrees
+factors | the label's chance, set free | 0.4449 | 0.444927 | agrees
+factors | error | 0.0003 | 0.0003210075 | agrees
+one-trace | |V_cb| with the finds recorded | 0.065 | 0.06489616 | agrees
+one-trace | the norm | 0.941 | 0.9408513 | agrees
+one-trace | (1 + s1^2/m_d)^-1/2 | 0.941 | 0.9409787 | agrees
+one-trace | |V_us| of the 0's basis | 0.236 | 0.2360711 | agrees
+one-trace | the first measurement records its color | 0.145 | 0.1452718 | agrees
+one-trace | 6 of the 18 pairs | 0.106 | 0.1062909 | agrees
+one-trace | planes hold the colors | 0.230 | 0.2302144 | agrees
+between-bodies | with g_2 at each step | 0.092 | 0.09229728 | agrees
+between-bodies | one end dressed | 0.234 | 0.2343585 | agrees
+between-bodies | two | 0.245 | 0.2449078 | agrees
+between-bodies | the four labels kept, m_s/m_d | 2.3 | 2.251863 | agrees
+between-bodies | the weight of the turn | 0.98 | 0.9824838 | agrees
+spectrum-basis | |V_us| with a balance of -0.889 | 0.2255 | 0.2255113 | agrees
+spectrum-basis | |V_us| with a balance of -0.667 | 0.2280 | 0.2279846 | agrees
+spectrum-basis | at -8/9, published | -2.9 | -2.893174 | agrees
+spectrum-basis | at -8/9, latest | 0.4 | 0.366212 | agrees
+spectrum-basis | -1/9 in the masses too, latest | 73 | 73.08247 | agrees
+spectrum-basis | -1/9 in the masses, latest | 68 | 67.95372 | agrees
+spectrum-basis | at 0, the twelve, more than | 190 | 200.4505 | agrees
+spectrum-basis | solved matrix 11 | -0.0050533 | -0.005053297 | agrees
+spectrum-basis | solved matrix 12 | 0.1856338 | 0.1856338 | agrees
+spectrum-basis | solved matrix 22 | 1.0061132 | 1.006113 | agrees
+spectrum-basis | solved matrix 23 | 2.8144472 | 2.814447 | agrees
+spectrum-basis | solved matrix 33 | 47.0437401 | 47.04374 | agrees
+spectrum-basis | |V_us| | 0.2243 | 0.2243127 | agrees
+spectrum-basis | |V_cb| | 0.04186 | 0.04185875 | agrees
+spectrum-basis | phi_3 | 63.85 | 63.85104 | agrees
+spectrum-basis | own basis |V_us| | 0.2361 | 0.2360715 | agrees
+spectrum-basis | |V_cb| | 0.04168 | 0.04167601 | agrees
+spectrum-basis | phi_3 | 65.02 | 65.02306 | agrees
+spectrum-basis | change of 22, % | 0.61 | 0.6113241 | agrees
+spectrum-basis | change of 12, % | -5.63 | -5.627723 | agrees
+spectrum-basis | change of 23, % | 0.30 | 0.3040664 | agrees
+spectrum-basis | change of 33, % | -0.002 | -0.002253053 | agrees
+spectrum-basis | the readout in both, m_s/m_d | 17.6 | 17.62535 | agrees
+spectrum-basis | |V_us| | 0.235 | 0.2348927 | agrees
+spectrum-basis | D left in the vertex | 0.89 | 0.8912867 | agrees
+phases | the up quark without its step | 3.3 | 3.342029 | agrees
+phases | MeV | 9.7 | 9.681372 | agrees
+phases | MeV, down | 6.4 | 6.356795 | agrees
+phases | the step at 8/9, m_u/m_d at most | 0.04 | 0.04314424 | agrees
+phases | the label turns on an open ring only, |V_us| | 0.208 | 0.208538 | agrees
+phases | the qubit ends alone | 10.9 | 10.87191 | agrees
+phases | all records | 25.6 | 25.616 | agrees
+phases | the down members reversed | 56 | 55.77154 | agrees
+phases | the symmetric matrix, times | 7.3 | 7.288552 | agrees
+phases | its angle | 177 | 176.8236 | agrees
+phases | Vus at the phases (60, 0) | 0.178 | 0.1783652 | agrees
+phases | Vus at the phases (0, 0) | 0.115 | 0.1154798 | agrees
+phases | Vus at the phases (30, 30) | 0.135 | 0.1352891 | agrees
+phases | Vus at the phases (30, -30) | 0.135 | 0.1351915 | agrees
+phases | p3 at the phases (30, -30) | 129 | 128.5521 | agrees
+phases | Vus at the phases (120, 60) | 0.262 | 0.2622711 | agrees
+phases | p3 at the phases (120, 60) | 41 | 40.75053 | agrees
+phases | Vus at the phases (0, -60) | 0.116 | 0.1155441 | agrees
+phases | Vcb at the phases (90, 90) | 0.065 | 0.06489616 | agrees
+phases | the second sign, the twelve | 5.6 | 5.596997 | agrees
+phases | steps of 135, 90, 135: the five | 1600 | 1611.095 | agrees
+phases | ours, the five | 0.6 | 0.6487592 | agrees
+phases | the five at the phases (30, -30) | 11000 | 10982.7 | agrees
+phases | the five at the phases (0, -60) | 22000 | 21709.54 | agrees
+phases | the five at the phases (180, 60) | 12000 | 11653.48 | agrees
+phases | the five at the phases (45, 15) | 6500 | 6476.897 | agrees
+phases | the five at the phases (0, 0) | 22000 | 21754.79 | agrees
+phases | one phase at both steps, at best | 950 | 950.0939 | agrees
+phases | both phases free | 90.1 | 90.13816 | agrees
+phases | both phases free | 0.6 | 0.5900169 | agrees
+phases | both phases free | 30.6 | 30.64132 | agrees
+phases | both phases free | 2.4 | 2.369257 | agrees
+phases | both phases free | 120.8 | 120.7795 | agrees
+phases | both phases free | 2.4 | 2.435517 | agrees
+phases | second solution | -30 | -29.6351 | agrees
+phases | its sum | 61 | 60.80381 | agrees
+phases | higher by | 5 | 5.376262 | agrees
+phases | its sin 2 phi_1 | 0.746 | 0.7459441 | agrees
+phases | ours | 0.726 | 0.7264473 | agrees
+phases | the sum by seven | 120.8 | 120.8192 | agrees
+phases | its error | 2.4 | 2.429829 | agrees
+phases | one order alone, the down members | 0.206 | 0.2063051 | agrees
+phases | the up members | 0.092 | 0.09196717 | agrees
+against-data | m_s/m_ud below, errors | 1.7 | 1.715752 | agrees
+against-data | with m_u/m_d | 5.2 | 5.186174 | agrees
+against-data | m_u/m_d, errors | 1.5 | 1.497455 | agrees
+against-data | m_u/m_d, % | 4.9 | 4.901099 | agrees
+against-data | the twelve | 8.1 | 8.128772 | agrees
+against-data | phi_2 | 0.4 | 0.3871843 | agrees
+against-data | sin 2 phi_1 | 0.4 | 0.3696745 | agrees
+against-data | m_u/m_d | 2.2 | 2.24237 | agrees
+against-data | m_s/m_ud | 2.9 | 2.943804 | agrees
+against-data | m_b/m_s and m_c/m_s | 1.5 | 1.525012 | agrees | their errors correlated at 0.40
+against-data | m_b/m_c at 2 GeV | 4.595 | 4.594768 | agrees
+against-data | errors | 0.7 | 0.7333333 | agrees
+against-data | errors, listing | 1.8 | 1.828571 | agrees
+against-data | over the semileptonic | 2.0 | 2.024627 | agrees
+against-data | under the leptonic | -1.7 | -1.719216 | agrees
+against-data | phi_2 | 92.85 | 92.84867 | agrees
+against-data | errors by its ranges | 2.0 | 2.000561 | agrees
+against-data | by the 1 sigma error | 2.4 | 2.45384 | agrees
+against-data | phi_2, errors | 0.6 | 0.6222413 | agrees
+against-data | the averages of the angles add to | 169.7 | 169.6545 | agrees
+against-data | the direct angles add to | 171.7 | 171.7463 | agrees
+against-data | unitary phi_2 | 93.8 | 93.75373 | agrees
+against-data | phi_2 without the conventions | 0.8 | 0.7987685 | agrees
+against-data | on the averages, ours pays | 5.4 | 5.40158 | agrees
+against-data | ours pays | 0.8 | 0.8308908 | agrees
+against-data | the best pays | 0.5 | 0.4703071 | agrees
+against-data | on the averages, the best pays | 4.2 | 4.221473 | agrees
+against-data | six further elements | 2.2 | 2.163742 | agrees | |V_cd| and |V_cs| with their published correlation, 0.30
+against-data | |V_ud| | 1.1 | 1.066378 | agrees
+against-data | |V_td| | -0.7 | -0.7234957 | agrees
+against-data | |V_cs| | -0.4 | -0.4325931 | agrees
+against-data | the latest of the decays | 1.0 | 1.016378 | agrees
+against-data | the mean | 2.5 | 2.517877 | agrees
+against-data | the wider | 1.3 | 1.313791 | agrees
+against-data | set free: the label's 3/2 | -0.05 | -0.05424052 | agrees
+against-data | its error | 0.04 | 0.03611334 | agrees
+against-data | the gain | 2.3 | 2.255861 | agrees
+against-data | set free: the 8/9 | -0.4 | -0.384276 | agrees
+against-data | its error | 0.3 | 0.314186 | agrees
+against-data | the gain | 1.5 | 1.495935 | agrees
+against-data | set free: all four steps | -0.04 | -0.04492677 | agrees
+against-data | its error | 0.03 | 0.02853528 | agrees
+against-data | the gain | 2.5 | 2.478826 | agrees
+against-data | set free: the entry of the down members | -0.2 | -0.1685762 | agrees
+against-data | its error | 0.1 | 0.1127002 | agrees
+against-data | the gain | 2.2 | 2.237399 | agrees
+against-data | set free: the phase of the first step | 0.4 | 0.3899442 | agrees
+against-data | its error | 0.6 | 0.5951954 | agrees
+against-data | the gain | 0.4 | 0.4292256 | agrees
+against-data | set free: the down quark's balance | -0.95 | -0.952595 | agrees
+against-data | its error | 0.07 | 0.07380121 | agrees
+against-data | the gain | 0.4 | 0.4125917 | agrees
+against-data | with g = 1, all four, % | 0.16 | 0.1623461 | agrees
+against-data | its error | 0.03 | 0.02857196 | agrees
+against-data | in errors, more than | 5 | 5.682008 | agrees
+against-data | phi_1 | 23.29 | 23.29469 | agrees
+against-data | phi_3 | 63.86 | 63.85664 | agrees
+one-rule-phases | J, 1e-5 | 3.14 | 3.139968 | agrees
+against-data | m_c/m_s, errors | 0.8 | 0.8435703 | agrees
+against-data | m_b/m_s, errors | 1.2 | 1.164022 | agrees
+against-data | at m_H | -1.5 | -1.5 | agrees
+against-data | at the nucleon | 1.0 | 1 | agrees
+against-data | fixed at M_a, errors | 63 | 63.16667 | agrees
+strong-phase-2 | det M_d | -1.8203 | -1.820275 | agrees
+strong-phase-2 | det M_u | -580.75 | -580.7482 | agrees
+scale | m_d, MeV | 6.36 | 6.356795 | agrees
+scale | m_s, MeV | 125.88 | 125.8833 | agrees
+scale | m_b, MeV | 6802 | 6802.317 | agrees
+scale | m_u, MeV | 2.90 | 2.896855 | agrees
+scale | m_c, GeV | 1.483 | 1.483421 | agrees
+scale | m_t, GeV | 404.1 | 404.1315 | agrees
+scale | the count over M | 1.0290 | 1.029009 | agrees
+scale-beyond-perturbative-running | M_s, MeV | 122.4 | 122.3918 | agrees
+scale-beyond-perturbative-running | M_s/m_p | 0.1304 | 0.1304438 | agrees
+scale-beyond-perturbative-running | M_c, GeV | 1.442 | 1.441615 | agrees
+scale | six masses | 12 | 12.2016 | agrees
+scale | p | 0.06 | 0.05761958 | agrees
+scale | charm | 2.5 | 2.453313 | agrees
+scale | bottom | 2.2 | 2.19698 | agrees
+scale | m_n - m_p, above, % | 36 | 35.64835 | agrees
+scale | its own uncertainty | 8.4 | 8.35421 | agrees
+scale | above m_e | 5.9 | 5.920843 | agrees
+scale-beyond-perturbative-running | below, errors | 1.0 | 1.022222 | agrees
+scale-beyond-perturbative-running | below, errors | 2.1 | 2.095238 | agrees
+scale-beyond-perturbative-running | below, errors | 2.5 | 2.529412 | agrees
+scale-beyond-perturbative-running | below, errors | 0.5 | 0.5 | agrees
+scale-beyond-perturbative-running | below, errors | 1.1 | 1.066667 | agrees
+color-cloud-cut | a stay of two, ppm | 58 | 57.78495 | agrees
+color-cloud-cut | only where no gluon does, ppm | 18.4 | 18.39811 | agrees
+color-cloud-cut | 3 alpha_s = 1, % | 43 | 42.92621 | agrees
+color-cloud-cut | a strength of one, % | 12 | 12.28821 | agrees
+color-cloud-cut | gluons alone, % | 0.32 | 0.3249867 | agrees
+color-cloud-cut | nine letters, % | 5 | 5.37424 | agrees
+color-cloud-cut | a second 1/4, MeV | 1.5 | 1.547869 | agrees
+color-cloud-cut | errors | 17 | 17.19854 | agrees
+spectrum-basis | |V_cb| with the top's cloud of light | 0.04192 | 0.0419248 | agrees
+spectrum-basis | phi_3 with it | 63.86 | 63.85664 | agrees
+against-data | m_c/m_ud with g = 1 | 324 | 323.5495 | agrees
+against-data | the first row: ours pays | 1.1 | 1.147926 | agrees
+against-data | the best unitary row pays | 1.0 | 0.9572207 | agrees
+against-data | the measured row | 0.9988 | 0.998774 | agrees
+against-data | the two ratios with four flavors | 0.2 | 0.1921611 | agrees
+against-data | the two ratios with three flavors | 4.0 | 4.04154 | agrees
+against-data | the two ratios with the Particle Data Group's | 2.1 | 2.103405 | agrees
+against-data | m_b/m_s with the bottom at m_H, errors | 2.1 | 2.124436 | agrees
+against-data | % | 0.5 | 0.4727974 | agrees
+against-data | m_c/m_s with every quark at m_H, errors | 3.2 | 3.248408 | agrees
+scale | at the coupling by the e+ e- data, m_s lower by | 0.4% | 0.003731657 | agrees
+scale | at the coupling by the e+ e- data, m_c lower by | 0.4% | 0.00397536 | agrees
+scale | at the coupling by the e+ e- data, m_b lower by | 0.2% | 0.001943414 | agrees
+scale | at the coupling by the e+ e- data, m_t lower by | 0.06% | 0.0005753766 | agrees
+scale | m_t(m_t) there | 161.40 | 161.3963 | agrees
+against-data | the Particle Data Group's |V_ud| moved, errors | 3.2 | 3.155709 | agrees
+256 numbers: 255 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

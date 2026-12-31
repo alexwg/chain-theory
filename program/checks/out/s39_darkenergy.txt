@@ -1,0 +1,212 @@
+nt-closed | ln N_t | 282.481 | 282.4814 | agrees
+nt-closed | log2 N_t | 407.5 | 407.5345 | agrees
+nt-closed | 2 ln 67 | 8.409 | 8.409385 | agrees
+nt-closed | 2/alpha(0) | 274.072 | 274.072 | agrees
+nt-closed | entropy of the wave | 4.9 | 4.920244 | agrees
+nt-closed | Omega_Lambda h^2 | 0.3101 | 0.3100812 | agrees
+nt-closed | e-folds of waves shorter than the electron's | 48 | 48.07877 | agrees
+nt-closed | the remainder by the sky | 4426 | 4425.929 | agrees
+nt-closed | its error | 93 | 92.88118 | agrees
+nt-closed | the first power by the sky | 66.53 | 66.52765 | agrees
+nt-closed | its error | 0.70 | 0.6980644 | agrees
+nt-closed | the remainder with DESI | 4297 | 4296.107 | agrees
+nt-closed | ours in errors | 3.3 | 3.310345 | agrees
+nt-closed | the same, % | 4.5 | 4.468234 | agrees
+nt-closed | Lambda from another first power | 4489 | 4489 | agrees
+nt-closed | Lambda from another first power | 357 | 357.2233 | agrees
+nt-closed | Lambda from another first power | 3.5 | 3.463735 | agrees
+nt-closed | Lambda from another first power | 1.8e3 | 1836.186 | agrees
+nt-closed | Lambda from another first power | 5.6e3 | 5566.942 | agrees
+nt-closed | for 73: more matter, % | 56 | 55.98864 | agrees
+nt-closed | or a larger Lambda, % | 26 | 25.78988 | agrees
+nt-closed | the angle then, errors | 70 | 69.80802 | agrees | from ours; from the measured angle 67.1
+nt-closed | q_0 | -0.527 | -0.5268894 | agrees
+nt-closed | the acceleration began at | 0.63 | 0.631399 | agrees
+nt-closed | the age (Gyr) | 13.81 | 13.80835 | agrees
+L sec:gravity | the volume of space doubles in (Gyr) | 3.5 | 3.518164 | agrees
+kept-for-sure | quanta as long as our region is wide, from all its matter | 1e121 | 6.341362e+120 | agrees
+nt-closed | the final rate | 55.7 | 55.68494 | agrees
+nt-closed | radiation in the age, % | 0.03 | 0.03008764 | agrees
+nt-closed | z at which matter took over | 3399 | 3398.845 | agrees
+nt-closed | 1 + w over the drift of alpha | 91 | 91.35733 | agrees
+nt-closed | with the electron as the unit | 46 | 45.67867 | agrees
+nt-closed | of the density in this unit | 1.4e-4 | 0.0001420035 | agrees
+nt-closed | fall of h_t in an e-fold at w = -0.9, % | 15 | 15 | agrees
+hubble-tension | Lambda changed alone to 73.5, the angle in errors | 76 | 75.82188 | agrees | from ours; from the measured angle 73.1
+hubble-tension | the angle, DESI, the supernovae, and the ladder, ours | 103 | 102.9386 | agrees
+hubble-tension | three together, Lambda, % | 22 | 21.74387 | agrees
+hubble-tension | three together, matter after last scattering, % | 14 | 14.35355 | agrees
+hubble-tension | three together, recombination, % | 11 | 10.81629 | agrees
+hubble-tension | chi-squared then | 14 | 13.49638 | agrees
+hubble-tension | G rho larger by, % | 19 | 19.27329 | agrees
+hubble-tension | the helium then | 0.015 | 0.0147397 | agrees | 0.16 for a unit of the expansion's rate
+hubble-tension | the same, % | 6 | 6.159897 | agrees
+hubble-tension | in errors | 12 | 11.53846 | agrees
+hubble-tension | supernovae at z = 0.5 fainter by (mag) | 0.21 | 0.2085899 | agrees | than in open space with the same matter; than in flat space with matter alone 0.39
+hubble-tension | less light, % | 17 | 17.47908 | agrees
+hubble-tension | the step near us (mag) | 0.19 | 0.191358 | agrees
+hubble-tension | more light, % | 19 | 19.27329 | agrees
+hubble-tension | masers, lenses, and merging bodies together | 70.5 | 70.54797 | agrees
+hubble-tension | the error | 1.7 | 1.744579 | agrees
+hubble-tension | above ours, errors | 1.9 | 1.861689 | agrees
+hubble-tension | the same, % of the measured | 4.5 | 4.538857 | agrees
+hubble-tension | below the ladders, sigma | 1.5 | 1.53476 | agrees
+hubble-tension | with Refsdal | 68.0 | 68.15066 | agrees
+hubble-tension | its error, scaled | 1.6 | 1.61821 | agrees
+hubble-tension | above ours, errors | 0.4 | 0.4374339 | agrees
+hubble-tension | the same, % | 1.0 | 1.029256 | agrees
+hubble-tension | at 5 sigma with 1.2 | 5 | 5.166579 | agrees
+third-link | 1/h_t in billion years | 17.6 | 17.55937 | agrees
+third-link | the memory's share, % | 68 | 68.46111 | agrees
+reading-thirdlink | 1/h_t in sides of a bit | 6e60 | 6.172316e+60 | agrees
+two-clocks | the cooling mass (suns) | 2e10 | 2.138252e+10 | agrees
+two-clocks | ln of the horizon's clock | 140 | 139.9752 | agrees
+two-clocks | ln of (M_a/m_p)^3 | 131 | 130.5076 | agrees
+two-clocks | the equality after the beginning (Gyr) | 10.3 | 10.29472 | agrees
+two-clocks | in 1/h_t | 0.59 | 0.5862809 | agrees
+two-clocks | halos' collapse in the horizon's clock | 0.3 | 0.2847483 | agrees
+two-clocks | and | 0.5 | 0.4555973 | agrees
+two-clocks | the reign of matter began at T/epsilon | 0.219 | 0.2190585 | agrees
+two-clocks | the same (K) | 9270 | 9273.643 | agrees
+two-clocks | the heaviest stars' life over y^3 | 1.5 | 1.546216 | agrees
+two-clocks | the same (years) | 2e6 | 2098991 | agrees
+two-clocks | in 1/h_t | 1.2e-4 | 0.0001195369 | agrees
+two-clocks | the star that lives until the equality, suns | 1.2 | 1.16754 | agrees | from 0.63 G^(-3/2) m_p^(-2)
+two-clocks | the exponent | 1.067 | 1.066956 | agrees
+two-clocks | what stands beside it | 15.7 | 15.70383 | agrees
+two-clocks | beside the horizon's | 2.9 | 2.93918 | agrees
+two-clocks | by light | 75.0 | 75.04644 | agrees
+two-clocks | in the proton's clock | 0.64 | 0.644348 | agrees
+two-clocks | the stars' | 0.71 | 0.711304 | agrees
+two-clocks | with no generation | 1.26 | 1.256637 | agrees
+two-clocks | with eight | 0.85 | 0.8524925 | agrees
+two-clocks | five colors | 0.52 | 0.5226309 | agrees
+two-clocks | color at alpha | 1.8 | 1.767146 | agrees
+two-clocks | color at 3 alpha | 0.76 | 0.7641712 | agrees
+two-clocks | at one, the equality after the first stars, e-folds | 17 | 17.31616 | agrees
+two-clocks | the lightest stars' lives, e-folds | 15 | 15.01948 | agrees
+two-clocks | the number lies between | 1.02 | 1.01676 | agrees
+two-clocks | and | 1.13 | 1.126362 | agrees
+two-clocks | chance, one in | 14 | 13.54169 | agrees
+two-clocks | the horizon gains within a factor of ten, % | 82 | 81.81818 | agrees
+two-clocks | the event horizon's at the equality, % | 83 | 82.68072 | agrees
+two-clocks | gains within the factor, % | 52 | 52.31771 | agrees
+two-clocks | years of stars within a factor of ten, % | 90 | 90.24768 | agrees | Madau and Dickinson's rate, carried on
+two-clocks | at least as alike as today, % | 50 | 48.69298 | agrees
+two-clocks | over, % | 71 | 70.86769 | agrees
+large-numbers | electric force over gravity | 1.2e36 | 1.235544e+36 | agrees
+large-numbers | nucleons in a white dwarf | 1.7e57 | 1.74386e+57 | agrees
+large-numbers | the final horizon | 6.2e60 | 6.172316e+60 | agrees
+large-numbers | M_a over Lambda | 1.2e122 | 1.151143e+122 | agrees
+large-numbers | y | 7.8e18 | 7.814547e+18 | agrees
+large-numbers | nucleons at T_*, over X y | 0.22 | 0.2184418 | agrees
+large-numbers | the same | 1.1e79 | 1.053629e+79 | agrees
+large-numbers | its form | 3.7 | 3.654267 | agrees
+large-numbers | ln X, beside | 2.94 | 2.93918 | agrees
+large-numbers | color's exponent | 46.96 | 46.96373 | agrees
+large-numbers | the proton over color's scale | 2.26 | 2.259072 | agrees
+large-numbers | the power beside | 1.21 | 1.202134 | agrees
+large-numbers | X/y^3 | 1.3e4 | 12934.12 | agrees
+large-numbers | the mass that would make it one (MeV) | 40 | 39.97145 | agrees
+large-numbers | 7/3pi | 0.743 | 0.7427231 | agrees
+large-numbers | alpha(0)/alpha(M_a) | 0.764 | 0.7636178 | agrees
+large-numbers | beside 53/42 | 4.9 | 4.986341 | agrees
+large-numbers | 3pi/7 | 1.35 | 1.346397 | agrees
+large-numbers | the density's scale (meV) | 2.24 | 2.238465 | agrees
+large-numbers | alpha larger by 1%: the final horizon nearer by | 3.9 | 3.883715 | agrees
+large-numbers | 3pi/7alpha(M_a) | 141 | 140.8912 | agrees
+large-numbers | the mass off by a factor | 23 | 23.47356 | agrees
+large-numbers | 864^6 | 4.2e17 | 4.159896e+17 | agrees
+large-numbers | T_a (K) | 4.45 | 4.446378 | agrees
+large-numbers | e-folds that can be seen | 60.0 | 59.96316 | agrees
+large-numbers | before the pivot | 5.5 | 5.535463 | agrees
+count-and-path | the muon's shares | 0.16 | 0.1603015 | agrees
+count-and-path | e-folds to one | 285 | 285.0026 | agrees
+count-and-path | the path by the sky's Lambda | 137.035 | 137.035 | agrees | Planck 2018, 67.36 and 0.6847
+count-and-path | the error | 0.013 | 0.01319601 | agrees
+count-and-path | the weak force grows strong after | 97 | 97.02561 | agrees
+count-and-path | the condensate stops it after | 38 | 37.93259 | agrees
+count-and-path | the power of M_a/m_X | 2.14 | 2.14167 | agrees
+count-and-path | v below M_a | 37.9 | 37.93259 | agrees
+count-and-path | the relic | 13.5 | 13.52315 | agrees
+count-and-path | the electron | 51.0 | 51.01795 | agrees
+count-and-path | color's scale | 45.8 | 45.76159 | agrees
+count-and-path | the proton | 43.5 | 43.50252 | agrees
+count-and-path | the final rate | 140.0 | 139.9752 | agrees
+count-and-path | dark energy | 70.3 | 70.26403 | agrees
+count-and-path | the neutrinos' scale | 67.8 | 67.78752 | agrees
+count-and-path | color's path | 47.0 | 46.96373 | agrees
+count-and-path | a quarter of the path | 34.26 | 34.259 | agrees
+count-and-path | steps below the bit scale | 4.09 | 4.085793 | agrees
+count-and-path | steps below the bit scale | 2.05 | 2.050966 | agrees
+count-and-path | steps below the bit scale | 1.96 | 1.960221 | agrees
+count-and-path | steps below the bit scale | 2.09 | 2.094236 | agrees
+count-and-path | steps below the bit scale | 1.11 | 1.10723 | agrees
+count-and-path | steps below the bit scale | 1.37 | 1.370843 | agrees
+one-ruler | the two lengths differ by | 1.07e-4 | 0.0001065027 | agrees
+one-ruler | epsilon | 2.1e-4 | 0.0002130054 | agrees
+one-ruler | the density's scale (meV) | 2.2385 | 2.238465 | agrees
+one-ruler | Lambda (1e-52 m^-2) | 1.087 | 1.087062 | agrees
+one-ruler | by the sky | 1.103 | 1.102553 | agrees
+one-ruler | its error | 0.023 | 0.02313783 | agrees
+one-ruler | by the sky (meV) | 2.246 | 2.246502 | agrees
+one-ruler | with DESI | 2.267 | 2.267589 | agrees
+one-ruler | the errors | 0.012 | 0.01166924 | agrees
+one-ruler | and | 0.008 | 0.007331216 | agrees
+one-ruler | G Lambda (1e-122) | 2.840 | 2.840139 | agrees
+one-ruler | by the sky | 2.88 | 2.881149 | agrees
+one-ruler | with DESI | 2.991 | 2.990857 | agrees
+one-ruler | G m_e^2 (1e-45) | 1.75182 | 1.75182 | agrees
+one-ruler | the measured | 1.75181 | 1.751809 | agrees, not found in the passage
+one-ruler | passages in a turn by the measured G | 137.0359 | 137.0359 | agrees
+one-ruler | 1/alpha(0) by the measured G | 137.03601 | 137.036 | agrees | 1/f - 1 = 2 alpha^3
+one-ruler | the flight by the measured Lambda | 137.03 | 137.0288 | agrees
+one-ruler | with DESI | 137.01 | 137.0101 | agrees
+one-ruler | the 70 by the measured density | 69.99 | 69.98566 | agrees
+one-ruler | with DESI | 69.95 | 69.94829 | agrees
+one-ruler | G's drift that clocks allow (1e-17 a year) | 3 | 3.425 | agrees
+one-ruler | the proton's light in its turn | 0.890 | 0.8903138 | agrees
+one-ruler | on its last flight | 0.973 | 0.9725786 | agrees
+one-ruler | the pion's in its turn | 0.918 | 0.9181236 | agrees
+reading-ruler | today's horizon before the final one, e-folds | 0.2 | 0.1894521 | agrees
+dark-density | the length of the density (micrometres) | 88 | 88.15283 | agrees
+dark-density | Delta m^2_31 over Lambda | 5.93e62 | 5.934033e+62 | agrees
+dark-density | the measured | 5.84e62 | 5.842806e+62 | agrees
+dark-density | with DESI | 5.63e62 | 5.628484e+62 | agrees
+dark-density | below DESI's, % | 5 | 5.039301 | agrees
+dark-density | DESI alone: ours | 37 | 36.58453 | agrees
+dark-density | DESI alone: a larger Lambda, % | 6.7 | 6.654884 | agrees
+dark-density | DESI alone: its error | 1.4 | 1.401564 | agrees
+dark-density | DESI alone: chi-squared | 13 | 12.96972 | agrees
+dark-density | DESI alone: w | -0.94 | -0.9373674 | agrees
+dark-density | DESI alone: chi-squared | 15 | 15.22304 | agrees
+dark-density | DESI alone: a ruler of (Mpc) | 148.8 | 148.799 | agrees
+dark-density | DESI alone: chi-squared | 16 | 16.19151 | agrees
+dark-density | DESI alone: late matter, % | 3.3 | 3.257674 | agrees
+dark-density | DESI alone: chi-squared | 20 | 20.28419 | agrees
+dark-density | DESI alone: heavier neutrinos | 21 | 20.7624 | agrees
+dark-density | DESI alone: their sum (eV) | 0.55 | 0.5230153 | agrees
+dark-density | the least move of the angle | 19 | 18.79711 | agrees
+dark-density | the most | 60 | 59.89347 | agrees, not found in the passage
+dark-density | Lambda +5% and relics -2% | 15 | 15.062 | agrees
+dark-density | G Lambda 2.99(3) from ours | 5 | 5 | agrees
+dark-density | which lowers T_* by | 7e-5 | 7.099927e-05 | agrees
+dark-density | T_* over m_e | 5.95e-10 | 5.951458e-10 | agrees
+dark-density | T_* (K) | 3.53 | 3.529153 | agrees
+dark-density | epsilon, the relics' part (M_a) | 4.2e-28 | 4.1875e-28 | agrees | epsilon less the baryons and the neutrinos
+dark-density | the final horizon's clock over the stars' | 8.6e3 | 8621.826 | agrees
+last-horizon | one bit's horizon under the electron's wavelength | 5e22 | 5.086482e+22 | agrees
+last-horizon | bits by the least surface that carries its energy | 3e45 | 2.58723e+45 | agrees
+last-horizon | by the electron's whole wave | 1e47 | 1.021397e+47 | agrees
+last-horizon | by a horizon as hot as its mass | 7e43 | 6.55353e+43 | agrees
+last-horizon | bits that hold its charge | 0.4 | 0.3968908 | agrees
+last-horizon | bits at which closings are sure | 1.6e14 | 1.621491e+14 | agrees
+last-horizon | its energy lowers the count, a part in | 1e83 | 1.227768e+83 | agrees | order of magnitude
+last-horizon | the photon would miss at the whole number below | 7e-126 | 7.275898e-126 | agrees
+last-horizon | the chances at the one above, more than one by | 3e-127 | 3.454042e-127 | agrees
+last-horizon | the proton's path is shorter by | 3.76 | 3.757723 | agrees
+last-horizon | its photon crosses with | 0.973 | 0.9725786 | agrees
+last-horizon | an electron's if the proton's were sure | 1.027 | 1.027421 | agrees
+last-horizon | the path around helium, one photon for all | 34 | 34.259 | agrees
+last-horizon | a universe one e-fold larger, errors | 30 | 28.82216 | agrees
+211 numbers: 209 agree, 0 with another number of the passage, 2 not found there, 0 not printed there, 0 differ

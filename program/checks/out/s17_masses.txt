@@ -1,0 +1,160 @@
+measuring-read | the muon's network, the label not among the ways | 819 | 819 | agrees
+measuring-read | the tau's | 3321 | 3321 | agrees
+measuring-read | m_mu/m_e | 149 | 149.4233 | agrees
+measuring-read | S1, electron | 67 | 67 | agrees
+measuring-read | muon | 963 | 963 | agrees
+measuring-read | tau | 3969 | 3969 | agrees
+measuring-read | a label by whichever leg | 22.95 | 22.95411 | agrees
+measuring-read | two letters | 2.55 | 2.550457 | agrees
+count-unit | the electron's pairs | 4489 | 4489 | agrees
+count-unit | the down quark's | 7225 | 7225 | agrees
+webs-on-core | ways to fill or leave | 64 | 64 | agrees
+webs-on-core | all three filled | 27 | 27 | agrees
+link-entropy | the entropy of the mixture | 47 | 46.91195 | agrees
+link-entropy | (2,4) measured at the qubit | 0.35 | 0.3465736 | agrees
+link-entropy | (3,3) | 0.37 | 0.3662041 | agrees
+link-entropy | all open, electron | 237 | 237 | agrees
+link-entropy | muon | 1053 | 1053 | agrees
+link-entropy | tau | 4185 | 4185 | agrees
+link-entropy | m_mu/m_e | 19.7 | 19.74059 | agrees
+turn-ways | at the end of a turn only | 14.4 | 14.37313 | agrees
+turn-ways | a proton behind light, 1e-19 | 1 | 1.279665 | agrees
+turn-ways | bits open on the electron's network | 6.066 | 6.066089 | agrees
+turn-ways | what the states between leave out, tau, 1e-9 | 1 | 0.9845945 | agrees
+turn-ways | each link alike | 6.012 | 6.011842 | agrees
+turn-ways | by 1/d_a | 225.0 | 225 | agrees
+turn-ways | by 1/d_a d_b | 213.9 | 213.8906 | agrees
+turn-ways | by the root | 209.4 | 209.3952 | agrees
+turn-ways | the count | 206.587 | 206.587 | agrees
+turn-ways | the mean of the square, muon | 129.4 | 129.3582 | agrees
+turn-ways | tau | 1599 | 1599.448 | agrees
+turn-ways | v, GeV | 0.36 | 0.3557163 | agrees
+turn-ways | light for each | 0.19 | 0.1865049 | agrees
+turn-ways | one mean for both, MeV | 5.3 | 5.309198 | agrees
+turn-ways | each network's own dock links | 1046 | 1045.847 | agrees
+turn-ways | one way, eV | 114 | 113.8336 | agrees
+turn-ways | one of the relic's, 1e9 GeV | 7.6 | 7.578794 | agrees
+turn-ways | neutral, 1e-6 eV | 8 | 8.268103 | agrees
+turn-ways | the cloud of the muon, MeV | 0.09 | 0.09264129 | agrees
+turn-ways | MeV | 1.022 | 1.021998 | agrees
+turn-ways | the electron at least, MeV | 0.005 | 0.004945453 | agrees
+turn-ways | left for motion | 0.782 | 0.78233 | agrees
+turn-ways | the two taus, GeV | 0.1 | 0.1008859 | agrees
+turn-ways | kinetic energy | 1.88 | 1.876544 | agrees
+turn-ways | going on | 2.81 | 2.814816 | agrees
+turn-ways | of | 3.75 | 3.753088 | agrees
+turn-ways | of a way | 0.12 | 0.1201413 | agrees
+routes-count-flux | the muon's network, core only | 99 | 99 | agrees
+routes-count-flux | the tau's network, core only | 135 | 135 | agrees
+interior-one-state | degrees | 109.5 | 109.4712 | agrees
+closure-first-power | with ten ways the proton heavier, % | 23 | 23.45679 | agrees
+closure-first-power | eight ways of the top's open string, m_t/m_b | 58.7 | 58.69331 | agrees
+closure-first-power | one way more, m_H | 129.2 | 129.2037 | agrees
+masses-information | mixture, ppm | 17.6 | 17.62092 | agrees
+masses-information | alpha^3, 1e-7 | 3.9 | 3.885939 | agrees
+masses-information | the join's, 1e-5 | 1.76 | 1.762092 | agrees
+masses-information | the muon's half, 1e-4 | 4.4 | 4.385924 | agrees
+masses-information | the muon's errors | 0.5 | 0.4804555 | agrees
+masses-information | %, 1e-6 | 1 | 1.068875 | agrees
+masses-information | the tau's errors | 0.7 | 0.7451856 | agrees
+masses-information | % | 0.0038 | 0.003774302 | agrees
+masses-information | the proton's errors | 0.4 | 0.410217 | agrees
+masses-information | %, 1e-10 | 7 | 6.992851 | agrees
+masses-information | v | -33 | -32.87361 | agrees
+masses-information | M_W | -0.2 | -0.230083 | agrees
+fixing-rule | the doublet settled: electron | 59 | 59 | agrees
+fixing-rule | muon | 891 | 891 | agrees
+fixing-rule | tau | 3753 | 3753 | agrees
+fixing-rule | v as the count | 319 | 319.3251 | agrees
+fixing-rule | with the pair's operators alone | 49 | 48.87085 | agrees
+fixing-rule | left | 2916 | 2916 | agrees
+fixing-rule | g | 1.0021 | 1.002062 | agrees
+fixing-rule | one outcome stored, v higher, % | 0.034 | 0.03430826 | agrees
+fixing-rule | the 3 alone | 1.0001 | 1.000129 | agrees
+fixing-rule | one first power | 1.0010 | 1.00103 | agrees
+fixing-rule | an unmeasured link | 2.25 | 2.25 | agrees
+fixing-rule | m_s/m_ud | 27.22 | 27.22077 | agrees
+fixing-rule | one first power | 27.36 | 27.35963 | agrees
+fixing-rule | the weight of a mass | 27.50 | 27.49947 | agrees
+fixing-rule | the 3 alone left out | 27.48 | 27.48195 | agrees
+fixing-rule | m_c/m_ud | 320 | 320.2657 | agrees
+fixing-rule | errors of the latest mean | -1.7 | -1.715752 | agrees, not found in the passage
+fixing-rule | of the electron's unit | 0.9943 | 0.9943328 | agrees
+fixing-rule | above v, % | 0.57 | 0.5691494 | agrees
+fixing-rule | the electron, % | 0.566 | 0.5659284 | agrees
+fixing-rule | the muon, % | 0.653 | 0.6531112 | agrees
+fixing-rule | the tau, % | 0.345 | 0.3454158 | agrees
+fixing-rule | the proton, % | 0.564 | 0.564099 | agrees
+mass-order-zero | the dressing at one end | 1.0339 | 1.033925 | agrees
+mass-order-zero | the relic's mass, 1e12 GeV | 9.822 | 9.822117 | agrees
+mass-order-zero | taken on ticks, 1e15 | 1.8 | 1.790081 | agrees
+mass-order-zero | on 46640 | 0.44 | 0.4447494 | agrees
+mass-order-zero | on 36^3 | 0.44 | 0.4444444 | agrees
+closure | every count with its photon cloud | 206.587 | 206.587 | agrees
+closure | or none, each at its pole | 206.588 | 206.5883 | agrees
+closure | or none, at one scale | 202.8 | 202.7737 | agrees
+closure | the waves below alone, % | 0.13 | 0.1275228 | agrees
+closure | in errors, 1e4 | 6 | 5.732102 | agrees
+closure | the tau, its own pole | 1795 | 1794.802 | agrees
+closure | the tau, at m_H | 1822 | 1822.188 | agrees
+closure | the tau, at the nucleon | 1791 | 1790.758 | agrees
+clouds | the tau, no end | 1793 | 1793.216 | agrees
+clouds | the tau, one bit (some) | 2140 | 2112.069 | agrees | with leptons alone in the running
+closure | one scale, the pole of the tau | 208.8 | 208.833 | agrees
+closure | the muon's one photon, % | 0.088 | 0.08775697 | agrees
+closure | the tau's light, % | -0.90 | -0.9044596 | agrees | by the measured mass: -0.908
+clouds | the tau's light, % | -0.90 | -0.9044596 | agrees
+closure | the photons at the proton's slots, ppm | 18.4 | 18.3981 | agrees
+clouds | the muon's end, 1e-6 | -3 | -3.067753 | agrees
+clouds | its error, 1e-6 | 6 | 6.385092 | agrees
+clouds | the tau's end | 0.99 | 0.9892259 | agrees
+clouds | its error | 0.01 | 0.01453669 | agrees
+clouds | as alike, e-folds | 0.011 | 0.01083253 | agrees
+clouds | error | 0.015 | 0.01453669 | agrees
+clouds | an end at its own pole | 2.82 | 2.822469 | agrees
+clouds | e-folds | 137.0 | 137.036 | agrees
+clouds | half way | 68.5 | 68.518 | agrees
+clouds | off by, power of ten | 43.8 | 43.80815 | agrees
+clouds | chance | 0.63 | 0.6321206 | agrees
+clouds | the muon heavier, % | 0.35 | 0.3484229 | agrees
+clouds | errors, 1e5 | 1.6 | 1.566148 | agrees
+clouds | alpha/pi lower, errors (tens) | 370 | 366.347 | agrees
+clouds | once more, errors 1e3 | 1 | 1.142873 | agrees
+clouds | on the cloud as it is, % | 0.17 | 0.1707272 | agrees
+clouds | a half at 2.68, % | 0.34 | 0.3440717 | agrees
+clouds | errors, 1e5 | 1.5 | 1.543935 | agrees
+clouds | recorded at both ends, 1e4 errors | -4 | -3.941136 | agrees
+clouds | a way dearer, own pole, % | 1 | 1.001943 | agrees
+clouds | at the Higgs boson, % | 2.5 | 2.543132 | agrees
+clouds | no end, % | 0.9 | 0.9127148 | agrees
+clouds | the muon's light at the nucleon, % | 0.8 | 0.7710289 | agrees
+clouds | at the tau, % | 1.0 | 0.9985761 | agrees
+clouds | at the Higgs boson, % | 2.6 | 2.539714 | agrees
+clouds | color to its own mass, the count over it: charm, m(m) | 1.2 | 1.159281 | agrees
+clouds | color to its own mass, the count over it: bottom, m(m) | 1.6 | 1.621911 | agrees
+clouds | color to its own mass, the count over it: top, the pole | 2.4 | 2.356077 | agrees
+clouds | light over 1/m_p, 1e-25 s | 7.0 | 7.015151 | agrees
+clouds | the top's life, 1e-25 s | 4.6 | 4.635295 | agrees
+clouds | the chance | 0.78 | 0.7798443 | agrees
+clouds | m_c/m_s, the quarks' light at the Higgs boson | 11.84 | 11.84091 | agrees
+clouds | errors | 3 | 3.245435 | agrees
+closure | the strange quark at its count, errors too much | 82 | 82.4275 | agrees
+closure | the top at its count, errors too much | 560 | 556.4802 | agrees
+closure | the weak force in the ratio, errors, without | 0.5 | 0.4764687 | agrees
+closure | with | 1.1 | 1.105767 | agrees
+closure | four other answers, bits | 2.32 | 2.321928 | agrees
+clouds | six answers, bits | 2.58 | 2.584963 | agrees
+closure | eV over 0.016, 1e3 | 4 | 4.268293 | agrees
+clouds | v with the cutoff at the W, % | -0.59 | -0.5866162 | agrees
+clouds | v with the cutoff at the Z, % | -0.41 | -0.4145672 | agrees
+clouds | v with the cutoff at the top, % | 0.38 | 0.3932308 | agrees
+clouds | the longer waves included, errors | 1.1 | 1.11399 | agrees
+quark-clouds | the moments of a neutral whole, quarks one charge radius (4.0/m_p) apart, up against down, % | 0.1 | 0.1063028 | agrees
+clouds | the top at the charm quark's end, m_H low by, errors | 38 | 38.06735 | agrees
+clouds | v's cutoff over the Higgs boson's mass | 1.012 | 1.011783 | agrees
+clouds | its error | 0.005 | 0.005271318 | agrees
+clouds | the place of alpha_s = 2 alpha, by color | 0.97 | 0.969504 | agrees
+clouds | the place of the neutrinos' operator | 0.998 | 0.9981182 | agrees
+masses-information | Omega_c/Omega_b over the measured, % | 0.17 | 0.1657986 | agrees
+masses-information | the same in errors | 0.1 | 0.1480345 | agrees
+159 numbers: 158 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

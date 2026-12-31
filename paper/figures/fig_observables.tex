@@ -1,0 +1,68 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[every node/.style={font=\footnotesize},
+  dk/.style={draw, circle, thick, minimum size=5.6mm, inner sep=0pt, font=\scriptsize},
+  pr/.style={very thick, black!75}]
+\begin{scope}[shift={(0,0)}]
+  \node[dk] (L) at (0,0) {$\chi$}; \node[dk] (R) at (1.75,0) {$\bar{\eta}$};
+  \draw[pr] (L) to[out=40,in=140] (R); \draw[pr] (L) to[out=-40,in=-140] (R);
+  \draw[<->, thick] (0.25,-0.62) -- (1.5,-0.62); \node[below] at (0.875,-0.64) {$\beta$};
+  \node at (0.875,0.72) {$M=S_{1}^{2}$};
+  \node[anchor=west] at (-0.4,1.2) {(a)};
+\end{scope}
+\begin{scope}[shift={(2.85,0)}]
+  \node[dk] (L) at (0,0) {$\chi$}; \node[dk] (R) at (1.75,0) {$\bar{\eta}$};
+  \draw[->, thick, black!65] (L) ++(150:0.46) arc[start angle=150, end angle=30, radius=0.46];
+  \draw[->, thick, black!65] (R) ++(150:0.46) arc[start angle=150, end angle=30, radius=0.46];
+  \node at (0,0.7) {$\tfrac{1}{2}\sigma_{k}$}; \node at (1.75,0.7) {$\tfrac{1}{2}\sigma_{k}$};
+  \draw[->, thick, black!45] (0.33,-0.12) -- (0.78,-0.12); \draw[->, thick, black!45] (1.42,-0.12) -- (0.97,-0.12);
+  \node[below] at (0.875,-0.36) {$\pm\tfrac{i}{2}\sigma_{k}$};
+  \node[anchor=west] at (-0.4,1.2) {(b)};
+\end{scope}
+\begin{scope}[shift={(5.7,0)}]
+  \node[dk] (L) at (0,0) {$\chi$}; \node[dk] (R) at (1.75,0) {$\bar{\eta}$};
+  \draw[pr] (L) -- (R);
+  \node at (0,0.55) {$e^{i\theta}$}; \node at (1.75,0.55) {$e^{i\theta}$};
+  \node[below] at (0.875,-0.36) {$q\openone$};
+  \node[anchor=west] at (-0.4,1.2) {(c)};
+\end{scope}
+\begin{scope}[shift={(1.0,-2.65)}]
+  \node[draw, circle, thick, minimum size=7mm, inner sep=0pt, font=\scriptsize] (Q) at (0,0) {$3$};
+  \node[dk] (q1) at (1.75,0.55) {$2$}; \node[dk] (q2) at (1.75,-0.55) {$2$};
+  \node[draw, circle, thick, dash pattern=on 1.6pt off 1.2pt, minimum size=5.6mm, inner sep=0pt, font=\scriptsize] (f) at (-1.1,0) {$2$};
+  \draw[pr] (Q) -- (q1); \draw[pr] (Q) -- (q2); \draw[thick, dash pattern=on 2.2pt off 1.4pt] (Q) -- (f);
+  \draw[->, thick] (0.15,0.75) -- (0.12,0.42); \draw[->, thick] (0.15,-0.75) -- (0.12,-0.42);
+  \node[font=\scriptsize] at (0.35,0.95) {measured}; \node[font=\scriptsize] at (0.35,-0.95) {measured};
+  \node[font=\scriptsize] at (-1.1,-0.55) {state};
+  \node[anchor=west] at (2.2,0) {$\alpha=\frac{1}{N}\sum_{r}\sqrt{k_{r}}$};
+  \node[anchor=west] at (-1.4,0.95) {(d)};
+\end{scope}
+\begin{scope}[shift={(0.3,-5.25)}]
+  \node[draw, rounded corners=3pt, fill=black!6, minimum width=1.45cm, minimum height=1.25cm] (Bd) at (1.15,0) {body};
+  \node[dk, fill=black, text=white] (w) at (-0.55,0) {$\pm$};
+  \draw[thick, dash pattern=on 2.2pt off 1.4pt] (w) -- (Bd.west);
+  \node[draw, circle, thick, fill=black!18, minimum size=4.4mm, inner sep=0pt, font=\scriptsize] (cq) at (2.6,-0.32) {$3$};
+  \node[draw, circle, thick, dash pattern=on 1.6pt off 1.2pt, minimum size=4.4mm, inner sep=0pt, font=\scriptsize] (xq) at (3.45,-0.32) {$3$};
+  \node[draw, circle, thick, minimum size=4.6mm, inner sep=0pt, font=\scriptsize] (h) at (2.6,0.45) {$4$};
+  \node[draw, circle, thick, minimum size=3.8mm, inner sep=0pt, font=\scriptsize] (dd) at (3.45,0.45) {$2$};
+  \node[draw, circle, thick, minimum size=3.8mm, inner sep=0pt, font=\scriptsize] (t1) at (2.28,1.08) {$2$};
+  \node[draw, circle, thick, minimum size=3.8mm, inner sep=0pt, font=\scriptsize] (t2) at (2.92,1.08) {$2$};
+  \draw[gray!70, line width=2.2pt] (Bd.east |- cq) -- (cq); \draw[gray!70, line width=2.4pt, dash pattern=on 3pt off 1.5pt] (cq) -- (xq);
+  \draw[gray!70, line width=3.2pt] (cq) -- (h); \draw[gray!70, line width=1.7pt] (h) -- (dd) (h) -- (t1) (h) -- (t2); \draw[thick] (t1) -- (t2);
+  \node[font=\scriptsize] at (-0.55,-0.45) {dock};
+  \node[font=\scriptsize, anchor=west] at (3.65,0.45) {dark doublet};
+  \node[font=\scriptsize, anchor=west] at (3.68,-0.32) {string};
+  \node at (1.4,-1.2) {$B$, $L$, $F$, $T_{3}$, $Y$, color};
+  \node[anchor=west] at (-0.85,0.95) {(e)};
+\end{scope}
+\begin{scope}[shift={(6.6,-5.25)}]
+  \node[dk] (c1) at (0,-0.15) {$\chi$};
+  \draw[pr] (c1) to[out=55, in=125, looseness=9] (c1);
+  \node at (0.2,1.22) {$\chi^{T}\epsilon\chi$};
+  \node[align=center, font=\scriptsize] at (0,-0.95) {Majorana,\\second order};
+  \node[anchor=west] at (-1.35,0.95) {(f)};
+\end{scope}
+\end{tikzpicture}
+\caption{The observables of Sec.~\ref{def:one}: (a)--(c) at a body's two measured docks, (d) at the link that carries the charge, (e) at a body's leaves, and (f) at a body measured at one dock. The count pairs the ket end $\chi$ at one dock with the bra end $\eta$ at the other, taken as $\bar{\eta}$ in the space of the measured ends. (a)~Mass: the pairing with its reverse is the mass term, whose matrix $\beta$ exchanges the docks; at rest, each dock carries the ways at one measurement, $S_{1}$, so the mass is the count, $S_{1}^{2}$. (b)~Spin: a rotation acts alike at both docks, and a boost oppositely, the two handednesses. (c)~Charge: the phase of the ends, $e^{i\theta}$ at $\chi$ and $e^{-i\theta}$ at $\eta$, is $e^{i\theta}$ at both docks of this space, one unit. (d)~Coupling: the same kind of two-point function on the link that carries the unit, two measurements of a $(2,3)$ link at the shared qutrit with a third link of its type, unmeasured, as the state; its readout over the $172$ records is $\alpha$, Eq.~(\ref{eq:alpha}). (e)~Leaves, a body's qudits of one link, drawn on a quark: a dock, of the orientation $\pm1$; a dark doublet, a qubit leaf on a ququart, whose end carries $Y=\tfrac{1}{2}$; and a color string's far end, a qutrit leaf, held by the body's color qutrit (shaded). Their net orientations give $B$, $L$, $F$, $T_{3}$, and $Y$, and the unmeasured qutrit ends the color. (f)~One measurement: a body whose docks are joined is measured at one dock, of one handedness, and its only mass term pairs that dock with itself, $\chi^{T}\epsilon\chi$, a Majorana mass, which carries two units of the net number of open ends and begins at second order.}
+\label{fig:observables}
+\end{figure}

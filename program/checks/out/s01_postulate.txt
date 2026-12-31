@@ -1,0 +1,36 @@
+count-beside-chance | first powers of the leptons | (67, 963, 3969) | (67, 963, 3969) | agrees
+count-beside-chance | first powers of the quarks | (85, 1125, 4455) | (85, 1125, 4455) | agrees
+tie-network | triples with a holonomy that is not trivial | 648 | 648 | agrees
+tie-network | kappa of the ring: 648/729 x 1/9 over 8/81 | 1 | 1 | agrees
+tie-network | kappa of the square: 486/729 x 1/9 over 2/27 | 1 | 1 | agrees
+closed-lines | two colors at one qutrit | 6 | 6 | agrees
+closed-lines | at a ququart | 12 | 12 | agrees
+closed-lines | connected part | 24 | 24 | agrees
+closed-lines | trace of the reversal over the records | -14 | -14 | agrees
+closed-lines | records that stay | 79 | 79 | agrees
+count-beside-chance | m_mu/m_e with two ways a hub | 40.8 | 40.80731 | agrees
+count-beside-chance | with five ways a hub (some 1600) | 1600 | 1594.035 | agrees
+count-beside-chance | the hubs three, parts in 10^9 | 6 | 5.561781 | agrees
+count-beside-chance | ways multiplied on the electron's network | 1.8e7 | 1.79159e+07 | agrees
+count-beside-chance | m_mu/m_e then | 4.9e10 | 4.892236e+10 | agrees
+count-beside-chance | square of the sum of roots | 527 | 526.6742 | agrees
+count-beside-chance | m_mu/m_e then | 541 | 541.3128 | agrees
+count-beside-chance | labels not among the ways | 2.55 | 2.550457 | agrees
+count-beside-chance | labels added to the ways | 2.84 | 2.844509 | agrees
+count-beside-chance | labels once in a mass | 23.0 | 22.95411 | agrees
+count-beside-chance | m_tau/m_e then | 130 | 129.9717 | agrees
+count-beside-chance | the electron hub three as well | 23.0 | 22.95411 | agrees
+count-beside-chance | m_tau/m_e then | 390 | 389.9151 | agrees
+count-beside-chance | each hub two | 40.8 | 40.80731 | agrees
+count-beside-chance | four directions | 653 | 652.9169 | agrees
+count-beside-chance | Newton's constant too large, ln10 (some 10^6) | 6 | 6.166774 | agrees
+count-beside-chance | 1/alpha(0) with the first gain alone | 151.8 | 151.7696 | agrees
+count-beside-chance | with the second alone | 161.1 | 161.0564 | agrees
+count-beside-chance | ways by r^2 | (52, 693, 2754) | (52, 693, 2754) | agrees
+count-beside-chance | m_mu/m_e by r^2 | 178 | 177.7627 | agrees
+count-beside-chance | m_mu/m_e by strands | 195 | 194.7733 | agrees
+count-beside-chance | bits on the larger side | 1.58 | 1.584963 | agrees
+count-beside-chance | 1/alpha(0) by the 16 operators of the pair | 79 | 79.18656 | agrees
+thirty | errors by which 1836.153387 is high | 2.3e4 | 22797.95 | agrees
+thirty | m_p/m_e as counted lies high (18 ppm) | 18 | 18.39844 | agrees
+35 numbers: 35 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

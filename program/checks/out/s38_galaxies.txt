@@ -1,0 +1,137 @@
+desi-split | H0, DESI with the sky | -3.1 | -3.106765 | agrees
+desi-split | H0 with the latest joint fit | 4.0 | 3.999593 | agrees
+desi-split | the same, % | 1.5 | 1.521648 | agrees
+desi-split | Omega_m, the latest | 4.2 | 4.186547 | agrees
+desi-split | the same, % | 4.7 | 4.727419 | agrees
+desi-split | Lambda below that fit, errors | 4.0 | 3.992518 | agrees | error 1.25%, from its H0 and Omega_m
+desi-split | h r_d (Mpc) | 98.95 | 98.94801 | agrees
+desi-split | Omega_m against DESI alone | 2.1 | 2.073751 | agrees
+desi-split | h r_d | 3.5 | 3.550677 | agrees
+desi-split | the same, % | 2.6 | 2.552683 | agrees
+desi-split | chi-squared of the two | 22 | 21.87127 | agrees
+desi-split | the same for Planck 2018 | 18 | 18.27427 | agrees
+desi-split | DESI's thirteen, with our own uncertainties | 36.5 | 36.50913 | agrees
+lists-parts | the microwave background's five and DESI's thirteen | 50 | 49.91841 | agrees
+lists-parts | its p | 8e-5 | 7.765674e-05 | agrees
+desi-split | with the angle and the supernovae | 44 | 44.36223 | agrees
+desi-split | DESI's of it | 37 | 36.58453 | agrees
+desi-split | Lambda gains | 15 | 15.26756 | agrees
+desi-split | w gains | 13 | 12.83143 | agrees
+desi-split | the moment of last scattering gains | 10 | 9.793933 | agrees
+desi-split | the neutrinos' masses gains | 9 | 9.223066 | agrees
+desi-split | the curvature gains | 7 | 6.612193 | agrees
+desi-split | a longer ruler for the galaxies alone, % | 1.2 | 1.179307 | agrees
+desi-split | gains | 20 | 20.39301 | agrees
+desi-split | open space with a larger Lambda: Omega_k | 0.0024 | 0.00239494 | agrees
+desi-split | Lambda, % | 5.8 | 5.836228 | agrees
+desi-split | gains | 31 | 31.17007 | agrees
+desi-split | that Lambda in e-folds of the photon's path | 0.03 | 0.02836135 | agrees
+desi-split | in flat space: fewer relics, % | 2 | 2.354679 | agrees
+desi-split | and a larger Lambda, % | 6 | 6.296439 | agrees
+desi-split | energy that comes late gains at most | 17 | 16.87781 | agrees
+desi-split | DESI's next chi-squared if we are right | 27 | 27.15072 | agrees
+desi-split | its spread | 6 | 6.267467 | agrees
+desi-split | the same if space is open | 52 | 51.66961 | agrees
+desi-split | its spread | 9 | 8.860664 | agrees
+desi-split | LambdaCDM fitted to DESI alone from ours, sigma, next | 6.3 | 6.273863 | agrees | from 23.6 now
+desi-split | omega_m | 0.1428 | 0.1428318 | agrees
+desi-split | below it, errors | 5.2 | 5.166893 | agrees
+desi-split | D_M/r_d at 2.33 | 0.3 | 0.2658912 | agrees
+desi-split | D_H/r_d | 0.4 | 0.3930128 | agrees
+desi-split | the same, % | 0.2 | 0.2231539 | agrees
+desi-split | the same, % | 0.3 | 0.3016145 | agrees
+desi-split | S_8 against 0.814 | +1.4 | 1.408212 | agrees
+desi-split | the same, % | +3 | 2.940983 | agrees
+desi-split | S_8 against 0.806 | +1.3 | 1.277584 | agrees
+desi-split | the same, % | +4 | 3.96273 | agrees
+desi-split | S_8 against 0.792 | +2.7 | 2.686527 | agrees
+desi-split | the same, % | +5.8 | 5.800455 | agrees
+desi-split | H0 against 67.36 | -0.1 | -0.1109152 | agrees
+desi-split | the same, % | -0.1 | -0.08891659 | agrees
+desi-split | H0 against 67.6 | -0.7 | -0.7140338 | agrees
+desi-split | the same, % | -0.44 | -0.4436305 | agrees
+desi-split | H0 against 68.17 | -3.1 | -3.106765 | agrees
+desi-split | the same, % | -1.3 | -1.276066 | agrees
+desi-split | H0 against 68.34 | -4.0 | -3.999593 | agrees
+desi-split | the same, % | -1.5 | -1.521648 | agrees
+desi-split | H0 against 70.39 | -1.6 | -1.592729 | agrees
+desi-split | the same, % | -4.4 | -4.389678 | agrees
+desi-split | H0 against 67.8 | -0.2 | -0.1837846 | agrees
+desi-split | the same, % | -0.74 | -0.7373071 | agrees
+desi-split | H0 against 71.6 | -1.3 | -1.302998 | agrees
+desi-split | the same, % | -6 | -6.005439 | agrees
+desi-split | H0 against 71.1 | -1.7 | -1.652128 | agrees
+desi-split | the same, % | -5.3 | -5.344436 | agrees
+desi-split | H0 against 69.7 | -0.9 | -0.8888497 | agrees
+desi-split | the same, % | -3.4 | -3.443177 | agrees
+desi-split | H0 against 71.7 | -0.6 | -0.5866526 | agrees
+desi-split | the same, % | -6.1 | -6.136533 | agrees
+desi-split | H0 against 73.6 | -1.7 | -1.749971 | agrees
+desi-split | the same, % | -8.6 | -8.559639 | agrees
+desi-split | H0 against 74.9 | -4.0 | -3.999944 | agrees
+desi-split | the same, % | -10 | -10.14672 | agrees
+desi-split | H0 against 73.49 | -6.7 | -6.6558 | agrees
+desi-split | the same, % | -8.4 | -8.422771 | agrees
+desi-split | H0 against 73.5 | -7.7 | -7.65419 | agrees
+desi-split | the same, % | -8.4 | -8.43523 | agrees
+relic-cold | m_X/T | 30.23 | 30.23463 | agrees
+relic-cold | momentum at birth (GeV) | 3.1e12 | 3.093951e+12 | agrees
+relic-cold | its speed | 0.30 | 0.3004452 | agrees
+relic-cold | thermal wavelength in horizon radii | 2.9 | 2.864293 | agrees
+relic-cold | states of motion in a horizon | 0.18 | 0.1782527 | agrees
+relic-cold | omega_c of a gas | 0.021 | 0.02133206 | agrees
+relic-cold | scale factor at the end | 6.5e-29 | 6.49016e-29 | agrees
+relic-cold | the horizon there spans today, m | 1.5 | 1.489535 | agrees
+relic-cold | the relic's speed today, km/s | 6e-24 | 6.128926e-24 | agrees
+relic-cold | streamed, m | 24 | 24.09658 | agrees | with a rough table of the plasma's states
+relic-cold | for the momentum H_e, m | 16 | 15.90138 | agrees
+relic-cold | for ten times its mass, km | 0.7 | 0.7398709 | agrees
+relic-cold | made in the plasma, km | 25 | 25.40688 | agrees
+relic-cold | thermal momenta, a share of 0.5 below, m | 21 | 21.40136 | agrees
+relic-cold | thermal momenta, a share of 0.99 below, m | 47 | 46.80542 | agrees
+relic-cold | streams from relic to relic with so many masses | 290 | 286.4025 | agrees
+relic-cold | the relic's mass (pg) | 17.5 | 17.50951 | agrees
+relic-cold | in suns | 9e-45 | 8.805786e-45 | agrees
+relic-cold | mass within 24 m, in relics | 1e-8 | 7.433947e-09 | agrees
+relic-cold | shorter than 0.14 Mpc by | 1e20 | 1.799992e+20 | agrees
+relic-cold | Poisson noise (Mpc^3) | 2.7e-55 | 2.651253e-55 | agrees
+relic-cold | over the curvature's power at the pivot | 8e-52 | 7.867506e-52 | agrees
+relic-cold | relics in a region of 230 km | 7e3 | 6542.885 | agrees | a ball of this radius
+relic-cold | the length at which the noise equals the power of inflation's perturbations at equality, km | 230 | 233.9302 | agrees | by the logarithmic growth, 6.4 ln(0.17 k/k_eq)
+relic-cold | half-mode mass of 0.14 Mpc, suns | 6e7 | 5.670025e+07 | agrees | a ball of this diameter
+relic-not-made | lifetime against two gravitons (s) | 1e-13 | 1.142651e-13 | agrees
+relic-not-made | T_reh (GeV) | 1.21e15 | 1.209847e+15 | agrees
+relic-not-made | T_reh over m_X | 123 | 123.1758 | agrees
+relic-not-made | the kink's relics over the measured | 3e8 | 3.046954e+08 | agrees
+relic-not-made | Z exchange on a nucleon in xenon (cm^2) | 2e-39 | 2.412629e-39 | agrees | a vector coupling, Y = 1/2: G_F^2 mu^2/2pi times (N - .045 Z)^2/A^2
+relic-not-made | Omega h^2 with gravitons | 8e6 | 8481914 | agrees
+rotation-curves | nats taken by a galaxy | 5.9e110 | 5.900329e+110 | agrees
+rotation-curves | Verlinde's share of the area's bits | 2e-6 | 2.001794e-06 | agrees | (r/L) at the radius where a galaxy pulls with a_0; twice it for S = (r/L)A/4G over A ln2
+rotation-curves | radiation of the static patch over N_t ln 2 | 1e-124 | 9.037594e-125 | agrees
+rotation-curves | Lambda's pull there, in a_0 | 9e-6 | 9.024718e-06 | agrees
+rotation-curves | a_Lambda/2pi | 8.6e-11 | 8.610248e-11 | agrees
+rotation-curves | c H0/2pi | 1.04e-10 | 1.040653e-10 | agrees
+rotation-curves | c H0/6 | 1.09e-10 | 1.08977e-10 | agrees
+rotation-curves | H0 over c sqrt(Lambda/3) | 1.21 | 1.208622 | agrees
+forest-pivot | the forest's pivot (1/Mpc) | 0.69 | 0.6919942 | agrees
+forest-pivot | our power over Planck's, % | 2.2 | 2.150574 | agrees
+forest-pivot | our slope, shallower by | 0.004 | 0.00450475 | agrees
+forest-pivot | bluer tilt there | 0.005 | 0.005050198 | agrees
+forest-pivot | Delta^2 | 0.36 | 0.3570163 | agrees
+forest-pivot | the slope | -2.301 | -2.300695 | agrees
+forest-pivot | the forest against 0.379 | -0.7 | -0.6871773 | agrees
+forest-pivot | the forest against -2.309 | +0.4 | 0.4364262 | agrees
+forest-pivot | the forest against 0.382 | -1.0 | -0.9611413 | agrees
+forest-pivot | the forest against -2.313 | +2.0 | 2.048683 | agrees
+forest-pivot | the forest against 0.26 | +4.0 | 4.042097 | agrees
+forest-pivot | the forest against -2.34 | 6.5 | 6.548683 | agrees
+forest-pivot | eBOSS's compression, ours | 44 | 44.20805 | agrees
+forest-pivot | more than Planck's best fit by | 9 | 9.262074 | agrees
+forest-pivot | the means with a correlation of 0.5, ours | 9 | 9.453291 | agrees
+forest-pivot | Planck's best fit | 6 | 6.503333 | agrees
+forest-pivot | ours with none | 5 | 5.120894 | agrees
+forest-pivot | the same in % | -6.5 | -6.5418 | agrees
+forest-pivot | the slope, % | +0.5 | 0.5314353 | agrees
+forest-pivot | against 0.260, % | +37 | 37.31166 | agrees
+forest-pivot | the neutrinos lower the small scales by, % | 3.6 | 3.588369 | agrees | 8 f_nu
+136 numbers: 136 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

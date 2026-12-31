@@ -1,0 +1,39 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctHiggs}{HTML}{56B4E9}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  rec/.style={circle, fill=black, inner sep=0pt, minimum size=2.1mm}, plc/.style={circle, draw=black, line width=0.8pt, fill=ctHiggs, inner sep=0pt, minimum size=2.3mm}, alp/.style={plc, draw=black!45, fill=ctHiggs!45},
+  hop/.style={line width=1.5pt, line cap=round}, alt/.style={line width=0.8pt, black!40}, cone/.style={ctLight, line width=1.2pt, densely dashed},
+  card/.style={rounded corners=5pt}, hd/.style={font=\small, anchor=base west, inner sep=0pt}, lb/.style={font=\footnotesize, inner sep=0pt}, ln/.style={lb, anchor=base west}, fo/.style={lb, anchor=base east}]
+\fill[card, ctLight!13] (0,0) rectangle (4.225,-4.0); \fill[card, ctHiggs!17] (4.375,0) rectangle (8.6,-4.0);
+\fill[card, ctHiggs!17] (0,-4.15) rectangle (4.225,-8.15); \fill[card, black!5] (4.375,-4.15) rectangle (8.6,-8.15);
+\foreach \x/\y in {0/0,4.375/0,0/-4.15,4.375/-4.15} {\draw[-{Stealth[length=4.5pt]}, line width=0.7pt, black!65] (\x+0.35,\y-2.45) -- (\x+0.35,\y-1.45); \node[lb, anchor=south] at (\x+0.35,\y-1.38) {$t$};}
+\begin{scope}[shift={(1.55,-2.35)}]
+\draw[cone] (0,0) -- (-0.75,0.75) (1.35,1.35) -- (1.95,1.95);
+\draw[hop] (0,0) -- (1.35,1.35); \node[rec] at (0,0) {}; \node[rec] at (1.35,1.35) {};
+\end{scope}
+\node[hd] at (0.2,-3.18) {(a)~\textbf{A hop}}; \node[fo] at (4.0,-3.18) {$h$}; \node[ln] at (0.2,-3.66) {massless, along the light cone};
+\begin{scope}[shift={(6.6,-2.45)}]
+\draw[black!40, line width=0.6pt, fill=ctHiggs!38] (0,1.08) ellipse [x radius=1.08, y radius=0.27];
+\draw[alt] (0,0) -- (-1.08,1.08) -- (0,2.16) (0,0) -- (0.30,0.82) -- (0,2.16);
+\draw[hop] (0,0) -- (1.08,1.08) -- (0,2.16);
+\node[alp] at (-1.08,1.08) {}; \node[alp] at (0.30,0.82) {}; \node[plc] at (1.08,1.08) {}; \node[rec] at (0,0) {}; \node[rec] at (0,2.16) {};
+\end{scope}
+\node[hd] at (4.575,-3.18) {(b)~\textbf{One turn}}; \node[fo] at (8.4,-3.18) {$-m^{2}\,h*h$}; \node[ln] at (4.575,-3.66) {at any point of a sphere};
+\begin{scope}[shift={(1.75,-6.60)}]
+\draw[hop] (0,0) -- (0.88,0.88) -- (0.10,1.66) -- (0.60,2.16);
+\node[plc] at (0.88,0.88) {}; \node[plc] at (0.10,1.66) {}; \node[rec] at (0,0) {}; \node[rec] at (0.60,2.16) {};
+\node[lb] at (0.66,0.34) {R}; \node[lb] at (0.72,1.42) {L}; \node[lb] at (0.18,2.06) {R};
+\end{scope}
+\node[hd] at (0.2,-7.33) {(c)~\textbf{Two turns}}; \node[fo] at (4.05,-7.33) {$m^{4}\,h*h*h$}; \node[ln] at (0.2,-7.81) {from dock to dock, R and L};
+\begin{scope}[shift={(5.95,-6.30)}]
+\fill[black!18] (0,0) .. controls (0.32,0.60) and (0.75,1.03) .. (1.35,1.35) .. controls (1.03,0.75) and (0.60,0.32) .. (0,0);
+\draw[hop] (0,0) .. controls (0.32,0.60) and (0.75,1.03) .. (1.35,1.35) (0,0) .. controls (0.60,0.32) and (1.03,0.75) .. (1.35,1.35);
+\draw[hop] (-0.32,-0.32) -- (0,0) (1.35,1.35) -- (1.67,1.67);
+\node[rec] at (0,0) {}; \node[rec] at (1.35,1.35) {};
+\foreach \x/\y in {0.05/1.45, 1.25/0.20, 0.55/1.75, 1.95/0.85, -0.45/0.75} \node[rec, fill=black!40, minimum size=1.5mm] at (\x,\y) {};
+\end{scope}
+\node[hd] at (4.575,-7.33) {(d)~\textbf{Two hops}}; \node[fo] at (8.4,-7.33) {$\langle h_{\rho}^{2}\rangle\propto\langle h_{\rho}\rangle$}; \node[ln] at (4.575,-7.81) {across the same interval};
+\end{tikzpicture}
+\caption{\label{fig:fields}How a field carries a particle from one recorded event (black) to another (Sec.~\ref{sec:fields}). (a)~The amplitude $h$ of Eq.~(\ref{eq:hop}). (b)~A turn is at a point that no measurement fixes (sky blue), so all points at which the two hops can meet, a sphere (ellipse), add. (c)~Turns exchange the right- and the left-handed dock, R and L. (d)~Two hops $h_{\rho}$ between the same two records, of density $\rho$, cross one interval (shaded), which contains no other record (gray), so they are not independent [Eq.~(\ref{eq:hopsquare}); Sec.~\ref{p:reading-fields}].}
+\end{figure}

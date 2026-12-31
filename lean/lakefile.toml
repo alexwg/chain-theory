@@ -1,0 +1,10 @@
+name = "chain-theory"
+version = "1.0.0"
+defaultTargets = ["ChainTheory"]
+
+# Core Lean only: no dependencies. The library is ChainTheory.lean and the modules that it imports, ChainTheory/*.lean.
+# ChainTheory/Report.lean and ChainTheory/Needs.lean are not among them and are run after the build (README.md).
+# Lean stops a module that takes more than 3000 MB.
+[[lean_lib]]
+name = "ChainTheory"
+weakLeanArgs = ["-M3000"]

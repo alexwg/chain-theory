@@ -1,0 +1,78 @@
+least-information-reduced | exponent of the thinning, 3 N* | 163 | 163.29 | agrees
+least-information-reduced | a lepton of 69 ways over m_e | 1.06 | 1.060593 | agrees
+least-information-reduced | first powers of the quarks | 4455 | 4455 | agrees
+one-rule-principles | the chance of a way without a twist | 1 | 1 | agrees
+one-rule-principles | of each of the eight others | 0.25 | 0.25 | agrees
+one-rule-principles | c - 1 of a met end, in 10^-7 | 2 | 1.690576 | agrees | one digit with the error 5
+one-rule-principles | its error, in 10^-7 | 5 | 4.945186 | agrees
+one-rule-principles | s of the muon's photon, in 10^-5 | 1 | 1.218529 | agrees
+one-rule-principles | its error | 3 | 2.536196 | agrees
+one-rule-principles | bits shared at one to three | 0.81 | 0.8112781 | agrees
+one-rule-principles | the turn of a frame that gives three to two (degrees) | 39.2 | 39.23152 | agrees
+one-rule-principles | bits of two labels at a qutrit | 3.17 | 3.169925 | agrees
+one-rule-principles | a mass with no letter at the qubit of a stored outcome | 2916 | 2916 | agrees
+one-rule-principles | in place of | 46640 | 46640 | agrees
+one-rule-principles | v higher if 1 of the sixteen count (%) | 0.004 | 0.004288211 | agrees
+one-rule-principles | v higher if 10 of the sixteen count (%) | 0.04 | 0.04288624 | agrees
+one-rule-principles | v higher if 13 of the sixteen count (%) | 0.06 | 0.05575391 | agrees
+one-rule-principles | v higher if 12 of the sixteen count (%) | 0.05 | 0.0514646 | agrees
+one-rule-principles | v higher if 9 of the sixteen count (%) | 0.04 | 0.03859721 | agrees
+one-rule-principles | v lower with 36^3 - 8^2 (%) | 0.21 | 0.205726 | agrees
+one-rule-principles | the stored outcome is lost once in | 3600 | 3588.923 | agrees
+one-rule-principles | v with the unit of light (GeV) | 110 | 109.5052 | agrees
+one-rule-principles | m_mu/m_e with the 79 ways | 178 | 177.6653 | agrees
+one-rule-principles | low by (%) | 14 | 14.07589 | agrees
+one-rule-principles | m_tau/m_e | 2806 | 2806.317 | agrees
+one-rule-principles | 1/alpha(0) with sixteen left out | 136.97 | 136.9655 | agrees
+one-rule-principles | N_t | 4.79e122 | 4.787471e+122 | agrees
+one-rule-principles | N_t of the measured Lambda and G | 4.72e122 | 4.719026e+122 | agrees
+one-orientation | the overlap of the two states, over 1/9 | 1 | 1 | agrees
+one-orientation | the order recorded, to | 0.98765 | 0.9876543 | agrees, not found in the passage
+sum-over-ledgers | random pairing, bits per half-ring cut of 12 ends | 3.27 | 3.272727 | agrees
+shares | the shares at 45 degrees | 0.854 | 0.8535534 | agrees
+shares | the other | 0.146 | 0.1464466 | agrees
+shares | off by a hundredth in 10^5 measurements | below 1e-8 | 4.122307e-09 | agrees
+five-rules | the mean nucleon higher (ppm) | 689 | 689.2084 | agrees
+arrow-beginning | lg of the records in our past light cone | 241 | 241.0508 | agrees
+arrow-beginning | lg of their number over the bits of the final horizon | 118 | 118.3707 | agrees
+discreteness-lorentz | records in M_a^4 | 0.1345 | 0.1344713 | agrees
+discreteness-lorentz | their spacing | 1.651 | 1.651363 | agrees
+acts-rate-sprinkling | their spacing | 1.651 | 1.651363 | agrees
+discreteness-lorentz | the bit scale, in 10^18 GeV | 7.33 | 7.332171 | agrees
+discreteness-lorentz | rapidity to the horizon | 140 | 141.2407 | agrees
+geometry | lg of the curvature near the Earth per tick | -92 | -91.90582 | agrees
+volume | Q^2 | 0.1875 | 0.1875 | agrees
+acts-rate-sprinkling | a record along a long chain, least | 1.1 | 1.098107 | agrees
+acts-rate-sprinkling | most | 1.4 | 1.444878 | agrees
+acts-rate-sprinkling | 2^(1/4) | 1.189 | 1.189207 | agrees
+scaffold-frame | coefficient at one tick | 1.1 | 1.14 | agrees
+scaffold-frame | at three ticks | 4.5 | 4.56 | agrees | the 0.19 has two digits
+scaffold-frame | the sum's weight from z = 1 | 0.926 | 0.925492 | agrees | on the edge of the last digit
+scaffold-frame | from last scattering, in 10^-3 | 4.7 | 4.744247 | agrees
+scaffold-frame | the background over its black body | 2e-5 | 2.250788e-05 | agrees
+scaffold-frame | the distance duality fails by (%) | 8 | 8.050637 | agrees
+arrow-growth | every cell filled at (M_a) | 0.25 | 0.245535 | agrees
+arrow-growth | cells filled at the end of inflation | 3e-10 | 3.034964e-10 | agrees
+laws-of-heat | light that electrons will scatter, in 10^-4 | 7 | 7.40603 | agrees
+laws-of-heat | bits of a photon of a black body | 5.2 | 5.19601 | agrees
+laws-of-heat | the share recorded again, in 10^-5 | 5 | 4.66391 | agrees
+laws-of-heat | a swap lowers the entropy after five swaps | 0.02 | 0.0191 | agrees | by random draws
+laws-of-heat | after twenty | 0.24 | 0.240575 | agrees | by random draws
+motion-information | Einstein's sum of 3/5 and 5/13 | 0.8 | 0.8 | agrees, not found in the passage
+force-filter | a relativistic charge after 4000 ticks | 2217 | 2216.991 | agrees
+force-filter | by Newton's law | 3200 | 3200 | agrees
+motion-walk | v t of the packet | 1499 | 1498.974 | agrees
+motion-walk | the packet moves | 1496 | 1496.251 | agrees | by the walk itself
+motion-walk | without the phase, links from where it began | below 2 | 1.617468 | agrees
+force-filter | the packet at rest | 2214 | 2213.38 | agrees | by the walk itself
+outcome-undone | nothing holds the states of the links: states at the start, and exp H of the swap | (16, 4) | (16, 4) | agrees
+outcome-undone | nothing holds the states of the links: what each outcome leaves | [4.0, 4.0, 4.0, 4.0] | [4.0, 4.0, 4.0, 4.0] | agrees
+outcome-undone | something holds them: states at the start, and exp H of the swap | (1, 4) | (1, 4) | agrees
+outcome-undone | something holds them: what each outcome leaves | [0.25, 0.25, 0.25, 0.25] | [0.25, 0.25, 0.25, 0.25] | agrees
+outcome-undone | the junction with the records alike and not the ways, exp H | 2534 | 2534 | agrees
+outcome-undone | the same without the string, a ninth of it | 281.6 | 281.5889 | agrees, not found in the passage
+outcome-undone | the proton with it, lighter by, % | 22 | 22.07985 | agrees, not found in the passage
+sum-over-ledgers | an old pair again, if something holds the outcome | 0.25 | 0.25 | agrees
+volume | two qutrits with three full links: their singlet part, bases that fit | 0.6667 | 0.6666667 | agrees | two thirds
+volume | the same, in the mean over the turns of the ends | 0.125 | 0.125 | agrees
+77 numbers: 73 agree, 0 with another number of the passage, 4 not found there, 0 not printed there, 0 differ

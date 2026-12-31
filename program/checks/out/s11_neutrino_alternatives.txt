@@ -1,0 +1,52 @@
+tie-network | ours against NuFIT 6.1 | 5.27 | 5.271741 | agrees
+record-principle-proofs | ours against NuFIT 6.1 | 5.27 | 5.271741 | agrees
+tie-network | the square's class, kappa = 2/27, the handedness free | 239.7 | 240.0381 | agrees
+record-principle-proofs | no handedness, eta = 0, NuFIT 6.1 | 4241 | 4241.7 | agrees
+ring-where-records-lie | no handedness | 4241 | 4241.7 | agrees
+ring-from-charge | no handedness | 4241 | 4241.7 | agrees
+thirty | the ring passed, kappa = 8/9 (above 10^4), lg | 4 | 4.449899 | agrees
+fixed-unfixed | without the ring's closed state, the table 18, value by value 13 | 13 | 13.3059 | agrees
+ring-where-records-lie | the open rings at 9/81 (above 400): the least | 400 | 433.2578 | agrees
+ring-where-records-lie | the corners weigh the turns, the closed ring 1/12, with the handedness | 48 | 46.80353 | agrees
+ring-where-records-lie | kappa = 1/9, every eta, NuFIT 6.1 | 79.6 | 79.57877 | agrees
+ring-where-records-lie | its theta_13 (sigma) | +8.2 | 8.23089 | agrees
+ring-where-records-lie | kappa_eff with both free, NuFIT 6.1 | 0.1026 | 0.1025998 | agrees
+ring-where-records-lie | eta with both free | 119.6 | 119.6138 | agrees
+ring-where-records-lie | for every number that (iii) allows (above 6000) | 6000 | 6343.341 | agrees
+ring-where-records-lie | open rings 6/7 | 30 | 28.39399 | agrees
+ring-where-records-lie | v = (1,1,1) (above 2 x 10^4), lg | 4.3 | 4.36666 | agrees, not found in the passage
+ring-where-records-lie | the 3 set free | 2.995 | 2.994763 | agrees
+ring-where-records-lie | its error, in 0.001 | 9 | 9.167888 | agrees
+ring-where-records-lie | the open states with a minus and half (above 3000) | 3000 | 3629.584 | agrees
+ring-where-records-lie | a phase of 60 degrees | 4800 | 4868.676 | agrees
+ring-where-records-lie | the mean -1/2, no handedness | 3500 | 3629.584 | agrees
+ring-where-records-lie | the leg's share, a third, closes the ring | 3400 | 3366.591 | agrees
+ring-where-records-lie | the step as often on as back | 3500 | 3629.584 | agrees
+ring-where-records-lie | m_1 without the closed state | 0.0 | 2.898263e-07 | agrees
+ring-where-records-lie | the sum | 58.7 | 58.68188 | agrees
+ring-where-records-lie | m_bb | 2.72 | 2.720069 | agrees
+ring-where-records-lie | sin^2 theta_12 | 0.3175 | 0.31751 | agrees
+ring-where-records-lie | sin^2 theta_13 | 0.0232 | 0.02318478 | agrees
+ring-where-records-lie | the ratio | 0.0303 | 0.03027525 | agrees
+ring-where-records-lie | Bari, value by value, without | 13 | 13.3059 | agrees
+ring-where-records-lie | NuFIT 6.1, without | 9 | 8.940827 | agrees
+ring-where-records-lie | Bari, value by value, with | 5 | 4.451427 | agrees
+ring-where-records-lie | NuFIT 6.1, with | 5 | 5.284516 | agrees
+ring-where-records-lie | the Valencia fit, sin^2 theta_23 below (1 sigma error) | 2.4 | 2.401582 | agrees
+ring-where-records-lie | the same (%) | 11 | 10.5564 | agrees
+ring-where-records-lie | delta above it (1 sigma) | 3.2 | 3.20395 | agrees
+ring-where-records-lie | the closed state with the phase of the open ones | 32 | 32.02391 | agrees
+ring-where-records-lie | by (1,1,3) (above 400) | 400 | 486.1511 | agrees
+ring-where-records-lie | by (1,1,1), the table 17 | 17 | 15.91112 | agrees
+ring-where-records-lie | the number of ways at the hub | 0.4 | 0.3689959 | agrees
+ring-where-records-lie | its error | 0.2 | 0.2614183 | agrees
+ring-where-records-lie | triples drawn alike, 384/417 | 60 | 58.41153 | agrees
+ring-where-records-lie | the share 384/417 against 8/9 (%) | 3.6 | 3.597122 | agrees, not found in the passage
+one-hand | rings of unlike handedness on the neutral muon and tau networks, NuFIT 6.1 | 6799 | 6803.64 | agrees
+histories-their-records | the same, in the convention of the paper | 8.87 | 8.940827 | agrees
+one-orientation | delta the other way | 96 | 95.51311 | agrees
+one-rule-principles | the other way, Bari 2026.a | 20 | 22.94714 | agrees
+sketch-known | the other way, Bari 2026.a | 20 | 22.94714 | agrees
+histories-their-records | the same, each error made symmetric | 7.62 | 7.414043 | agrees
+ring-where-records-lie | sigma of the 0.4 ways from none, by the whole table | 1.6 | 1.571623 | agrees | 5.3 and 2.83 are the least chi-squared of the global table at none and at 0.4
+51 numbers: 49 agree, 0 with another number of the passage, 2 not found there, 0 not printed there, 0 differ

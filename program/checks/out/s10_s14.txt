@@ -1,0 +1,106 @@
+proof-strongcp | det M_u over its diagonal | -0.2619 | -0.2618739 | agrees
+proof-strongcp | the same by the formula | -0.2619 | -0.2618739 | agrees
+proof-strongcp | each step once | 0.579 | 0.5793754 | agrees
+proof-count | the determinant of the down members | -1.82 | -1.820275 | agrees
+proof-count | of the up members | -581 | -580.7482 | agrees
+proof-strongcp | the up quark heavier if the phase went by the dock | 7.3 | 7.288552 | agrees
+conservation-per-act | M_a^4/m^5 for a relic (s) | 2e-14 | 2.080993e-14 | agrees
+conservation-per-act | lg for a proton (years) | 44 | 43.91855 | agrees
+magnetic-charge | lg of what is left of a thing in every cell after 160 e-folds | -110 | -108.7667 | agrees
+conservation-per-act | |p| at 13.6 TeV | 1.85e-15 | 1.854839e-15 | agrees
+conservation-per-act | its square | 3e-30 | 3.440429e-30 | agrees
+conservation-per-act | lg of today's H in eV | -33 | -32.84292 | agrees
+conservation-per-act | the least N_eff of a massless carrier (at least 0.05), its inverse | below 20 | 18.67615 | agrees
+strong-phase | theta by d_n = -0.00152 theta | 1.2e-10 | 1.184211e-10 | agrees
+strong-phase | theta by -0.0050 | 3.6e-11 | 3.6e-11 | agrees
+magnetic-charge | relics through a square centimeter, in 10^-8 | 7 | 6.805567 | agrees | 0.3 GeV/cm^3 at 280 km/s
+labels-read-docks | sixteen bare units (keV) | 1.8 | 1.821337 | agrees
+proof-lemma-lem-core | a lepton of 40 ways (MeV) | 0.18 | 0.1821337 | agrees
+proof-lemma-lem-core | m_mu/m_e with 62 ways | 241 | 241.251 | agrees
+one-core | measured from one corner (MeV) | 4.9 | 4.877655 | agrees
+bodies-full-valence | 47 ways (MeV) | 0.2515 | 0.2514584 | agrees
+light-webs-anomaly | 47 ways (MeV) | 0.25 | 0.2514584 | agrees
+qudits-dimension-five-or | a sixth and a fifth dimension: 132 ways (MeV) | 1.98 | 1.983436 | agrees
+qudits-dimension-five-or | 113 ways (MeV) | 1.45 | 1.453541 | agrees
+one-core | 92 and 97 ways, near 1 MeV | 1 | 1.017274 | agrees
+contact-census | 97 ways (MeV) | 1.07 | 1.07106 | agrees
+contact-census | 69 ways over m_e | 1.06 | 1.060593 | agrees
+proof-lemma-lem-core | simple cycles of three to six sites | 162 | 162 | agrees
+qudits-dimension-five-or | the loop of the electron in the muon | 1.0942583 | 1.094258 | agrees
+bodies-full-valence | the electron's moment moved by the lepton of 47 ways | 2.45e-7 | 2.445584e-07 | agrees
+dark-doublet | by one of 63 ways | 1.0e-7 | 1.030623e-07 | agrees
+dark-doublet | its mass (MeV) | 0.45 | 0.4518055 | agrees
+qudits-dimension-five-or | at dimension five | 7.5e-9 | 7.4778e-09 | agrees
+qudits-dimension-five-or | at six | 1.3e-8 | 1.346048e-08 | agrees
+qudits-dimension-five-or | the muon's, at five | 3.6e-6 | 3.627819e-06 | agrees
+qudits-dimension-five-or | at six | 4.1e-6 | 4.130404e-06 | agrees
+qudits-dimension-five-or | the lightest at dimension six (and the electron at four) | (113, 67) | (113, 67) | agrees
+qudits-dimension-five-or | the first even dimension past 102.6 GeV | 122 | 122 | agrees
+contact-census | the quarks | (1125, 4455) | (1125, 4455) | agrees
+contact-census | with a second loop of rank three | (127, 1503, 5589) | (127, 1503, 5589) | agrees
+contact-census | open labels | (1152, 5103) | (1152, 5103) | agrees
+contact-census | the least first powers | (67, 963, 3969, 85, 1125, 4455) | (67, 963, 3969, 85, 1125, 4455) | agrees
+one-unit-color-gauss | the fourth generation | 15228 | 15228 | agrees
+one-unit-color-gauss | two strings | (103, 1287, 4941) | (103, 1287, 4941) | agrees
+bodies-full-valence | by their ququarts | (47, 603, 2349) | (47, 603, 2349) | agrees
+under-acts | the states of the orbits | (1620, 3840, 2160) | (1620, 3840, 2160) | agrees
+ring-from-charge | triples with the square's class not trivial | 486 | 486 | agrees
+statistics-numbers | stability holds by a factor | 1.458 | 1.45783 | agrees
+statistics-numbers | Z at most | 87.2 | 87.23983 | agrees
+statistics-numbers | atoms in a thermal cube | 2.61 | 2.612375 | agrees
+statistics-numbers | omega_3 | 2.01824 | 2.018236 | agrees
+statistics-numbers | the constant | 3.098 | 3.097972 | agrees
+statistics-numbers | the limit, in suns | 1.456 | 1.456285 | agrees
+statistics-numbers | nucleons in it | 1.7e57 | 1.743826e+57 | agrees
+statistics-numbers | G^(-3/2) m_n^-2, in suns | 1.85 | 1.848141 | agrees
+superconductors | vortices in the Crab pulsar | 9e17 | 8.507147e+17 | agrees | at a radius of 12 km
+superconductors | sqrt(m_e/m_p) Rydberg (K) | 3.7e3 | 3684.626 | agrees
+superconductors | m_H/m_Z | 1.37 | 1.372678 | agrees
+superconductors | the two masses are equal at (GeV) | 2e4 | 21592.24 | agrees
+what-is-read | the bit counted beside the links | 1592 | 1591.653 | agrees
+what-is-read | ticks alone recorded | 166 | 165.7249 | agrees
+what-is-read | m_mu/m_e | 184 | 184.0679 | agrees
+what-is-read | or | 191 | 191.4299 | agrees
+what-is-read | with the core divided too | 243 | 243.0258 | agrees
+what-is-read | the measured leg recorded | (891, 3537, 20) | (891, 3537, 20) | agrees
+what-is-read | m_mu/m_e | 177 | 176.8503 | agrees
+what-is-read | both docks so | 193 | 192.692 | agrees
+what-is-read | ways then | (59, 819, 3321) | (59, 819, 3321) | agrees
+found-pair | a hub of rank three: three uniform ends, rank three, the two chances, c^2 = 0.2 | True | True | agrees
+found-pair | a hub of rank three: three uniform ends, rank three, the two chances, c^2 = 0.5 | True | True | agrees
+found-pair | a hub of rank three: three uniform ends, rank three, the two chances, c^2 = 0.8 | True | True | agrees
+what-is-read | the measurements through the qubits, 1/alpha(0) | 94 | 94.11543 | agrees
+dark-doublet | the twelve others | (63, 927, 891, 3861, 3753, 3645) | (63, 927, 891, 3861, 3753, 3645) | agrees
+anomalies | the quarks shifted by 1/9 | ('1/6', '-1/2') | ('1/6', '-1/2') | agrees
+anomalies | the electron by -1/2 | ('-1/8', '57/32') | ('-1/8', '57/32') | agrees
+anomalies | the content as it is | ('0', '0') | ('0', '0') | agrees
+one-dark-doublet | 2^n - 2 | (6, 30, 126) | (6, 30, 126) | agrees
+one-dark-doublet | n 2^(n-1) | (12, 80, 448) | (12, 80, 448) | agrees
+unitarity-fixes | |delta| allowed up to M_a, lg | -32 | -31.84861 | agrees
+unitarity-fixes | the bound (GeV) | 9e15 | 8.773997e+15 | agrees
+unitarity-fixes | below M_a by | 800 | 835.6705 | agrees
+unitarity-fixes | |delta| up to there, lg | -26 | -26.00454 | agrees
+reading-lagrangian | v below that of G_F (errors) | -33 | -32.87362 | agrees
+reading-lagrangian | the same (%) | -0.0008 | -0.0008010803 | agrees
+reading-lagrangian | E/M_a at colliders | 2e-15 | 1.854839e-15 | agrees
+reading-lagrangian | the top short of c | 3e-34 | 2.76298e-34 | agrees
+reading-lagrangian | the electron | 2e-45 | 2.428538e-45 | agrees
+reading-lagrangian | (E/M_a)^2 at the LHC | 3e-30 | 3.440429e-30 | agrees
+reading-lagrangian | xi_H at m_H | -0.020 | -0.01959393 | agrees
+reading-lagrangian | xi_H at M_Z | -0.021 | -0.02104386 | agrees
+reading-lagrangian | the photon's term for a solar mass | -25 | -25.45141 | agrees
+reading-lagrangian | over A/4G | 2e-76 | 2.426505e-76 | agrees
+reading-lagrangian | where it begins (mm) | 0.39 | 0.3881843 | agrees
+reading-lagrangian | the photon's part of Newton's potential at a meter | 2e-71 | 2.217372e-71 | agrees
+acts-gauge-weights | 1/e^2 | 8.3 | 8.327235 | agrees
+acts-gauge-weights | Wilson's coupling that has Villain's first character | 8.83 | 8.828669 | agrees
+acts-gauge-weights | Villain's that has Wilson's | 7.77 | 7.768999 | agrees
+acts-gauge-weights | Wilson's | 8.8 | 8.828669 | agrees
+acts-gauge-weights | beta at alpha = 1 | 0.08 | 0.07957747 | agrees
+acts-gauge-weights | the mean weight of a link, a unit of charge | 0.94 | 0.9415376 | agrees
+acts-gauge-weights | a weak doublet | 0.91 | 0.9082093 | agrees
+acts-gauge-weights | a color triplet | 0.85 | 0.852044 | agrees
+sec:s-weak | the cloud's part of the weak angle | -0.000211 | -0.0002112623 | agrees
+sec:s-weak | s_l^2 less s^2 | 0.00032 | 0.00032 | agrees
+sec:s-weak | alpha_s(M_Z) | 0.1191 | 0.1191265 | agrees
+105 numbers: 105 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

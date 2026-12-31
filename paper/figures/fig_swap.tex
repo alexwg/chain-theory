@@ -1,0 +1,48 @@
+\begin{figure}[!tb]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctYuk}{HTML}{CC79A7}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  q/.style={draw, circle, line width=0.8pt, fill=white, inner sep=0pt, minimum size=4.6mm, font=\footnotesize}, s/.style={q, minimum size=3mm},
+  k/.style={line width=1.4pt}, oval/.style={densely dashed, line width=0.7pt}, ar/.style={-{Stealth[length=5.5pt]}, line width=0.9pt},
+  halo/.style={line width=18pt, black!22, line cap=round}, card/.style={rounded corners=5pt},
+  hd/.style={font=\small, anchor=base west, inner sep=0pt}, ln/.style={font=\footnotesize, anchor=base west, inner sep=0pt}, ct/.style={font=\footnotesize, anchor=base, inner sep=0pt}]
+\fill[card, black!5] (0,0) rectangle (8.6,-3.65);
+\node[hd] at (0.2,-0.45) {(a)~\textbf{A swap}\enspace{\footnotesize one end of each pair, measured together}};
+\begin{scope}[shift={(0.95,-1.25)}]
+\draw[oval, rounded corners=9.5pt] (0.87,0.34) rectangle (1.53,-1.34);
+\draw[k] (0,0) -- (1.2,0) (0,-1.0) -- (1.2,-1.0);
+\node[q] at (0,0) {$a$}; \node[q] at (1.2,0) {$b$}; \node[q] at (1.2,-1.0) {$c$}; \node[q] at (0,-1.0) {$d$};
+\draw[ar] (2.0,-0.5) -- (2.95,-0.5);
+\draw[k] (3.75,0) -- (3.75,-1.0); \draw[halo] (5.95,0) -- (5.95,-1.0); \draw[k] (5.95,0) -- (5.95,-1.0);
+\node[q] at (3.75,0) {$a$}; \node[q] at (5.95,0) {$b$}; \node[q] at (5.95,-1.0) {$c$}; \node[q] at (3.75,-1.0) {$d$};
+\node[ct] at (0.6,-1.75) {two pairs}; \node[ct] at (3.75,-1.75) {left as a pair}; \node[ct] at (5.95,-1.75) {found as a pair,}; \node[ct] at (5.95,-2.13) {the \emph{record}};
+\end{scope}
+\begin{scope}[shift={(0,-0.3)}]
+\fill[card, ctTick!14] (0,-3.5) rectangle (4.225,-6.2);
+\fill[card, black!14, rounded corners=6pt] (0.3,-3.82) rectangle (3.925,-4.42);
+\draw[k] (0.62,-4.12) -- (3.605,-4.12);
+\foreach \i in {0,...,5} \node[s, minimum size=2.6mm] at (0.62+0.597*\i,-4.12) {};
+\foreach \i in {1,...,4} \draw[oval] (0.62+0.597*\i,-4.12) circle (2.1mm);
+\node[hd] at (0.2,-4.95) {(b)~\textbf{Number}};
+\node[ln] at (0.2,-5.38) {swaps in a row across a body}; \node[ln, text=ctTick!75!black] at (0.2,-5.83) {sets how large things are};
+\fill[card, ctWeak!14] (4.375,-3.5) rectangle (8.6,-6.2);
+\draw[k] (5.0,-4.12) -- (7.975,-4.12);
+\foreach \i in {0,1,3} \node[s] at (5.0+0.9917*\i,-4.12) {};
+\node[s] at (6.983,-4.12) {}; \draw[oval] (6.983,-4.12) circle (2.6mm);
+\node[hd] at (4.575,-4.95) {(c)~\textbf{Place}};
+\node[ln] at (4.575,-5.38) {the qudit at which it acts}; \node[ln, text=ctWeak!65!black] at (4.575,-5.83) {sets the weak mixing angle};
+\fill[card, ctColor!12] (0,-6.35) rectangle (4.225,-9.05);
+\foreach \x/\p/\r in {0.3/1/2, 2.4/2/1} {\draw[ar] (\x,-6.97) -- (\x+1.6,-6.97);
+  \node[q, oval, minimum size=4.2mm] at (\x+0.40,-6.97) {$\p$}; \node[q, oval, minimum size=4.2mm] at (\x+0.98,-6.97) {$\r$};}
+\node[ct] at (2.13,-7.04) {or};
+\node[hd] at (0.2,-7.80) {(d)~\textbf{Order}};
+\node[ln] at (0.2,-8.23) {which swap comes first}; \node[ln, text=ctColor!75!black] at (0.2,-8.68) {sets the phase of the quarks};
+\fill[card, ctYuk!20] (4.375,-6.35) rectangle (8.6,-9.05);
+\foreach \x in {5.6,7.375} \node[q, minimum size=6.6mm] at (\x,-6.97) {};
+\foreach \y in {-0.14,0,0.14} {\draw[line width=0.8pt] (5.6,-6.97+\y) -- (7.375,-6.97+\y); \fill (5.6,-6.97+\y) circle (1.1pt) (7.375,-6.97+\y) circle (1.1pt);}
+\node[hd] at (4.575,-7.80) {(e)~\textbf{Ways}};
+\node[ln] at (4.575,-8.23) {the states that are still open}; \node[ln, text=ctYuk!60!black] at (4.575,-8.68) {set the masses of particles};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:swap}A swap and what counts in it. (a)~A swap takes one end of each of two pairs, finds these two ends as a pair, and leaves the other two as another. Dashed outlines mark swaps. (b)--(e)~What counts: the number, the place, the order, and the ways, each with the part of physics that it sets.}
+\end{figure}

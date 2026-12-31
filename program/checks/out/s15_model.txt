@@ -1,0 +1,120 @@
+configuration | the register | 31104 | 31104 | agrees
+records-slots | operators by pair of slots | (24, 24, 64, 24, 24, 9, 169) | (24, 24, 64, 24, 24, 9, 169) | agrees
+records-slots | at one end, at two, odd, even | (73, 96, 79, 79) | (73, 96, 79, 79) | agrees
+count-by-traces | the four sizes by traces | (79, 48, 42, 3) | (79, 48, 42, 3) | agrees
+nine-records | the trace | 319 | 319 | agrees
+configuration | readout dimension and records | (576, 102) | (576, 102) | agrees
+configuration | readout dimension and records | (1296, 172) | (1296, 172) | agrees
+configuration | readout dimension and records | (1296, 172) | (1296, 172) | agrees
+configuration | readout dimension and records | (4096, 138) | (4096, 138) | agrees
+configuration | readout dimension and records | (4096, 138) | (4096, 138) | agrees
+configuration | readout dimension and records | (9216, 213) | (9216, 213) | agrees
+configuration | readout dimension and records | (9216, 213) | (9216, 213) | agrees
+configuration | readout dimension and records | (9216, 213) | (9216, 213) | agrees
+configuration | readout dimension and records | (20736, 313) | (20736, 313) | agrees
+configuration | readout dimension and records | (20736, 313) | (20736, 313) | agrees
+configuration | readout dimension and records | (20736, 313) | (20736, 313) | agrees
+configuration | readout dimension and records | (31104, 172) | (31104, 172) | agrees
+configuration | readout dimension and records | (46656, 438) | (46656, 438) | agrees
+configuration | readout dimension and records | (46656, 438) | (46656, 438) | agrees
+configuration | readout dimension and records | (46656, 172) | (46656, 172) | agrees
+configuration | readout dimension and records | (82944, 172) | (82944, 172) | agrees
+configuration | readout dimension and records | (746496, 172) | (746496, 172) | agrees
+configuration | readout dimension and records | (1119744, 172) | (1119744, 172) | agrees
+configuration | readout dimension and records | (1679616, 172) | (1679616, 172) | agrees
+configuration | readout dimension and records | (1990656, 172) | (1990656, 172) | agrees
+configuration | readout dimension and records | (2985984, 172) | (2985984, 172) | agrees
+configuration | readout dimension and records | (5308416, 172) | (5308416, 172) | agrees
+configuration | the object among the 23 by readout dimension | 13 | 13 | agrees | the least, 256, stands above the rows of the table
+why-whole-r | 1/alpha(0) | 137.035999189566155 | 137.036 | agrees
+why-whole-r | 1/alpha(0) to 48 decimals | 137.035999189566155029183744020866799566408684673854 | 137.035999189566155029183744020866799566408684673854 | agrees
+why-whole-r | alpha(0), cut at 30 decimals | 0.007297352563662260254797635588 | 0.007297352563662260254797635588 | agrees
+configuration | no measurement at the qubit, m_mu/m_e | 166 | 165.7249 | agrees
+configuration | a letter kept on the link of its measurement | 184.0 | 184.0084 | agrees
+configuration | the same without the commutators | 192.4 | 192.3714 | agrees
+configuration | no third link | 5.7 | 5.709833 | agrees
+configuration | one to a qutrit | 365 | 365.4293 | agrees
+configuration | one to a ququart | 685 | 685.18 | agrees
+configuration | two unmeasured links | 3289 | 3288.864 | agrees
+configuration | any of the three types, ways added | 1188 | 1187.645 | agrees
+configuration | the plane of the link alone | 79 | 79.18656 | agrees
+configuration | the third direction as left over | 94 | 94.11543 | agrees
+why-exchange-eigenbasis | the three sums in the count | 135.2 | 135.2484 | agrees
+why-exchange-eigenbasis | the eight differences at the qutrit | 129.2 | 129.1516 | agrees
+nine-records | the letters alone come back | 131.4 | 131.4496 | agrees
+nine-records | each record keeps its ways | 108.5 | 108.4892 | agrees
+nine-records | the 51 odd records with no state | 176.8 | 176.7505 | agrees
+closed-form | the 51 no records | 176.75 | 176.7505 | agrees
+nine-records | the six counted at the qubits | 138.20 | 138.1971 | agrees
+nine-records | the commutators too | 139.03 | 139.0301 | agrees
+closed-form | light passes the pair for the opposite as well | 115.4 | 115.3912 | agrees
+definitional-identification | not at all | 180.8 | 180.8372 | agrees
+definitional-identification | there and back | 97.5 | 97.5047 | agrees
+strength-place | the four pairs of docks apart | 34.3 | 34.259 | agrees
+strength-place | after two places, 1 in | 18779 | 18778.87 | agrees
+share-count | each counts once | 180.8 | 180.8372 | agrees
+share-count | with every order at every end recorded | 162.8 | 162.8482 | agrees
+share-count | each keeps its ways | 108.5 | 108.4892 | agrees
+strength-reasoned | the light of an e-fold | 87.2 | 87.23983 | agrees
+strength-reasoned | half as often | 274 | 274.072 | agrees
+strength-reasoned | a clock that records the crossings | 174 | 174.4797 | agrees
+strength-reasoned | two bits to a swap | 193.8 | 193.7982 | agrees
+strength-reasoned | the halves of a tick | 68.5 | 68.518 | agrees
+strength-rivals | the square of the charge | 1722 | 1722.045 | agrees
+strength-rivals | one unit of flux | 861 | 861.0226 | agrees
+strength-rivals | a clock | 174 | 174.4797 | agrees
+strength-rivals | one unit of rapidity | 87.2 | 87.23983 | agrees
+strength-rivals | from place to place | 43.6 | 43.61991 | agrees
+strength-rivals | a whole cycle | 21.8 | 21.80996 | agrees
+strength-rivals | one swap of annihilation | 45.7 | 45.67867 | agrees
+strength-rivals | the spin's qubit alone | 111.9 | 111.8894 | agrees
+strength-rivals | the root | 11.7 | 11.70624 | agrees
+strength-rivals | the sign for certain, 1/sqrt(2 alpha) | 8.3 | 8.27756 | agrees
+strength-rivals | light beside the light that does not come | 136.036 | 136.036 | agrees
+strength-rivals | the sine | 137.0348 | 137.0348 | agrees
+strength-rivals | the tangent | 137.0384 | 137.0384 | agrees
+strength-rivals | two light bodies | 137.0369 | 137.0369 | agrees
+strength-place | if it were that of one link | 169 | 169.4289 | agrees
+configuration | v with no third arm (GeV) | 0.19 | 0.185448 | agrees
+configuration | v with one to a qutrit (TeV) | 1.2 | 1.246952 | agrees
+nine-records | m_p/m_e, the letters alone | 2274 | 2273.967 | agrees
+nine-records | m_p/m_e, the six at the qubits | 1767.7 | 1767.731 | agrees
+nine-records | the commutators too | 1700.6 | 1700.608 | agrees
+nine-records | the two first powers alike | 918 | 918.0763 | agrees
+closed-form | m_p/m_e without the 51 | 1296 | 1295.976 | agrees
+closed-form | the up quarks then | (58, 121) | (58, 121) | agrees
+closed-form | m_c/m_s then | 12.3 | 12.27874 | agrees
+alpha-comparison | our value less CODATA (errors) | 0.6 | 0.598388 | agrees
+alpha-comparison | less the electron moment | 1.6 | 1.571076 | agrees
+alpha-comparison | less rubidium | -1.5 | -1.493987 | agrees
+alpha-comparison | less cesium | 5.3 | 5.317265 | agrees
+alpha-comparison | the same, in 10^-7 % | 1 | 1.047653 | agrees
+alpha-comparison | the electron moment, in 10^-8 % | 2 | 1.719705 | agrees
+alpha-comparison | rubidium, in 10^-8 % | -1 | -1.199237 | agrees
+alpha-comparison | 1/alpha that the measured m_p/m_e gives | 137.035977 | 137.036 | agrees
+alpha-comparison | its error, in 10^-6 | 64 | 63.78039 | agrees
+alpha-comparison | taken at the bit scale: alpha_s(M_Z) | 0.041 | 0.04066549 | agrees
+alpha-comparison | the muon's mass low (errors) | 7.6e3 | 7581.236 | agrees
+strength-reasoned | c - 1 that the measured strength asks for, in 10^-10 | 0.9 | 0.9169954 | agrees
+strength-reasoned | its error | 1.5 | 1.532444 | agrees
+strength-reasoned | kappa, by the measured m_p/m_e and strength | 1.0000001 | 1 | agrees, not found in the passage
+strength-reasoned | v asks at each side of a turn for | 1.00000 | 1.000004 | agrees
+strength-reasoned | the strength over the chance, its error in 10^-7 | 4 | 4.65428 | agrees
+strength-rivals | e-folds higher at 274 | 49 | 48.73713 | agrees
+strength-rivals | gravity weaker, lg | 42 | 42.33253 | agrees
+strength-rivals | e-folds higher at 1722 | 560 | 563.7117 | agrees
+strength-rivals | the closest, in standard deviations | 4e4 | 43436.62 | agrees
+share-count | the electron's pairs | 10.8 | 10.82634 | agrees
+share-count | the muon's | 9.7 | 9.694944 | agrees
+share-count | the tau's | 9.1 | 9.095998 | agrees
+share-count | the difference at the counts | 1.13 | 1.131214 | agrees
+share-count | 1/alpha at one bit | 104.64 | 104.6431 | agrees
+strength-reasoned | at one link | 104.6 | 104.6431 | agrees
+tab_alphahand | the count by hand | 62.354 | 62.35383 | agrees
+tab_alphahand | the count by hand | 67.882 | 67.88225 | agrees
+tab_alphahand | the count by hand | 10.392 | 10.3923 | agrees
+tab_alphahand | the count by hand | 7.348 | 7.348469 | agrees
+tab_alphahand | the count by hand | 226.977 | 226.9769 | agrees
+tab_alphahand | the count by hand | 137.036 | 137.036 | agrees
+tab_alphahand | odd records add up | 226.977 | 226.9769 | agrees
+119 numbers: 118 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

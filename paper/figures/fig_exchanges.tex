@@ -1,0 +1,60 @@
+\begin{figure*}[t]
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}
+\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctYuk}{HTML}{CC79A7}\definecolor{ctHiggs}{HTML}{56B4E9}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  qd/.style={draw, circle, line width=0.7pt, fill=white, inner sep=0pt, font=\scriptsize},
+  q2/.style={qd, minimum size=3.6mm}, q3/.style={qd, minimum size=4.3mm}, q4/.style={qd, minimum size=5.0mm},
+  l22/.style={ctTick, line width=1.4pt}, l23/.style={ctLight, line width=2.2pt}, l24/.style={ctWeak, line width=3pt},
+  l33/.style={ctColor, line width=3.4pt}, l34/.style={ctYuk, line width=4.2pt}, l44/.style={ctHiggs, line width=5pt},
+  halo/.style={line width=15pt, black!22, line cap=round},
+  num/.style={font=\footnotesize\bfseries, inner sep=0pt}, lb/.style={font=\footnotesize, anchor=base, inner sep=0pt},
+  tt/.style={font=\small, anchor=base west, inner sep=0pt}]
+\newcommand{\sw}[9]{%
+  \begin{scope}[shift={(#1,#2)}]
+  \def\w{0.68}\def\h{0.80}\def\g{1.36}
+  \pgfmathtruncatemacro{\pab}{min(#3,#4)*10+max(#3,#4)}\pgfmathtruncatemacro{\pcd}{min(#5,#6)*10+max(#5,#6)}
+  \pgfmathtruncatemacro{\pbc}{min(#4,#5)*10+max(#4,#5)}\pgfmathtruncatemacro{\pad}{min(#3,#6)*10+max(#3,#6)}
+  \draw[l\pab] (0,0) -- (\w,0); \draw[l\pcd] (0,-\h) -- (\w,-\h);
+  \node[q#3] at (0,0) {#3}; \node[q#4] at (\w,0) {#4}; \node[q#5] at (\w,-\h) {#5}; \node[q#6] at (0,-\h) {#6};
+  \draw[-{Stealth[length=4.5pt]}, line width=0.7pt] (\w+0.10,-\h/2) -- (\g-0.20,-\h/2);
+  \draw[halo] (\g+\w,0) -- (\g+\w,-\h);
+  \draw[l\pbc] (\g+\w,0) -- (\g+\w,-\h); \draw[l\pad] (\g,0) -- (\g,-\h);
+  \node[q#3] at (\g,0) {#3}; \node[q#4] at (\g+\w,0) {#4}; \node[q#5] at (\g+\w,-\h) {#5}; \node[q#6] at (\g,-\h) {#6};
+  \fill[#9!70] (-0.19,-1.20) rectangle ++(0.36,-0.36); \node[num] at (-0.01,-1.38) {#7};
+  \node[lb, anchor=base west] at (0.29,-1.47) {#8};
+  \end{scope}}
+\node[tt] at (0,0.30) {(a)};
+\fill[ctColor!12, rounded corners=5pt] (0,0) rectangle (3.5,-2.85);
+\node[tt] at (0.2,-0.42) {\textbf{Gluons}};
+\sw{0.70}{-0.98}{3}{3}{3}{3}{1}{couples colors}{ctColor}
+\fill[ctLight!14, rounded corners=5pt] (3.7,0) rectangle (11.6,-2.85);
+\node[tt] at (3.9,-0.42) {\textbf{The photon}};
+\sw{4.65}{-0.98}{2}{3}{2}{3}{2}{couples charges}{ctLight}
+\sw{8.15}{-0.98}{2}{2}{3}{2}{3}{moves light and bodies}{ctLight}
+\fill[ctWeak!13, rounded corners=5pt] (0,-3.05) rectangle (11.6,-5.90);
+\node[tt] at (0.2,-3.47) {\textbf{The $\boldsymbol{W}$ and $\boldsymbol{Z}$}\enspace {\footnotesize with a ququart, and only as amplitudes}};
+\sw{0.42}{-4.03}{2}{2}{4}{3}{4}{joins generations}{ctWeak}
+\sw{3.32}{-4.03}{2}{2}{4}{2}{5}{on a tick}{ctWeak}
+\sw{6.17}{-4.03}{2}{4}{2}{3}{6}{on a $(2,3)$ link}{ctWeak}
+\sw{9.05}{-4.03}{2}{2}{4}{4}{7}{on a Higgs link}{ctWeak}
+\begin{scope}[shift={(12.93,-0.10)}]
+\def\c{0.80}
+\node[tt] at (-0.85,0.40) {(b)};
+\foreach \i/\j/\r in {0/0/T, 3/0/U, 2/2/F, 3/1/R,3/2/R,4/1/R,4/2/R,4/3/F,4/4/F,5/1/R,5/2/R,5/3/F,5/4/R,5/5/F} {
+  \fill[black!7] (\j*\c+0.03,-\i*\c-0.03) rectangle ++(\c-0.06,-\c+0.06);
+  \node[font=\footnotesize, text=black!60, inner sep=0pt] at (\j*\c+0.40,-\i*\c-0.40) {\r};}
+\foreach \i/\j/\k/\col in {3/3/1/ctColor, 1/1/2/ctLight, 1/0/3/ctLight, 4/0/4/ctWeak, 2/0/5/ctWeak, 2/1/6/ctWeak, 5/0/7/ctWeak} {
+  \fill[\col!70] (\j*\c+0.03,-\i*\c-0.03) rectangle ++(\c-0.06,-\c+0.06);
+  \node[font=\small\bfseries, inner sep=0pt] at (\j*\c+0.40,-\i*\c-0.40) {\k};}
+\foreach \k/\t in {0/{2,2},1/{2,3},2/{2,4},3/{3,3},4/{3,4},5/{4,4}} {
+  \node[font=\footnotesize, anchor=east, inner sep=0pt] at (-0.08,-\k*\c-0.40) {$(\t)$};
+  \node[font=\footnotesize, anchor=north, inner sep=0pt] at (\k*\c+0.40,-6*\c-0.10) {$(\t)$};}
+\node[font=\footnotesize, inner sep=0pt] at (3*\c,-6*\c-0.75) {the types of the two links that meet};
+\foreach \y/\r/\t in {0/R/a rank would rise,1/F/ququart off a flip's line,2/T/a tick would be found,3/U/no swap undoes it} {
+  \node[font=\footnotesize\bfseries, anchor=base, inner sep=0pt] at (1.76,-0.22-\y*0.42) {\r};
+  \node[font=\footnotesize, anchor=base west, inner sep=0pt] at (1.96,-0.22-\y*0.42) {\t};}
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:exchanges}The forces as swaps. (a)~The seven kinds of swap of two links that the rules of Sec.~\ref{sec:acts} allow, each before and after. The pair that the swap finds (shaded) is the carrier of the force. Colors give the types of the links, as in Fig.~\ref{fig:types}. (b)~A check that no kind is left out, the $21$ pairs of types that two links can have. The same seven occur, each in one way only, and a letter names the rule that excludes a pair of types (Sec.~\ref{p:grid-swaps}).}
+\end{figure*}

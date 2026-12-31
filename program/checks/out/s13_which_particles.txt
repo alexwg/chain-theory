@@ -1,0 +1,38 @@
+contact-census | bodies on the ring, without a string and with one | (59, 18592) | (59, 18592) | agrees
+contact-census | in all | 18651 | 18651 | agrees
+contact-census | a part has as many open ends as corners, modulo two: exceptions | 0 | 0 | agrees
+contact-census | the ring names one weak dock just where each part hangs from one corner: exceptions | 0 | 0 | agrees
+contact-census | those bodies, without a string and with one | (3, 225) | (3, 225) | agrees
+contact-census | with an up-type quark where there is a string: (string, hubs) | [(0, 1), (0, 2), (0, 3), (1, 1), (1, 2), (1, 3)] | [(0, 1), (0, 2), (0, 3), (1, 1), (1, 2), (1, 3)] | agrees
+sterile-webs | sterile networks by hubs, none to three | (1, 3, 12, 24) | (1, 3, 12, 24) | agrees
+which-particles | the ends have the weights 1 : 1 + sin^2 and sin^2 : 1 - cos : 1 + cos | True | True | agrees
+which-particles | full at the qubits: the weights of the third link | (0, 0, 1) | (0, 0, 1) | agrees
+which-particles | a corner with a dock: the weights of each (3,3) link, in quarters | (1, 1, 2) | (1, 1, 2) | agrees
+which-particles | two docks alone: ways of those with one loop, with an empty dark link and without | ([21, 25], [36]) | ([21, 25], [36]) | agrees
+which-particles | the least ways of a body, the next, and the number of bodies with the least | (36, 45, 1) | (36, 45, 1) | agrees
+which-particles | a network of qubits and qutrits has two qutrits, and falls apart, or 45 ways or more: exceptions | 0 | 0 | agrees
+which-particles | loops as half the sum of the levels less two: exceptions | 0 | 0 | agrees
+which-particles | one hub, all networks: those of the lemma, the least that names no dock, the least without a ring | ({67: 1}, 69, 66) | ({67: 1}, 69, 66) | agrees
+which-particles | two hubs, all networks | ({107: 1}, 99, 96) | ({107: 1}, 99, 96) | agrees
+which-particles | one hub and a string, all networks: those of the lemma, and those with one quark alone | ({85: 2}, {85: 2}) | ({85: 2}, {85: 2}) | agrees
+which-particles | two hubs and a string, all networks | ({125: 3}, {125: 3, 118: 4, 114: 2}) | ({125: 3}, {125: 3, 118: 4, 114: 2}) | agrees
+which-particles | ways at one measurement: leptons and quarks | ((67, 963, 3969), (85, 1125, 4455)) | ((67, 963, 3969), (85, 1125, 4455)) | agrees
+which-particles | the network of 67 ways, that the lemma leaves | 67 | 67 | agrees
+which-particles | the network of 107 ways, that the lemma leaves | 107 | 107 | agrees
+which-particles | the network of 85 ways, that the lemma leaves | 85 | 85 | agrees
+which-particles | the network of 125 ways, that the lemma leaves | 125 | 125 | agrees
+which-particles | the network of 66 ways, without a ring of rank three | 66 | 66 | agrees
+which-particles | the network of 96 ways, without a ring of rank three | 96 | 96 | agrees
+which-particles | the network of 69 ways, whose ring names no one weak dock | 69 | 69 | agrees
+which-particles | the network of 99 ways, whose ring names no one weak dock | 99 | 99 | agrees
+which-particles | a fourth kind, with hubs on the ring: ways | 99 | 99 | agrees
+which-particles | a fourth kind, with hubs on the ring: S_1 | 297 | 297 | agrees
+which-particles | a fourth kind, with hubs on the ring: the mass in MeV at leading order | 10 | 10.04115 | agrees
+which-particles | a relabeling exchanges two bare docks: without the direction of the ring, and with it | (True, False) | (True, False) | agrees
+which-particles | a lepton whose ring names no weak dock: S_1 | 207 | 207 | agrees
+which-particles | a lepton whose ring names no weak dock: the mass in MeV at leading order | 4.9 | 4.877655 | agrees
+relic-anatomy | the network of 21 ways: its mass over the relic's | 0.34 | 0.3402778 | agrees
+which-particles | swaps with any two ends as b and c, forty in a row, that change a dark link of a body | 0 | 0 | agrees
+which-particles | the test had swaps | True | True | agrees
+which-particles | networks from which a swap with an undo takes an inner link | ['21', '25', 'N1'] | ['21', '25', 'N1'] | agrees
+37 numbers: 37 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

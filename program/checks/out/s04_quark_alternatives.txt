@@ -1,0 +1,10 @@
+count-beside-chance | |V_us| with three finds | 0.170 | 0.1695849 | agrees
+count-beside-chance | |V_us| with nine | 0.263 | 0.2634205 | agrees
+count-beside-chance | |V_cb| with the open colors in the steps | 0.071 | 0.0709998 | agrees
+count-beside-chance | the down quark's mass then over its own | 0 | 0 | agrees
+count-beside-chance | m_b/m_s with the measurements' colors in the masses | 17 | 16.65381 | agrees
+fixed-unfixed | 500 over the chi-squared without the top's string factor, the latest data (above 500) | below 1 | 0.2701378 | agrees | a bound: 1851, eleven of them
+record-instances | the twelve values | 8.1 | 8.162793 | agrees
+record-instances | 190 over the chi-squared of the count on one slot's space (more than 190) | below 1 | 0.9478666 | agrees | a bound: 200
+record-instances | 190 over the same (above 190) | below 1 | 0.9478666 | agrees | a bound: 200
+9 numbers: 9 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

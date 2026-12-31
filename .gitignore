@@ -1,0 +1,15 @@
+# Lake build output
+.lake/
+build/
+build_times.tsv
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+*.bbl
+*Notes.bib
+*.synctex.gz
+# Python
+__pycache__/

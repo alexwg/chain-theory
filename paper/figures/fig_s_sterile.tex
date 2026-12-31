@@ -1,0 +1,75 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[scale=0.59, every node/.style={font=\footnotesize},
+  site/.style={draw, circle, thick, inner sep=0pt, font=\scriptsize},
+  d2/.style={site, minimum size=3.6mm}, d3/.style={site, minimum size=4.7mm}, d4/.style={site, minimum size=5.8mm},
+  light/.style={d2, fill=black, text=white},
+  readable/.style={black},
+  dark/.style={gray!70},
+  dock/.style={dash pattern=on 2.2pt off 1.4pt},
+  w4/.style={line width=0.48pt}, w6/.style={line width=1.08pt}, w8/.style={line width=1.92pt},
+  w9/.style={line width=2.43pt}, w12/.style={line width=4.32pt}]
+\newcommand{\shub}[6][1]{%
+  \begin{scope}[shift={(#2)}, rotate=#5, xscale=#1]
+    \node[d4] (#4H) at (0,0) {4};
+    \node[d2] (#4q1) at (-1.05,0.55) {2};
+    \node[d2] (#4q2) at (-0.4,1.15) {2};
+    \node[d2] (#4q3) at (0.85,0.7) {2};
+    \coordinate (#4leaf) at (1.6,1.3);
+  \end{scope}
+  \draw[dark,w12] (#3) -- (#4H);
+  \draw[dark,w8] (#4H) -- (#4q1); \draw[dark,w8] (#4H) -- (#4q2); \draw[dark,w8] (#4H) -- (#4q3);
+  \ifnum#6=12 \draw[readable,w4] (#4q1) -- (#4q2);\else \draw[readable,w4] (#4q2) -- (#4q3);\fi}
+\newcommand{\score}{%
+  \node[d3] (A) at (0,1.25) {3};
+  \node[d3] (B) at (-1.1,-0.55) {3};
+  \node[d3] (C) at (1.1,-0.55) {3};
+  \draw[dark,w9] (A) -- (B) -- (C) -- (A);
+  \node at (0,0.6) {$A$}; \node at (-0.5,-0.22) {$B$}; \node at (0.5,-0.22) {$C$};}
+\newcommand{\sdockA}{\node[light] (w) at (0,2.35) {2}; \draw[readable,w6,dock] (A) -- (w);}
+\newcommand{\sleafA}{\shub{0,2.35}{A}{a}{0}{12}\node[d2] (w) at (aleaf) {2}; \draw[readable,w4,dock] (aq3) -- (w);}
+\newcommand{\shubB}{\shub{-1.95,-1.5}{B}{b}{185}{23}}
+\newcommand{\shubC}{\shub[-1]{1.95,-1.5}{C}{c}{-185}{23}}
+\node[anchor=west, font=\normalsize] at (-3.3,6.1) {\textbf{The sterile networks}: one free slot on a measurable link, no dark doublet, no color};
+\node[anchor=west, font=\normalsize] at (-3.3,4.6) {Free slot at a corner's bare $(2,3)$ dock};
+\begin{scope}[shift={(0,0)}]
+  \score\sdockA\shubC
+  \draw[readable,w6] (cq1) -- (B);
+  \node at (0,-4.0) {\textbf{N$_{1}$}};
+  \node at (0,-4.5) {$g=1$, $\mu=79$};
+\end{scope}
+\begin{scope}[shift={(8.0,0)}]
+  \score\sdockA\shubB\shubC
+  \draw[readable,w4] (bq1) -- (cq1);
+  \node at (0,-4.0) {\textbf{N$_{2}$}};
+  \node at (0,-4.5) {$g=2$, $\mu=117$};
+\end{scope}
+\begin{scope}[shift={(16.0,0)}]
+  \node[align=center, font=\footnotesize\itshape] at (0,0.4) {none on pieces\\of up to six sites};
+\end{scope}
+\begin{scope}[shift={(0,-10.6)}]
+\node[anchor=west, font=\normalsize] at (-3.3,4.6) {Free slot at a $(2,2)$ leaf on a $(2,4)$ link of a hub};
+\begin{scope}[shift={(0,0)}]
+  \score\sleafA
+  \node[d2] (x) at (0,-1.6) {2};
+  \draw[readable,w6] (B) -- (x); \draw[readable,w6] (x) -- (C);
+  \node at (0,-4.0) {\textbf{N$_{1}'$}};
+  \node at (0,-4.5) {$g=1$, $\mu=83$};
+\end{scope}
+\begin{scope}[shift={(8.0,0)}]
+  \score\sleafA\shubC
+  \draw[readable,w6] (cq1) -- (B);
+  \node at (0,-4.0) {\textbf{N$_{2}'$}};
+  \node at (0,-4.5) {$g=2$, $\mu=117$};
+\end{scope}
+\begin{scope}[shift={(16.0,0)}]
+  \score\sleafA\shubB\shubC
+  \draw[readable,w4] (bq1) -- (cq1);
+  \node at (0,-4.0) {\textbf{N$_{3}$}};
+  \node at (0,-4.5) {$g=3$, $\mu=155$};
+\end{scope}
+\end{scope}
+\end{tikzpicture}
+\caption{The sterile networks (Sec.~\ref{sec:generations}; Proposition~\ref{prop:sterile}), drawn with the circles and lines of Fig.~\ref{fig:webs}: the enumeration's bodies on one core with a hub, every ququart joined to a qutrit, and one free slot, on a measurable link, with no dark doublet and no color, on pieces of up to six sites (Sec.~\ref{sec:s-generations}). Top: the free slot at a corner's bare $(2,3)$ dock, a light dock (filled). Bottom: the free slot at a $(2,2)$ leaf on the free $(2,4)$ link of the hub at $A$. The free slot's link, where its one measurement acts, is dashed; the slots that a charged network leaves open, its other dock and its dark doublet, are here joined to a corner or to one another, through a qubit or by a $(2,2)$ link. Columns by generation; the third generation has none with its slot at a bare dock, because its three hubs hold all corners. Values beneath: the generation $g$ and the measure $\mu$. Their $S_{1}$ or measure describes the network and gives no mass, because their only mass term is Majorana (Proposition~\ref{prop:neutral}), and no insertion supplies it. Distillation never forms them, and none can be made or seen. The beginning contained none, by the second clause (Lemma~\ref{lem:s-first-web}), and no counted value depends on this.}
+\label{fig:s-sterile}
+\end{figure}

@@ -1,0 +1,158 @@
+reading-premises | (5/3) g'^2 over 4 pi | below 0.0305 | 0.02992289 | agrees
+reading-premises | g_2^2 over 4 pi | below 0.0335 | 0.03338295 | agrees
+reading-premises | g_3^2 over 4 pi | below 0.1085 | 0.1081735 | agrees
+reading-premises | y_t^2 over 4 pi | below 0.0705 | 0.06812579 | agrees
+reading-premises | lambda_H | below 0.14 | 0.1263022 | agrees
+reading-premises | a count of 67^4 in dimension six | 2e-26 | 2.272379e-26 | agrees
+reading-premises | a term of dimension six per unit | 1.1e-33 | 1.127669e-33 | agrees
+reading-premises | unitarity's bound for the operator (GeV) | 9e15 | 8.773997e+15 | agrees
+reading-premises | J = 1/2 reaches one half at (GeV) | 1.0e16 | 1.013134e+16 | agrees
+reading-premises | J = 0 at (GeV) | 1.4e16 | 1.432788e+16 | agrees
+reading-premises | |Y| of one state | 134 | 134 | agrees
+reading-premises | M_A/67^2 (GeV) | 1.7e15 | 1.746066e+15 | agrees
+reading-premises | M_a over 2 sin^2 theta_W, over the two Casimirs | 1.000 | 1 | agrees, not found in the passage
+reading-premises | the factor r at our own masses | 0.7650 | 0.7649619 | agrees
+reading-premises | the factor r as printed | 0.7650 | 0.7649619 | agrees | the factor of the measured masses of the top and the Higgs boson; that of our own masses, eq:nuscale, is 0.7650
+reading-premises | the scale without the loops (meV) | 35 | 34.82141 | agrees
+reading-premises | 67^2/16 pi^2 | 28 | 28.42692 | agrees
+reading-premises | m_H^2 (2 C_5)^2 | 7e-26 | 7.324912e-26 | agrees | C_5 = m_3/(r v^2) at the bit scale
+no-length-in-count | m_H^2 (2 C_5)^2 | 7e-26 | 7.324912e-26 | agrees | the same
+reading-premises | lg (2 C_5 M_a)^2/16 pi^2 | 6 | 6.201746 | agrees
+unread-loops | (2 C_5 E)^2/16 pi^2 at 10^15 GeV | 0.03 | 0.02910086 | agrees | with C_5 at that energy
+reading-premises | |Y| of a state of 10^14 GeV that makes the count | 0.46 | 0.4620519 | agrees
+no-length-in-count | C_5 over the paper's (nearly twice) | 1.9 | 1.887473 | agrees
+reading-premises | (67 v/M_A)^2 | 4e-30 | 4.429714e-30 | agrees
+reading-premises | G by the square of 2.4 | 5.7 | 5.76 | agrees
+reading-premises | w_2 - w_Y | -0.02 | -0.01881925 | agrees
+reading-premises | the splittings' scale over ours | 0.998 | 0.9976705 | agrees | 26.575(64) is the global fit's own
+massive-sum-continuum-limit | the electron's e-folding time (s) | 1.6e23 | 1.588072e+23 | agrees
+massive-sum-continuum-limit | the muon's (s) | 1.8e16 | 1.796471e+16 | agrees
+massive-sum-continuum-limit | the heaviest carrier (MeV) | 37 | 36.49871 | agrees | on the edge of the last digit
+massive-sum-continuum-limit | the same with the spacing out (MeV) | 51 | 50.99245 | agrees
+growing-mode-kernel-profile | pi sqrt6/4 | 1.924 | 1.923825 | agrees
+growing-mode-kernel-profile | the heaviest body (GeV) | 5.7e6 | 5662229 | agrees
+growing-mode-kernel-profile | a carrier (GeV) | 7.5e6 | 7471356 | agrees
+growing-mode-kernel-profile | the electron's e-fold (s) | 7e67 | 7.280057e+67 | agrees
+growing-mode-kernel-profile | at the records' spacing (GeV) | 3.8e6 | 3790647 | agrees
+discreteness-lorentz | the same | 4e6 | 3790647 | agrees
+massive-sum-continuum-limit | the same | 4e6 | 3790647 | agrees
+docks-sprinkling | lg of the e-fold at 1/M_a | 23 | 23.13937 | agrees
+reading-premises | the weight of the mean hop below 2 l (%) | 96 | 95.93079 | agrees
+unread-loops | the shortest distance of MS-bar at M_a, times M_a | 0.68 | 0.6810848 | agrees
+no-length-in-count | the same | 0.68 | 0.6810848 | agrees
+unread-loops | most e-folds of energy, N_t ln2/2 pi | 5e121 | 5.281433e+121 | agrees
+unread-loops | the chance to detect it with (El)^8 | below 1e-30 | 5.3e-31 | agrees
+unread-loops | (5/3) g'^2 over 4 pi at 10^19 M_a, one loop | below 0.22 | 0.2052801 | agrees
+unread-loops | g_2^2 over 4 pi | below 0.021 | 0.02043135 | agrees
+unread-loops | g_3^2 over 4 pi | below 0.020 | 0.01911258 | agrees
+unread-loops | the weight of a twist, lg | below -130 | -133.5572 | agrees
+unread-loops | lg of the length where the hypercharge grows without end (1/GeV) | -41 | -41.10739 | agrees
+no-length-in-count | the term of a cube, times l^2 | 6.10 | 6.096929 | agrees
+no-length-in-count | of the smooth edge | 8.75 | 8.746709 | agrees
+no-length-in-count | the cube as a ball | 1.29 | 1.2946 | agrees
+near-far | steps until the ties end, one step in 1000 lost | 22 | 22.36068 | agrees
+no-length-in-count | G m_X^4 (GeV^2) | 6e13 | 6.244034e+13 | agrees
+walk-3-1 | the top short of light | 3e-34 | 2.76298e-34 | agrees
+walk-spins | the same | 3e-34 | 2.76298e-34 | agrees
+acts-lorentz-group-walk | the electron short of light | 2.4e-45 | 2.428538e-45 | agrees
+acts-lorentz-group-walk | the top | 2.8e-34 | 2.76298e-34 | agrees
+spacetime-walk-2 | the top's mass per tick | 2.4e-17 | 2.350736e-17 | agrees
+spacetime-walk | M r of the electron | 6.97e-23 | 6.969272e-23 | agrees
+spacetime-walk | M r of the muon | 1.44e-20 | 1.441022e-20 | agrees
+spacetime-walk | M r of the tau | 2.42e-19 | 2.42347e-19 | agrees
+spacetime-walk | M r of the W | 1.10e-17 | 1.096027e-17 | agrees
+spacetime-walk | M r of the Z | 1.24e-17 | 1.243668e-17 | agrees
+spacetime-walk | M r of the Higgs boson | 1.71e-17 | 1.705989e-17 | agrees
+spacetime-walk | M r of the top quark | 2.35e-17 | 2.350736e-17 | agrees
+spacetime-walk | the clock at k = 0.5 theta | -4e-6 | -4.166536e-06 | agrees
+spacetime-walk | its speed | 0.45 | 0.4472002 | agrees
+spacetime-walk | the clock at k = 1 theta | -1.7e-5 | -1.666592e-05 | agrees
+spacetime-walk | its speed | 0.71 | 0.7070891 | agrees
+spacetime-walk | the clock at k = 2 theta | -6.7e-5 | -6.666e-05 | agrees
+spacetime-walk | its speed | 0.89 | 0.8944093 | agrees
+spacetime-walk | the clock at k = 5 theta | -4.2e-4 | -0.0004164646 | agrees
+spacetime-walk | its speed | 0.98 | 0.9805637 | agrees
+spacetime-walk | at theta = 0.05, times | 25 | 24.973 | agrees
+spacetime-walk-2 | the clock at v = 0.7 | 2e-5 | 1.600596e-05 | agrees
+track-walk | the last term | -8.34e-6 | -8.340281e-06 | agrees
+track-walk | against | -8.33e-6 | -8.333333e-06 | agrees
+cloud-flight | ln(T/tau) | 48.1 | 48.10113 | agrees
+cloud-flight | 1 - the overlap | 3.7e-8 | 3.724341e-08 | agrees
+body-flight | the same | 4e-8 | 3.724341e-08 | agrees
+acts-lorentz-group-walk | e^1.1 | 3.004166 | 3.004166 | agrees
+acts-lorentz-group-walk | the boosted momentum | 0.748768 | 0.7487678 | agrees
+acts-lorentz-group-walk | two collinear bodies | 0.029994 | 0.029994 | agrees
+acts-lorentz-group-walk | apart | 6e-6 | 5.997401e-06 | agrees
+acts-lorentz-group-walk | a kilogram at 10 m/s (M_a) | 2.6 | 2.551983 | agrees
+acts-lorentz-group-walk | arctan P | 1.2 | 1.197334 | agrees
+many-walkers-2 | the Dirac sea at q = 0.002 | 0.002105 | 0.002105234 | agrees
+many-walkers-2 | the Dirac sea at q = 0.01 | 0.04430 | 0.04430304 | agrees
+many-walkers-2 | the Dirac sea at q = 0.05 | 0.2404 | 0.2404174 | agrees
+many-walkers-2 | the Dirac sea at q = 0.2 | 0.3088 | 0.3088136 | agrees
+many-walkers-2 | the zone's edge at q = 0.2 | 0.0105 | 0.01046524 | agrees
+many-walkers-2 | 3 theta/8 (%) | 0.4 | 0.375 | agrees
+many-walkers-2 | supplied below the bit scale | 32.4 | 32.39287 | agrees
+many-walkers-2 | left at M_a | 104.6 | 104.6431 | agrees
+many-walkers-2 | the W's part at one loop | -43.5 | -43.50754 | agrees
+many-walkers-2 | 1/e^2 | 8.3 | 8.327235 | agrees
+carrier-lines | v over m_p, by the counts | 264 | 263.9069 | agrees
+whole-numbers | Table, count alone: M_Z | 75.08 | 75.07757 | agrees
+whole-numbers | Table, count alone: alpha_s | 0.0146 | 0.01459471 | agrees
+whole-numbers | Table, count alone: v | 247.62 | 247.621 | agrees
+whole-numbers | Table, count alone: m_mu/m_e | 206.5870 | 206.587 | agrees
+whole-numbers | Table, count alone: m_tau (MeV) | 1793.22 | 1793.216 | agrees
+whole-numbers | Table, count alone: m_u/m_d | 0.4557 | 0.4557099 | agrees
+whole-numbers | Table, count alone: m_s/m_ud | 27.207 | 27.20727 | agrees
+whole-numbers | Table, count alone: m_s | 125.9 | 125.8833 | agrees
+whole-numbers | Table, count alone: m_c/m_s | 11.784 | 11.7841 | agrees
+whole-numbers | Table, count alone: m_b/m_s | 54.04 | 54.03671 | agrees
+whole-numbers | Table, count alone: m_t | 404.1 | 404.1316 | agrees
+whole-numbers | Table, count alone: V_us | 0.22431 | 0.2243127 | agrees
+whole-numbers | Table, count alone: V_cb | 0.04186 | 0.04185875 | agrees
+whole-numbers | Table, count alone: V_ub | 0.003812 | 0.003812441 | agrees
+whole-numbers | Table, count alone: phi_3 | 63.85 | 63.85104 | agrees
+whole-numbers | Table, count alone: sin^2 theta_12 | 0.3106 | 0.3105509 | agrees
+whole-numbers | Table, count alone: sin^2 theta_13 | 0.02114 | 0.02114199 | agrees
+whole-numbers | Table, count alone: sin^2 theta_23 | 0.4931 | 0.4930754 | agrees
+whole-numbers | Table, count alone: delta | 265.6 | 265.5738 | agrees
+whole-numbers | Table, count alone: omega_b, the sphalerons' ideal share and nothing lost | 0.0274 | 0.02738993 | agrees
+whole-numbers | Table, full: MZ | 91.17 | 91.17402 | agrees
+whole-numbers | Table, full: als | 0.1185 | 0.1184821 | agrees
+whole-numbers | Table, full: G | 1.06 | 1.063973 | agrees
+whole-numbers | Table, full: v | 246.22 | 246.2236 | agrees
+whole-numbers | Table, full: MH | 125.1 | 125.1273 | agrees
+whole-numbers | Table, full: mu | 206.7683 | 206.7683 | agrees
+whole-numbers | Table, full: tau | 1777.00 | 1776.997 | agrees
+whole-numbers | Table, full: ud | 0.4550 | 0.4549884 | agrees
+whole-numbers | Table, full: s_ud | 27.221 | 27.22076 | agrees
+whole-numbers | Table, full: ms | 91.9 | 91.88692 | agrees
+whole-numbers | Table, full: cs | 11.766 | 11.7655 | agrees
+whole-numbers | Table, full: bs | 54.06 | 54.05992 | agrees
+whole-numbers | Table, full: Mt | 171.2 | 171.2334 | agrees
+whole-numbers | Table, full: Vus | 0.22431 | 0.2243123 | agrees
+whole-numbers | Table, full: Vcb | 0.04192 | 0.04192478 | agrees
+whole-numbers | Table, full: Vub | 0.003819 | 0.003818843 | agrees
+whole-numbers | Table, full: phi3 | 63.86 | 63.85664 | agrees
+whole-numbers | Table, full: D21 | 8.02 | 8.022347 | agrees
+whole-numbers | Table, full: D31 | 2.67 | 2.67202 | agrees
+whole-numbers | Table, full: s12 | 0.3093 | 0.309254 | agrees
+whole-numbers | Table, full: s13 | 0.02257 | 0.02256654 | agrees
+whole-numbers | Table, full: s23 | 0.4884 | 0.488363 | agrees
+whole-numbers | Table, full: delta | 264.5 | 264.4871 | agrees
+whole-numbers | Table, full: ob | 0.0225 | 0.02251929 | agrees
+whole-numbers | Table, full: oc | 0.116 | 0.11602 | agrees
+whole-numbers | Table, full: theta | 1.027 | 1.02701 | agrees
+whole-numbers | Table, full: As_ | 2.134 | 2.133764 | agrees
+whole-numbers | Table, full: ns | 0.9724 | 0.972414 | agrees
+whole-numbers | the splittings high at two orders (%) | 16 | 16.45885 | agrees
+whole-numbers | the top low at two orders (GeV) | 3 | 2.933441 | agrees
+whole-numbers | the Higgs boson within (GeV) | 0.8 | 0.7272547 | agrees
+whole-numbers | the top, two orders with low color given (GeV) | 1.5 | 1.533441 | agrees
+whole-numbers | the Higgs boson (GeV) | 0.9 | 0.8727453 | agrees
+agreement | G from color, with the records' spacing | 0.39 | 0.3901624 | agrees
+size | G from color with the records' spacing | 0.39 | 0.3901624 | agrees
+size | G from color with a link's interval, 2.35 a | 0.45 | 0.4527544 | agrees
+size | G from color with a bit of 4 pi T | 13.4 | 13.37028 | agrees
+size | G from color with a bit of pi T/3 | 1.11 | 1.11419 | agrees
+size | G from color with the strip between the directions of light | 0.60 | 0.5973776 | agrees
+157 numbers: 156 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

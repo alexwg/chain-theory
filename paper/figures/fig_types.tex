@@ -1,0 +1,55 @@
+\begin{figure*}[t]
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}
+\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctYuk}{HTML}{CC79A7}\definecolor{ctHiggs}{HTML}{56B4E9}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  qd/.style={draw, circle, line width=0.8pt, fill=white, inner sep=0pt, font=\small},
+  q2/.style={qd, minimum size=4.6mm}, q3/.style={qd, minimum size=5.4mm}, q4/.style={qd, minimum size=6.2mm},
+  s2/.style={qd, font=\scriptsize, minimum size=3.8mm}, s3/.style={qd, font=\scriptsize, minimum size=4.6mm}, s4/.style={qd, font=\scriptsize, minimum size=5.4mm},
+  nm/.style={font=\small\bfseries, anchor=base west, inner sep=0pt},
+  ln/.style={font=\footnotesize, anchor=base west, inner sep=0pt},
+  zone/.style={font=\scriptsize, inner sep=0pt}]
+\newcommand{\card}[8]{%
+  \begin{scope}[shift={(#1)}]
+  \fill[#4!20, rounded corners=5pt] (0,0) rectangle (3.4,-2.2);
+  \draw[#4, line width=#5] (0.47,-0.58) -- (1.58,-0.58);
+  \node[q#2] at (0.47,-0.58) {#2}; \node[q#3] at (1.58,-0.58) {#3};
+  \node[font=\scriptsize, anchor=base east, inner sep=0pt] at (3.22,-0.67) {$#2\,{\times}\,#3\,{=}\,#8$};
+  \node[nm] at (0.2,-1.36) {#6}; \node[ln] at (0.2,-1.85) {#7};
+  \end{scope}}
+\node[font=\small, anchor=base west, inner sep=0pt] at (0,0.42) {(a)};
+\card{0,0}{2}{2}{ctTick}{1.4pt}{Spacetime}{the ticks, and gravity}{4}
+\card{3.55,0}{2}{3}{ctLight}{2.2pt}{Electromagnetism}{the photon}{6}
+\card{7.35,0}{2}{4}{ctWeak}{3.0pt}{Weak}{the $W$ and the $Z$}{8}
+\card{3.55,-2.6}{3}{3}{ctColor}{3.4pt}{Strong}{the gluons}{9}
+\card{7.35,-2.6}{3}{4}{ctYuk}{4.5pt}{Yukawa}{the mass couplings}{12}
+\card{7.35,-4.95}{4}{4}{ctHiggs}{6pt}{Higgs}{the field and its boson}{16}
+\draw[line width=1.6pt, rounded corners=4pt] (0,-2.4) -- (7.15,-2.4) -- (7.15,0.7);
+\node[ln] at (0.55,0.42) {\textbf{measurable:} one measurement can fix the pair};
+\node[ln] at (7.35,0.42) {\textbf{dark:} none can};
+\node[ln, anchor=north west, align=left] at (0,-2.62) {the \textbf{measurement}\\\textbf{bound}, $d_{1}d_{2}\leq6$\\[7pt]To \emph{fix} a pair is to\\settle, for certain and\\from one copy, how its\\two ends are related.};
+\begin{scope}[shift={(14.45,-3.45)}]
+\def\ra{0.86}\def\rb{1.80}\def\rc{2.66}\def\rd{3.32}
+\fill[ctTick!20] (0,0) circle (\rd);
+\fill[ctWeak!20] (0,0) circle (\rc);
+\fill[ctYuk!20] (0,0) circle (\rb);
+\fill[ctColor!20] (0,0) circle (\ra);
+\foreach \a in {210,330} \fill[ctLight!20] (\a-10:\ra) -- (\a-10:\rc) arc (\a-10:\a+10:\rc) -- (\a+10:\ra) arc (\a+10:\a-10:\ra) -- cycle;
+\draw[line width=1.6pt] (0,0) circle (\rc);
+\coordinate (A) at (90:\ra); \coordinate (B) at (210:\ra); \coordinate (C) at (330:\ra); \coordinate (H) at (90:\rb);
+\coordinate (u) at (118:\rc); \coordinate (v) at (90:\rc); \coordinate (w) at (62:\rc); \coordinate (l) at (210:\rc); \coordinate (r) at (330:\rc);
+\draw[ctColor, line width=3.4pt] (A) -- (B) -- (C) -- cycle;
+\draw[ctYuk, line width=4.5pt] (A) -- (H);
+\draw[ctWeak, line width=3pt] (H) -- (u) (H) -- (v) (H) -- (w);
+\draw[ctTick, line width=1.4pt] (u) to[bend left=62] (v);
+\draw[ctLight, line width=2.2pt] (B) -- (l) (C) -- (r);
+\node[s3] at (A) {3}; \node[s3] at (B) {3}; \node[s3] at (C) {3}; \node[s4] at (H) {4};
+\foreach \q in {u,v,w} \node[s2] at (\q) {2};
+\foreach \q in {l,r} \node[s2, fill=black, text=white] at (\q) {2};
+\node[zone] at (0,-0.68) {Strong}; \node[zone] at (0,-1.32) {Yukawa}; \node[zone] at (0,-2.24) {Weak}; \node[zone] at (0,-3.0) {Spacetime};
+\end{scope}
+\node[font=\small, anchor=base west, inner sep=0pt] at (11.15,0.42) {(b)};
+\node[ln] at (11.70,0.42) {the electron, its links in layers by type};
+\end{tikzpicture}
+\caption{\label{fig:types}\label{fig:layers}The types of link $(d_{1},d_{2})$ among qubits, qutrits, and ququarts. (a)~The name of each type is the part of physics that later sections derive from it. One measurement can fix a link only up to $d_{1}d_{2}=6$ (bold line). (b)~The links of an electron, each in a zone of the color of its type (schematic). The same bold line encloses its dark links. The electron is measured at the two black qubits, its docks, which fixes their links. A swap finds one pair, on one of the others, so their ways add, $27+12+24+4=67$, the number whose square sets its mass (Sec.~\ref{sec:masses}).}
+\end{figure*}

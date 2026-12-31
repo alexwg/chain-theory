@@ -1,0 +1,22 @@
+\begin{table*}[!tp]
+\caption{\label{tab:readings}The postulate, clause by clause: what each part states, and our estimate of its price in bits (Sec.~\ref{sec:assumed}).}
+\footnotesize\renewcommand{\arraystretch}{0.96}\setlength{\tabcolsep}{3pt}
+\begin{ruledtabular}
+\begin{tabular}{r>{\raggedright\arraybackslash}p{0.315\textwidth}>{\raggedright\arraybackslash}p{0.565\textwidth}r}
+ & Clause & What it states & Bits\\ \hline
+\asm{pairs} & \rule{0pt}{2.4ex}\textbf{Everything, every boundary, and every change is made of entangled qudit pairs,} & At every boundary, the chance of an outcome is a share of the ways of its pairs. & $1$\\ \lightrule
+\asm{differ} & \textbf{distinguished and weighted only by entanglement swaps,} & What no swap distinguishes or weighs counts alike, and only what something calls for is there. & $2$\\ \lightrule
+\asm{all} & \textbf{whose number, place, order, and ways all count.} & Each swap counts, however many act one after another along a line of pairs, and so does each of its parts, even where nothing records it. & \\
+\asmp{light} & \quad\textit{Number} & A number that no count gives is the one at which swaps find the most, one at a time. & $\valLightPrice{}$\\
+\asmp{size} & \quad\textit{Place} & A qubit that two pairs share responds to a swap at its own place, and not along the pairs. & $1$\\
+\asmp{rings} & \quad\textit{Order} & If the two orders of two swaps differ by a phase, they are two networks, one step of the phase apart, always in the same sense. & $1$\\
+\asmp{closed}\label{st:whole} & \quad\textit{Ways} & What a swap finds, it finds whole, with all that goes on within it unrecorded, and each way across it counts as one, and each way through a body as one pair in the size of a horizon. & $3.32$\\ \lightrule
+\asm{end} & \textbf{In the beginning, pairs had no place.} & Once, at the start, pairs of two qubits share one quantum state, the same everywhere. & $1$\\ \hline
+\multicolumn{3}{l}{\rule{0pt}{2.6ex}\textbf{Chain Theory}, for the physics of all three theories below} & $\mathbf{\valCountIn{}}$\\ \hline
+\multicolumn{3}{l}{\rule{0pt}{2.4ex}The Standard Model, with quantum field theory and the neutrinos' masses} & $213.34$\\
+\multicolumn{3}{l}{General relativity, with the dimension of spacetime and Newton's constant} & $16.47$\\
+\multicolumn{3}{l}{$\Lambda$CDM} & $\valRefCosmo{}$\\
+\multicolumn{3}{l}{The three combined} & $\valRefIn{}$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

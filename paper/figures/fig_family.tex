@@ -1,0 +1,81 @@
+\begin{figure*}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctWeak}{HTML}{009E73}
+\definecolor{ctYuk}{HTML}{CC79A7}\definecolor{ctHiggs}{HTML}{56B4E9}
+\begin{tikzpicture}[x=1cm, y=1cm, every node/.style={font=\footnotesize},
+  c2/.style={draw, circle, line width=0.5pt, fill=white, inner sep=0pt, minimum size=1.7mm},
+  c3/.style={c2, minimum size=2.2mm}, c4/.style={c2, minimum size=2.8mm}, dk/.style={c2, fill=black},
+  l22/.style={black, line width=0.5pt}, l23/.style={black, line width=0.8pt}, l24/.style={black!38, line width=1.3pt},
+  l33/.style={black!38, line width=1.7pt}, l34/.style={black!38, line width=2.4pt},
+  hb/.style={ctYuk}, hf/.style={fill=ctYuk!45}, tip/.tip={Stealth[length=4.2pt, width=4.4pt]},
+  ko/.style={-tip, line width=0.8pt}, ki/.style={tip-, line width=0.8pt},
+  tw/.style={ctWeak, line width=1.2pt}, th/.style={ctHiggs, line width=1.2pt},
+  stp/.style={-{Stealth[length=8pt, width=8.5pt]}, line width=2.4pt, preaction={draw=white, line width=6pt, -}},
+  rep/.style={-{Stealth[length=6pt, width=6pt]}, line width=1.4pt, preaction={draw=white, line width=5pt, -}},
+  nm/.style={align=center, inner sep=1pt}, lab/.style={align=center}]
+\newcommand{\hublinks}[5]{
+  \begin{scope}[shift={(#2)}, rotate=#3, xscale=#4]
+    \coordinate (#1k) at (0,0); \coordinate (#1p) at (-1.05,0.55); \coordinate (#1q) at (-0.4,1.15);
+    \coordinate (#1s) at (0.85,0.7); \coordinate (#1t) at (1.6,1.3); \coordinate (#1o) at (2.65,2.15);
+  \end{scope}
+  \draw[l24,#5] (#1k) -- (#1p) (#1k) -- (#1q) (#1k) -- (#1s); \draw[l22,#5] (#1p) -- (#1q);}
+\newcommand{\hubdots}[2]{\node[c4,#2] at (#1k) {}; \foreach \n in {p,q,s} \node[c2,#2] at (#1\n) {};}
+\newcommand{\net}[4]{
+  \begin{scope}[shift={(#1)}, scale=0.25, shift={(0,-0.5)}]
+    \coordinate (A) at (0,1.25); \coordinate (B) at (-1.1,-0.55); \coordinate (C) at (1.1,-0.55);
+    \coordinate (Q) at (0,2.35);
+    \ifnum#2=1 \coordinate (H) at (0,3.45); \else \coordinate (H) at (0,2.35); \fi
+    \draw[l34] (A) -- (H); \hublinks{a}{H}{0}{1}{}
+    \ifnum#2=1 \draw[l33] (A) -- (Q); \draw[ctColor, line width=2pt, -{Stealth[length=5pt, width=5.5pt]}] (Q) -- (2.3,2.35); \fi
+    \coordinate (Bd) at (-2.15,-1.35); \coordinate (Bo) at (-3.35,-2.25);
+    \coordinate (Cd) at (2.15,-1.35); \coordinate (Co) at (3.35,-2.25);
+    \ifnum#3>1 \draw[l34,hb] (B) -- (-1.95,-1.5); \hublinks{b}{-1.95,-1.5}{185}{1}{hb}
+      \draw[l22,hb] (bs) -- (bt); \coordinate (Bd) at (bt); \coordinate (Bo) at (bo); \else \draw[l23] (B) -- (Bd); \fi
+    \ifnum#3>2 \draw[l34,hb] (C) -- (1.95,-1.5); \hublinks{c}{1.95,-1.5}{-185}{-1}{hb}
+      \draw[l22,hb] (cs) -- (ct); \coordinate (Cd) at (ct); \coordinate (Co) at (co); \else \draw[l23] (C) -- (Cd); \fi
+    \draw[l33] (A) -- (B) -- (C) -- cycle;
+    \hubdots{a}{} \ifnum#3>1 \hubdots{b}{hf} \fi \ifnum#3>2 \hubdots{c}{hf} \fi
+    \foreach \n in {A,B,C} \node[c3] at (\n) {}; \ifnum#2=1 \node[c3] at (Q) {}; \fi
+    \ifnum#3>1 \node[c2] (x) at (Bd) {}; \else \ifnum#4=1 \node[c2] (x) at (Bd) {}; \else \node[dk] (x) at (Bd) {}; \fi \fi
+    \ifnum#3>2 \node[c2] (y) at (Cd) {}; \else \ifnum#4=1 \node[c2] (y) at (Cd) {}; \else \node[dk] (y) at (Cd) {}; \fi \fi
+    \ifcase#4 \draw[ko] (x) -- (Bo); \draw[ki] (y) -- (Co);
+    \or \draw[ko] (x) -- (Bo); \draw[ko,tw] (y) -- (Co);
+    \or \draw[ki,th] (x) -- (Bo); \draw[ko,tw] (y) -- (Co); \fi
+  \end{scope}}
+\def\dx{4.75}\def\sx{2.35}\def\sy{1.55}\def\ty{3.22}
+\foreach \g/\X in {1/0,2/\dx,3/2*\dx} {
+  \coordinate (e\g) at (\X,0); \coordinate (n\g) at (\X,\ty); \coordinate (d\g) at (\X+\sx,\sy); \coordinate (u\g) at (\X+\sx,\ty+\sy);}
+\foreach \k in {d,u} {
+  \draw[rep, ctYuk] ($(\k1)+(0.95,0)$) -- ($(\k2)+(-1.05,0)$); \draw[rep, ctYuk] ($(\k2)+(0.95,0)$) -- ($(\k3)+(-1.15,0)$);}
+\foreach \g/\z in {1/stp,2/rep,3/rep} {
+  \draw[\z, ctWeak, -] ($(d\g)+(0,1.17)$) -- ($(d\g)+(0,1.67)$); \draw[\z, ctHiggs] ($(d\g)+(0,1.67)$) -- ($(u\g)+(0,-0.95)$);
+  \draw[\z, ctColor] ($(e\g)+(0.55,0.37)$) -- ($(d\g)+(-0.93,-0.61)$);}
+\foreach \k/\z in {e/stp,n/rep} {
+  \draw[\z, ctYuk] ($(\k1)+(0.95,0)$) -- ($(\k2)+(-1.05,0)$); \draw[rep, ctYuk] ($(\k2)+(0.95,0)$) -- ($(\k3)+(-1.15,0)$);}
+\foreach \g/\z in {1/stp,2/rep,3/rep} \draw[\z, ctWeak] ($(e\g)+(0,0.95)$) -- ($(n\g)+(0,-0.8)$);
+\foreach \g in {1,2,3} { \net{e\g}{0}{\g}{0} \net{n\g}{0}{\g}{1} \net{d\g}{1}{\g}{0} \net{u\g}{1}{\g}{2} }
+\foreach \g/\a/\b/\c/\d in {1/\boldsymbol{e}/\nu_{e}/d/u,2/\mu/\nu_{\mu}/s/c,3/\tau/\nu_{\tau}/b/t} {
+  \node[nm] at ($(e\g)+(-0.62,0.42)$) {$\a$\\$-1$}; \node[nm] at ($(n\g)+(-0.62,0.42)$) {$\b$\\$0$};
+  \node[nm] at ($(d\g)+(-0.62,0.62)$) {$\c$\\$-\frac{1}{3}$}; \node[nm] at ($(u\g)+(-0.62,0.62)$) {$\d$\\$+\frac{2}{3}$};}
+\node[lab, anchor=east, text=ctWeak!75!black] at (-0.12,1.65) {turn the\\weak dock};
+\node[anchor=west, text=ctColor!85!black] at (1.35,0.42) {add a color string};
+\node[anchor=north, text=ctYuk!65!black] at (2.35,-0.08) {add a hub};
+\node[anchor=west, align=left] at (2.56,2.78) {{\color{ctWeak!75!black}turn both}\\{\color{ctHiggs!65!black}docks}};
+\foreach \g/\X/\w in {1/0/{first generation, one hub},2/\dx/{second, two hubs},3/2*\dx/{third, three hubs}}
+  \node[anchor=base] at (\X+1.0,-1.5) {\w};
+\node[anchor=base west, inner sep=0pt] at (-1.65,5.3) {(a)~\textbf{Matter}};
+\draw[black!30, line width=0.6pt] (13.25,-1.55) -- (13.25,5.55);
+\node[anchor=base west, inner sep=0pt] at (13.55,5.3) {(b)~\textbf{The relic}};
+\begin{scope}[shift={(14.66,2.15)}]
+  \draw[l23] (-1.2,0) -- (1.2,0); \draw[l24, line width=2pt] (-0.62,0) -- (0.62,0) (-0.42,0.62) -- (0,0) -- (0.42,0.62);
+  \draw[l22, line width=0.7pt] (-0.42,0.62) -- (0.42,0.62);
+  \node[c4, minimum size=3.6mm] at (0,0) {}; \foreach \p in {(-0.62,0),(0.62,0),(-0.42,0.62),(0.42,0.62)} \node[c2, minimum size=2.2mm] at \p {};
+  \node[c3, minimum size=2.8mm] at (-1.25,0) {}; \node[c3, minimum size=2.8mm] at (1.25,0) {};
+  \draw[black!45, line width=2.6pt] (0.95,-0.55) -- (0.95,0.55);
+  \node[anchor=north] at (0.95,-0.55) {horizon};
+\end{scope}
+\node[lab] at (14.66,3.75) {dark matter\\$0$};
+\node[lab] at (14.66,0.3) {forms alone in\\a link, at the end\\of inflation};
+\end{tikzpicture}
+\caption{\label{fig:family}Every particle of matter, by three kinds of step from the electron. (a)~A charged lepton with its weak dock turned is a neutrino, with a color string it is a quark, and with one more hub it is of the next generation. Each network shows in color what the steps have changed, and the numbers are charges. Only a turn is a process, a flip that gives off a $W$ (green) or that comes with the Higgs condensate (sky blue). (b)~The relic forms apart and has no core. But for their conjugates and bound states, no other network is a particle (Theorem~\ref{thm:particles}; Fig.~\ref{fig:webs}).}
+\end{figure*}

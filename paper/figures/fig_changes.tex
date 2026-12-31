@@ -1,0 +1,117 @@
+\begin{figure*}[tp]
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctHiggs}{HTML}{56B4E9}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  q/.style={draw, circle, line width=0.7pt, fill=white, inner sep=0pt, minimum size=3.2mm},
+  s/.style={q, minimum size=2.4mm},
+  k/.style={line width=1.2pt}, ar/.style={-{Stealth[length=5pt]}, line width=0.8pt},
+  halo/.style={line width=13pt, black!22, line cap=round},
+  oval/.style={densely dashed, line width=0.6pt, rounded corners=7.5pt},
+  dir/.style={k, postaction={decorate}, decoration={markings, mark=at position 0.66 with {\arrow{Stealth[length=5pt,width=5pt]}}}},
+  wall/.style={line width=2.6pt, black!45},
+  hd/.style={font=\small, anchor=base west, inner sep=0pt},
+  nm/.style={font=\small\bfseries, anchor=base, inner sep=0pt}, ln/.style={font=\footnotesize, anchor=base, inner sep=0pt}]
+\newcommand{\panel}[4]{\fill[black!5, rounded corners=6pt] (#1,#2) rectangle (#3,#4);}
+\newcommand{\named}[4]{\node[nm] at (#1,#2) {#3}; \node[ln] at (#1,#2-0.43) {#4};}
+\newcommand{\go}{\draw[ar] (1.42,0) -- (1.90,0);}
+\newcommand{\pair}[1]{\draw[k] (#1,0) -- (#1+1,0); \node[q] at (#1,0) {}; \node[q] at (#1+1,0) {};}
+\panel{0}{0}{17.8}{-3.3}
+\node[hd] at (0.25,-0.45) {\textbf{One pair found, one formed}\enspace{\footnotesize the same move with four partners}};
+\foreach \x/\kind in {0.725/0, 5.175/1, 9.625/2, 14.075/3} {
+  \begin{scope}[shift={(\x,-0.98)}]
+  \coordinate (a) at (0,0); \coordinate (b) at (0.95,0); \coordinate (c) at (0.95,-0.85); \coordinate (d) at (0,-0.85);
+  \coordinate (e) at (2.05,0); \coordinate (f) at (3.0,0); \coordinate (g) at (3.0,-0.85); \coordinate (h) at (2.05,-0.85);
+  \draw[ar] (1.32,-0.425) -- (1.78,-0.425);
+  \ifnum\kind=2
+    \draw[fill=white, line width=0.7pt, rounded corners=4.6pt] (0.79,0.16) rectangle (1.11,-1.01);
+    \draw[halo] (f) -- (g);
+    \draw[fill=white, line width=0.7pt, rounded corners=4.6pt] (2.84,0.16) rectangle (3.16,-1.01);
+    \draw[k] (a) -- (b) (d) -- (c) (e) -- (h) (f) -- (g);
+    \foreach \p in {b,c,f,g} \fill (\p) circle (1.8pt);
+    \foreach \p in {a,d,e,h} \node[q] at (\p) {};
+  \else
+    \draw[oval] (0.68,0.27) rectangle (1.22,-1.12);
+    \draw[halo] (f) -- (g);
+    \draw[k] (a) -- (b) (e) -- (h) (f) -- (g);
+    \ifnum\kind=3 \draw[ctHiggs, line width=3pt] (d) -- (c); \else \draw[k] (d) -- (c); \fi
+    \foreach \p in {a,b,e,f} \node[q] at (\p) {};
+    \ifnum\kind=0 \foreach \p in {c,d,g,h} \node[q] at (\p) {}; \fi
+    \ifnum\kind=1 \foreach \p in {c,d,g,h} \node[q, fill=black!55] at (\p) {}; \fi
+    \ifnum\kind=3 \foreach \p in {c,d,g,h} \node[q, fill=ctHiggs!60] at (\p) {}; \fi
+  \fi
+  \end{scope}}
+\named{2.225}{-2.58}{Swap}{with another link}
+\named{6.675}{-2.58}{Measurement}{with a pair of the observer}
+\named{11.125}{-2.58}{Join}{of two copies of one qudit}
+\named{15.575}{-2.58}{Insertion}{with a pair of the vacuum}
+\panel{0}{-3.5}{17.8}{-6.8}
+\node[hd] at (0.25,-3.95) {\textbf{Pairs only formed}\enspace{\footnotesize a link is passed on through a new network}};
+\begin{scope}[shift={(0.67,-4.9)}]
+  \draw[ctTick, k] (0,0) -- (1,0); \node[q] at (0,0) {}; \node[q] at (1,0) {}; \go
+  \begin{scope}[shift={(2.3,0)}]
+  \draw[ctTick, k] (0,0) -- (0.65,0) -- (1.15,0.45) -- (1.65,0) -- (1.15,-0.45) -- (0.65,0) (1.65,0) -- (2.3,0) (1.15,0.45) -- (1.15,-0.45);
+  \node[q] at (0,0) {}; \node[q] at (2.3,0) {};
+  \foreach \p in {(0.65,0),(1.15,0.45),(1.65,0),(1.15,-0.45)} \node[s, fill=ctTick!30] at \p {};
+  \end{scope}
+\end{scope}
+\begin{scope}[shift={(6.35,-4.9)}]
+  \draw[ctLight, line width=2pt] (0,0.42) -- (1,0.42); \draw[k] (0,-0.42) -- (1,-0.42);
+  \foreach \x in {0,1} \foreach \y in {0.42,-0.42} \node[q] at (\x,\y) {}; \go
+  \begin{scope}[shift={(2.3,0)}]
+  \draw[ctLight, line width=2pt] (0,0.42) -- (0.62,0.42) (2.18,0.42) -- (2.8,0.42);
+  \draw[k] (0,-0.42) -- (0.62,-0.42) (2.18,-0.42) -- (2.8,-0.42);
+  \draw[black!50, line width=2pt] (0.62,0.42) -- (1.10,0) -- (0.62,-0.42) -- cycle (2.18,0.42) -- (1.70,0) -- (2.18,-0.42) -- cycle;
+  \foreach \x in {0,2.8} \foreach \y in {0.42,-0.42} \node[q] at (\x,\y) {};
+  \foreach \p in {(0.62,0.42),(1.10,0),(0.62,-0.42)} \node[s] at \p {};
+  \foreach \p in {(2.18,0.42),(1.70,0),(2.18,-0.42)} \node[s, fill=black] at \p {};
+  \end{scope}
+\end{scope}
+\begin{scope}[shift={(12.48,-4.9)}]
+  \pair{0} \draw[wall] (0.5,-0.5) -- (0.5,0.5); \go
+  \begin{scope}[shift={(2.3,0)}]
+  \draw[k] (0,0) -- (0.5,0) (1.4,0) -- (2.4,0) (0.65,0.48) -- (1.25,0.48);
+  \draw[ctWeak, line width=2pt] (0.5,0) -- (1.4,0) (0.95,0) -- (0.65,0.48) (0.95,0) -- (1.25,0.48);
+  \foreach \x in {0,2.4} \node[q] at (\x,0) {};
+  \node[q] at (0.95,0) {};
+  \foreach \p in {(0.5,0),(1.4,0),(0.65,0.48),(1.25,0.48)} \node[s] at \p {};
+  \draw[wall] (1.9,-0.5) -- (1.9,0.5);
+  \end{scope}
+\end{scope}
+\named{2.97}{-6.02}{Growth}{a new cell of the vacuum}
+\named{8.9}{-6.02}{Body and conjugate}{with ket and bra ends exchanged}
+\named{14.83}{-6.02}{Closing}{a single body in a severed link}
+\panel{0}{-7.0}{4.45}{-10.15}
+\node[hd] at (0.25,-7.45) {\textbf{A row turned}};
+\begin{scope}[shift={(0.42,-8.35)}]
+  \foreach \x in {0,0.68} \draw[dir] (\x,0) -- (\x+0.68,0);
+  \foreach \x in {0,0.68,1.36} \node[s] at (\x,0) {};
+  \draw[ar] (1.62,0) -- (2.02,0);
+  \begin{scope}[shift={(2.28,0)}]
+  \foreach \x in {0,0.68} \draw[dir] (\x+0.68,0) -- (\x,0);
+  \draw[ctWeak, line width=1.1pt, decorate, decoration={snake, amplitude=1.2pt, segment length=5pt}] (1.36,0.1) -- (1.36,0.68);
+  \foreach \x in {0,0.68,1.36} \node[s] at (\x,0) {};
+  \node[font=\footnotesize, inner sep=0pt] at (1.06,0.52) {$W$};
+  \end{scope}
+\end{scope}
+\named{2.225}{-9.40}{Flip}{with a pair of like ends}
+\panel{4.65}{-7.0}{17.8}{-10.15}
+\node[hd] at (4.9,-7.45) {\textbf{No pair changed}};
+\begin{scope}[shift={(5.19,-8.35)}]
+  \pair{0} \go \pair{2.3}
+  \node[font=\footnotesize, inner sep=0pt] at (2.3,0.36) {$U$}; \node[font=\footnotesize, inner sep=0pt] at (3.3,0.36) {$\bar U$};
+\end{scope}
+\begin{scope}[shift={(9.72,-7.93)}]
+  \draw[oval] (0.68,0.27) rectangle (1.22,-1.12);
+  \draw[k] (0,0) -- (0.95,0) (0,-0.85) -- (0.95,-0.85) (2.05,0) -- (3.0,0) (2.05,-0.85) -- (3.0,-0.85);
+  \draw[ar] (1.32,-0.425) -- (1.78,-0.425);
+  \foreach \x in {0,0.95,2.05,3.0} \foreach \y in {0,-0.85} \node[q] at (\x,\y) {};
+\end{scope}
+\begin{scope}[shift={(13.95,-8.35)}]
+  \pair{0} \go \pair{2.3} \draw[wall] (2.8,-0.5) -- (2.8,0.5);
+\end{scope}
+\named{6.84}{-9.40}{Gauge transformation}{a change of basis at both ends}
+\named{11.22}{-9.40}{Unmeasured swap}{its outcomes add up to no change}
+\named{15.6}{-9.40}{Cut}{a surface divides its ends}
+\end{tikzpicture}
+\caption{\label{fig:changes}The changes of pairs, each before and after (schematic). Dashed lines enclose the two ends that a swap takes, and the pair that it finds is shaded. In the flip, arrows run from ket ends to bra ends, and the wavy line is the pair of like ends, which we identify with the $W$ boson in Sec.~\ref{sec:interactions} (Sec.~\ref{p:reading-changes}).}
+\end{figure*}

@@ -1,0 +1,47 @@
+\begin{figure*}[tp]
+\centering
+\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctHiggs}{HTML}{56B4E9}
+\begin{tikzpicture}[scale=0.58, every node/.style={font=\footnotesize},
+  site/.style={draw, circle, line width=0.7pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.6mm}, d3/.style={site, minimum size=4.6mm}, d4/.style={site, minimum size=5.7mm},
+  dk/.style={d2, fill=black, text=white}, dark/.style={black!35}, stub/.style={black!45, line width=0.6pt},
+  kout/.style={-{Stealth[length=5pt, width=4.8pt]}}, kin/.style={{Stealth[length=5pt, width=4.8pt]}-},
+  calm/.style={line width=0.8pt}, diff/.style={ctWeak, line width=1.7pt}, lab/.style={align=center, anchor=base},
+  str/.style={ctColor, line width=2pt, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\pgftransformxshift{3pt}\arrow{Stealth[length=6.4pt, width=6.4pt]}}}},
+  qk/.style={draw, circle, line width=0.7pt, fill=white, minimum size=5.6mm, inner sep=0pt}, hig/.style={ctHiggs, line width=1.7pt},
+  wav/.style={ctWeak, line width=1pt, decorate, decoration={snake, amplitude=0.9mm, segment length=3mm}}, nxt/.style={-{Stealth[length=6pt, width=5.4pt]}, line width=0.9pt}]
+\newcommand{\core}[3]{
+  \begin{scope}[shift={(#2)}, xscale=#3]
+    \node[d3] (#1A) at (0,0) {3}; \node[d3] (#1B) at (-0.8,1.15) {3}; \node[d3] (#1C) at (0.8,1.15) {3}; \node[d4] (#1H) at (0,-1.2) {4};
+    \node[d2] (#1x) at (-1.05,-1.65) {2}; \node[d2] (#1y) at (-0.5,-2.25) {2}; \node[d2] (#1z) at (0.85,-1.95) {2}; \coordinate (#1zo) at (1.4,-2.45);
+    \coordinate (#1l) at (-1.55,1.85); \coordinate (#1lo) at (-2.3,2.55); \coordinate (#1r) at (1.55,1.85); \coordinate (#1ro) at (2.3,2.55);
+  \end{scope}
+  \draw[dark, line width=2.4pt] (#1A) -- (#1B) -- (#1C) -- (#1A); \draw[dark, line width=3.6pt] (#1A) -- (#1H);
+  \draw[dark, line width=1.9pt] (#1H) -- (#1x) (#1H) -- (#1y) (#1H) -- (#1z); \draw[line width=0.6pt] (#1x) -- (#1y); \draw[stub] (#1z) -- (#1zo);}
+\newcommand{\nucleon}[2]{
+  \node[d3, minimum size=6.2mm, line width=0.9pt] (#1J) at (#2,0) {3};
+  \begin{scope}[shift={(#2,0)}]
+    \node[d3] (#1Q) at (0,2.05) {3}; \node[d3] (#1A) at (0,3.2) {3}; \node[d3] (#1B) at (-0.8,4.35) {3}; \node[d3] (#1C) at (0.8,4.35) {3}; \node[dk] (#1l) at (-1.55,5.05) {2}; \node[dk] (#1r) at (1.55,5.05) {2};
+    \node[d4] (#1H) at (1.2,2.45) {4}; \node[d2] (#1x) at (2.05,1.95) {2}; \node[d2] (#1y) at (2.3,2.7) {2}; \node[d2] (#1z) at (1.7,3.35) {2}; \coordinate (#1zo) at (2.15,3.9); \coordinate (#1lo) at (-2.3,5.75); \coordinate (#1ro) at (2.3,5.75);
+    \node[qk] (#1d) at (210:1.85) {$d$}; \node[qk] (#1u) at (330:1.85) {$u$};
+    \begin{scope}[on background layer]\fill[ctWeak!14, rounded corners=10pt] (-2.75,1.45) rectangle (2.85,7.05);\end{scope}
+  \end{scope}
+  \draw[str] (#1Q) -- (#1J); \draw[str] (#1d) -- (#1J); \draw[str] (#1u) -- (#1J);
+  \draw[dark, line width=2.4pt] (#1Q) -- (#1A) -- (#1B) -- (#1C) -- (#1A); \draw[line width=1pt] (#1B) -- (#1l) (#1C) -- (#1r);
+  \draw[dark, line width=3.6pt] (#1Q) -- (#1H); \draw[dark, line width=1.9pt] (#1H) -- (#1x) (#1H) -- (#1y) (#1H) -- (#1z); \draw[line width=0.6pt] (#1x) -- (#1y); \draw[stub] (#1z) -- (#1zo);}
+\node[anchor=base west] at (-2.8,6.3) {(a)};
+\nucleon{n}{0} \draw[hig,kout] (nl) -- (nlo); \draw[diff,kin] (nr) -- (nro); \node[anchor=base] at (0.2,6.3) {\textbf{down}, $-\frac{1}{3}$};
+\node[lab] at (0,-3.1) {\textbf{neutron}\\charge $0$};
+\draw[nxt] (4.0,3.2) -- (5.5,3.2);
+\node[anchor=base west] at (6.6,6.3) {(b)};
+\nucleon{p}{9.4} \draw[hig,kin] (pl) -- (plo); \draw[diff,kout] (pr) -- (pro); \node[anchor=base] at (9.6,6.3) {\textbf{up}, $+\frac{2}{3}$};
+\node[lab] at (9.4,-3.1) {\textbf{proton}\\charge $1$};
+\core{e}{18.0,1.2}{1} \node[dk] (el2) at (el) {2}; \node[dk] (er2) at (er) {2}; \draw[line width=1pt] (eB) -- (el2) (eC) -- (er2); \draw[calm,kout] (el2) -- (elo);
+\core{f}{24.0,1.2}{-1} \node[d2] (fl2) at (fl) {2}; \node[d2] (fr2) at (fr) {2}; \draw[line width=1pt] (fB) -- (fl2) (fC) -- (fr2); \draw[calm,kin] (fl2) -- (flo);
+\coordinate (V) at (21.0,3.8); \draw[diff,kin] (er2) -- (V); \draw[diff,kin] (fr2) -- (V); \fill[ctWeak] (V) circle[radius=1.6mm];
+\draw[wav] ($(pro)+(0.15,0.12)$) .. controls (13.4,7.4) and (19.6,7.6) .. (V);
+\node at (16.0,7.5) {$W^{-}$}; \node[ctWeak!80!black, anchor=west] at (12.35,5.0) {flip}; \node[ctHiggs!65!black, anchor=east] at (6.55,5.0) {condensate};
+\node[lab] at (18.0,-3.1) {\textbf{electron}\\charge $-1$}; \node[lab] at (24.0,-3.1) {\textbf{electron antineutrino}\\charge $0$};
+\end{tikzpicture}
+\caption{\label{fig:betadecay}The decay of the neutron. One down quark (shaded) becomes an up quark on the same junction. A flip reverses its weak dock (green), and the Higgs condensate then reverses the other (sky blue). The $W$ ends as in Fig.~\ref{fig:muondecay}.}
+\end{figure*}

@@ -1,0 +1,41 @@
+\begin{figure*}[tp]
+\centering
+\definecolor{ctWeak}{HTML}{009E73}
+\begin{tikzpicture}[scale=0.58, every node/.style={font=\footnotesize},
+  site/.style={draw, circle, line width=0.7pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.6mm}, d3/.style={site, minimum size=4.6mm}, d4/.style={site, minimum size=5.7mm},
+  dk/.style={d2, fill=black, text=white}, dark/.style={black!35}, stub/.style={black!45, line width=0.6pt},
+  kout/.style={-{Stealth[length=5pt, width=4.8pt]}}, kin/.style={{Stealth[length=5pt, width=4.8pt]}-},
+  calm/.style={line width=0.8pt}, diff/.style={ctWeak, line width=1.7pt}, lab/.style={align=center, anchor=base},
+  wav/.style={ctWeak, line width=1pt, decorate, decoration={snake, amplitude=0.9mm, segment length=3mm}}, nxt/.style={-{Stealth[length=6pt, width=5.4pt]}, line width=0.9pt}]
+\newcommand{\core}[3]{
+  \begin{scope}[shift={(#2)}, xscale=#3]
+    \node[d3] (#1A) at (0,0) {3}; \node[d3] (#1B) at (-0.8,1.15) {3}; \node[d3] (#1C) at (0.8,1.15) {3}; \node[d4] (#1H) at (0,-1.2) {4};
+    \node[d2] (#1x) at (-1.05,-1.65) {2}; \node[d2] (#1y) at (-0.5,-2.25) {2}; \node[d2] (#1z) at (0.85,-1.95) {2}; \coordinate (#1zo) at (1.4,-2.45);
+    \coordinate (#1l) at (-1.55,1.85); \coordinate (#1lo) at (-2.3,2.55); \coordinate (#1r) at (1.55,1.85); \coordinate (#1ro) at (2.3,2.55);
+  \end{scope}
+  \draw[dark, line width=2.4pt] (#1A) -- (#1B) -- (#1C) -- (#1A); \draw[dark, line width=3.6pt] (#1A) -- (#1H);
+  \draw[dark, line width=1.9pt] (#1H) -- (#1x) (#1H) -- (#1y) (#1H) -- (#1z); \draw[line width=0.6pt] (#1x) -- (#1y); \draw[stub] (#1z) -- (#1zo);}
+\newcommand{\hubb}[1]{
+  \begin{scope}[shift={(#1A)}]
+    \node[d4] (#1K) at (-1.75,1.9) {4}; \node[d2] (#1p) at (-2.75,1.55) {2}; \node[d2] (#1q) at (-2.65,2.5) {2}; \node[d2] (#1s) at (-1.4,3.0) {2}; \node[d2] (#1t) at (-0.6,3.6) {2}; \coordinate (#1to) at (0.2,4.2);
+  \end{scope}
+  \draw[dark, line width=3.6pt] (#1B) -- (#1K); \draw[dark, line width=1.9pt] (#1K) -- (#1p) (#1K) -- (#1q) (#1K) -- (#1s); \draw[line width=0.6pt] (#1p) -- (#1q) (#1s) -- (#1t);
+  \draw[calm,kout] (#1t) -- (#1to);
+  \begin{scope}[on background layer]\fill[ctWeak!14, rounded corners=10pt] ($(#1A)+(-3.4,-2.9)$) rectangle ($(#1A)+(2.75,4.55)$);\end{scope}}
+\node[anchor=base west] at (-3.4,3.95) {(a)};
+\core{a}{0,0}{1} \hubb{a} \node[dk] (ar2) at (ar) {2}; \draw[line width=1pt] (aC) -- (ar2); \draw[diff,kin] (ar2) -- (aro);
+\node[lab] at (-0.3,-4.45) {\textbf{muon}\\charge $-1$};
+\draw[nxt] (3.35,0) -- (4.8,0);
+\node[anchor=base west] at (5.4,3.95) {(b)};
+\core{b}{8.8,0}{1} \hubb{b} \node[d2] (br2) at (br) {2}; \draw[line width=1pt] (bC) -- (br2); \draw[diff,kout] (br2) -- (bro);
+\node[lab] at (8.5,-4.45) {\textbf{muon neutrino}\\charge $0$};
+\core{e}{18.0,0}{1} \node[dk] (el2) at (el) {2}; \node[dk] (er2) at (er) {2}; \draw[line width=1pt] (eB) -- (el2) (eC) -- (er2); \draw[calm,kout] (el2) -- (elo);
+\core{f}{24.0,0}{-1} \node[d2] (fl2) at (fl) {2}; \node[d2] (fr2) at (fr) {2}; \draw[line width=1pt] (fB) -- (fl2) (fC) -- (fr2); \draw[calm,kin] (fl2) -- (flo);
+\coordinate (V) at (21.0,2.6); \draw[diff,kin] (er2) -- (V); \draw[diff,kin] (fr2) -- (V); \fill[ctWeak] (V) circle[radius=1.6mm];
+\draw[wav] ($(bro)+(0.15,0.12)$) .. controls (13.2,5.0) and (19.6,5.8) .. (V);
+\node at (16.0,5.35) {$W^{-}$}; \node[ctWeak!80!black, anchor=west] at (11.75,1.8) {flip};
+\node[lab] at (18.0,-4.45) {\textbf{electron}\\charge $-1$}; \node[lab] at (24.0,-4.45) {\textbf{electron antineutrino}\\charge $0$};
+\end{tikzpicture}
+\caption{\label{fig:muondecay}The decay of the muon. A flip reverses its weak dock (green), which makes it a muon neutrino. The $W$ carries the unit of charge to an electron and an electron antineutrino. Arrows run out of ket ends and into bra ends. A lepton with one dock of each orientation is charged, and one with two alike is neutral (Sec.~\ref{p:reading-decays}).}
+\end{figure*}

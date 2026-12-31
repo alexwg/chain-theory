@@ -1,0 +1,196 @@
+key,value,group,ours,our own uncertainty,measured,its uncertainty,percent,sigma_exp,side,uncertainty rests on a calculation,source,what was done
+alpha,1/alpha(0),the 30 constants,137.0359992,0,137.0359992,2.1e-08,9.169960674e-09,0.5983879635,experiment,part,codata2022,as printed
+M_Z,M_Z (GeV),the 30 constants,91.19737422,0.005320265535,91.1879,0.002,0.01038977378,4.737108262,ours,part,pdg2026,as printed
+alpha_s,alpha_s(M_Z),the 30 constants,0.1191265263,5.64827679e-05,0.11851,0.00049,0.5202314244,1.258216859,experiment,yes,"alpha2026, pdg2026","mean of 0.11873(56), lattice QCD, and 0.1178(10), the world average without it"
+theta_bar,theta-bar (1e-10),the 30 constants,0,0,0,0.7,,0,experiment,yes,abel2020,"in 1e-10: d_n = 0.0(1.1)(0.2)e-26 e cm over 1.5e-16 e cm, the moment of lattice QCD for one unit"
+G,G (1e-11 m^3/kg/s^2),the 30 constants,6.674339117,0,6.674242,0.0001468346,0.001455094511,0.6614008482,experiment,no,"codata2022, nist2026g","mean of 6.67430(15) and 6.67387(38), S = 1.05"
+v,v (GeV),the 30 constants,246.2176776,0.004182891122,246.21965,6e-05,-0.0008010802702,-32.87361729,ours,no,pdg2026,(sqrt2 G_F)^(-1/2) from G_F = 1.1663785(6)e-5 GeV^-2
+m_H,m_H (GeV),the 30 constants,125.1846517,0.2302468233,125.086,0.0683,0.07886709739,1.444387957,ours,no,"cms2026mh, pdg2026","the average, with the 125.13(10)(12) of CMS at 13 TeV in the place of its 125.78(26)"
+m_mu,m_mu/m_e,the 30 constants,206.7682849,0,206.7682827,4.6e-06,1.068875473e-06,0.4804555347,experiment,part,codata2022,as printed
+m_tau,m_tau (MeV),the 30 constants,1776.997067,0.003000059105,1776.93,0.09,0.003774302024,0.7451856107,experiment,no,pdg2026,as printed
+m_u/m_d,m_u/m_d,the 30 constants,0.4549879265,3.697633773e-07,0.4773,0.0149,-4.674643515,-1.497454597,experiment,yes,flag2024,"mean of 0.465(24) and 0.485(19), four and three flavors"
+m_s/m_ud,m_s/m_ud,the 30 constants,27.22077198,6.9282753e-06,27.287,0.03860051813,-0.2427090434,-1.715728697,experiment,yes,"etmc2026ms, bazavov2018, flag2024","mean of the latest calculation of every group, 27.332(37), less 0.045(11) for the mass of the lattice's pion"
+m_s,m_s at 2 GeV (MeV),the 30 constants,92.68621197,0.09730826499,92.912,0.4,-0.243012776,-0.5644700761,experiment,yes,"etmc2026ms, pdg2026",mean of the average with the later 93.0(1.9) MeV
+m_c/m_s,m_c/m_s,the 30 constants,11.76548811,9.542910366e-06,11.739,0.0314,0.2256419496,0.8435703332,experiment,yes,"etmc2026ms, flag2024","mean of the average with the later 11.666(61), and -0.18% for the photon cloud of the charm quark"
+m_b/m_s,m_b/m_s,the 30 constants,54.05968259,0.0006028041726,53.92,0.12,0.259055246,1.164021572,experiment,yes,pdg2026,"53.88(12), +0.02% for electromagnetism and +0.05% for the loop of the bottom quark"
+m_t,m_t (GeV),the 30 constants,171.5265062,0.1345326642,172.356,0.4165,-0.4812676962,-1.991581634,experiment,yes,"pdg2026, atlas2026jpsi","mean of the direct mass, 172.594(254), with 0.52 GeV for interpreting it as a pole mass, and of the pole mass from the production rates, 172.1(6)"
+V_us,|V_us|,the 30 constants,0.2243123136,1.592761727e-10,0.224357,0.000887,-0.01991753655,-0.05037924181,experiment,yes,pdg2026,"the average, with its half from K -> mu nu at the latest |V_ud|; S = 2.6"
+V_cb,|V_cb|,the 30 constants,0.04192479971,2.541070603e-08,0.041994,0.000772,-0.1647861274,-0.08963767661,experiment,yes,"hflav2026nov, fael2026vcb, cms2026tcb, atlas2026tcb","mean of the exclusive 40.34(62)e-3, the inclusive 42.32(30)e-3, and the decays of the top; S = 2.9"
+V_ub,|V_ub|,the 30 constants,0.003818845836,2.463939181e-09,0.0038887,0.0001584,-1.796337178,-0.440998509,experiment,yes,"belle2026vub, pdg2026",the average with the later inclusive 4.01(11)(16)e-3
+phi_3,phi_3 (degrees),the 30 constants,63.85664002,2.152207875e-06,63.239,2.275884356,0.9766758222,0.2713846253,experiment,no,hflav2026ut,the difference in sigma is taken from the three ranges
+dm21,Dm^2_21 (1e-5 eV^2),the 30 constants,7.544290387,0.01787583468,7.465,0.072,1.062161911,1.101255371,experiment,yes,bari2026,as printed
+dm31,Dm^2_31 (1e-3 eV^2),the 30 constants,2.512766585,0.005884482563,2.5094,0.0133,0.1341589598,0.2531266869,experiment,yes,bari2026,normal order
+s12,sin^2 theta_12,the 30 constants,0.3092537479,1.131930464e-05,0.3047,0.0056,1.494502097,0.813169266,experiment,yes,bari2026,as printed
+s13,sin^2 theta_13,the 30 constants,0.02256682594,8.805101873e-06,0.02218,0.00055,1.744030398,0.7033198952,experiment,yes,bari2026,as printed
+s23,sin^2 theta_23,the 30 constants,0.488362039,2.956968102e-05,0.4908,0.02568909778,-0.4967320606,-0.09490255262,experiment,yes,bari2026,the difference in sigma is taken from the three ranges
+delta,delta (degrees),the 30 constants,264.4868928,0.006580301359,213.5,33.13107027,23.88144863,1.538944936,experiment,yes,bari2026,the difference in sigma is taken from the published profile
+omega_b,omega_b,the 30 constants,0.02251799152,7.624688273e-05,0.022485,9.5e-05,0.1467267873,0.3472791382,experiment,yes,omori2026,"0.022445(95) times 1.00176: a hydrogen atom for each baryon, where the fit has 0.2454 of their mass bound in helium"
+omega_c,omega_c,the 30 constants,0.119673133,6.978082819e-05,0.1193,0.001,0.3127686831,0.3731330389,experiment,yes,omori2026,as printed
+theta_MC,100 theta_MC,the 30 constants,1.039999268,0.0002000342308,1.04066,0.00024,-0.06349163603,-2.753050248,experiment,yes,omori2026,"1.04075(24) less 0.00009, for a hydrogen atom for each baryon"
+A_s,1e9 A_s,the 30 constants,2.133763999,0.004267527997,2.1115,0.0232,1.054416228,0.9596551147,experiment,yes,omori2026,"ln(1e10 A_s) = 3.050(11), with tau = 0.0587(58)"
+n_s,n_s,the 30 constants,0.9724139757,0,0.9702,0.0035,0.2281978654,0.632564483,experiment,yes,omori2026,as printed
+m_p,m_p/m_e,the proton,1836.152673,0,1836.152673,3.13e-08,6.992768977e-10,0.4102169793,experiment,part,"codata2022, alighanbari2025","mean of 1836.152673426(32) and 1836.152673414(47), half correlated"
+dalpha_had,Delta alpha_had(M_Z),the electroweak fit,0.02784954106,5.569439717e-05,0.027576,5e-05,0.9919533719,5.470821237,ours,part,"dong2026, babar2026","0.027633(43), its two pions replaced by the mean of all experiments, and its perturbative part at our alpha_s, +1.1e-5"
+M_W,M_W (GeV),the electroweak fit,80.36082836,0.00720990813,80.3626,0.0077,-0.002204552541,-0.2300825637,experiment,part,"pdg2026, cms2026wjet","the average without CDF II, with 80.83(55)"
+W_width,Gamma_W (GeV),the electroweak fit,2.090214107,0.00111379306,2.14,0.05,-2.326443579,-0.9957178516,experiment,no,pdg2026,S = 1.7
+W_to_lnu,B(W -> l nu),the electroweak fit,0.1082707171,0.0002500036673,0.1088,0.0006,-0.4864732924,-0.8821382368,experiment,no,pdg2026,as printed
+angle_colliders,"s_eff^2, hadron colliders",the electroweak fit,0.2315903324,5.037685666e-05,0.231522,0.000193,0.02951442874,0.3540538637,experiment,part,"pdg2026, bodek2026",the mean of Table 10.5 with the later 0.23154(24) from CMS data
+angle_QFB,"s_eff^2, Q_FB",the electroweak fit,0.2315903324,5.037685666e-05,0.2324,0.0012,-0.3483939778,-0.6747230036,experiment,part,pdg2026,Table 10.5
+A_l_LEP,"A_l, LEP",the electroweak fit,0.1464830142,0.0003965313961,0.1465,0.0033,-0.01159442745,-0.005147223094,experiment,no,pdg2026,Table 10.5
+A_l_SLD,"A_l, SLD",the electroweak fit,0.1464830142,0.0003965313961,0.1513,0.0021,-3.183731551,-2.293802779,experiment,no,pdg2026,Table 10.5
+Z_width,Gamma_Z (GeV),the electroweak fit,2.495937787,0.0006622691464,2.4955,0.0023,0.01754306724,0.1903422796,experiment,part,pdg2026,Table 10.5
+Z_hadrons,sigma_had (nb),the electroweak fit,41.4761618,0.007912076617,41.48,0.033,-0.009253128386,-0.1163090198,experiment,part,pdg2026,Table 10.5
+R_l,R_l,the electroweak fit,20.75605691,0.006041392203,20.767,0.025,-0.05269459277,-0.4377234432,experiment,no,pdg2026,Table 10.5
+AFB_l,A_FB^l,the electroweak fit,0.01609295508,8.703412919e-05,0.0171,0.0009,-5.889151585,-1.118938801,experiment,no,pdg2026,Table 10.5
+R_b,R_b,the electroweak fit,0.21590021,0.0001001061178,0.21629,0.00066,-0.1802163819,-0.5905909278,experiment,no,pdg2026,Table 10.5
+R_c,R_c,the electroweak fit,0.1722143372,5.007420255e-05,0.1721,0.003,0.06643646187,0.03811238363,experiment,no,pdg2026,Table 10.5
+AFB_b,A_FB^b,the electroweak fit,0.1026864966,0.00028152216,0.0996,0.0016,3.098892157,1.929060368,experiment,part,pdg2026,Table 10.5
+AFB_c,A_FB^c,the electroweak fit,0.07335019243,0.0002176882388,0.0707,0.0035,3.748504143,0.7571978368,experiment,part,pdg2026,Table 10.5
+A_b,A_b,the electroweak fit,0.9346839944,3.236903163e-05,0.923,0.02,1.265871545,0.584199718,experiment,no,pdg2026,Table 10.5
+A_c,A_c,the electroweak fit,0.667655954,0.0001744866182,0.67,0.027,-0.3498576064,-0.08681651715,experiment,no,pdg2026,Table 10.5
+A_strange,A_s,the electroweak fit,0.9356204322,3.20853294e-05,0.895,0.091,4.538595776,0.4463783758,experiment,no,pdg2026,Table 10.5
+V_ud,|V_ud|,the fit of the mixing,0.9745098267,2.700638498e-11,0.97387,0.0006,0.06569939748,1.06637787,experiment,yes,"wu2026vud, pdg2026","mean of the nuclei, 0.9732(9), the neutron, 0.9745(9), and the pion, 0.9739(27)"
+V_cd,|V_cd|,the fit of the mixing,0.2241854266,3.155609977e-10,0.2262,0.0035,-0.8906159944,-0.5755923941,experiment,yes,"besiii2026dpi, pdg2026","mean of three determinations, with 1.009 and 1% for photons and the loop in the leptonic decays"
+V_cs,|V_cs|,the fit of the mixing,0.9736442911,1.021517454e-09,0.9781,0.0103,-0.455547374,-0.4325930937,experiment,yes,"besiii2026dk, besiii2026dstau, pdg2026","mean of two determinations, with the same corrections"
+sin2phi_1,sin 2 phi_1,the fit of the mixing,0.7264472989,2.564531963e-08,0.719516,0.0114,0.9633279678,0.608008672,experiment,yes,"cms2026s2b, belle2026s2b, hflav2026ut, debruyn2025","mean of five, S = 1.14, and +0.0071(57) for the loops"
+phi_2,phi_2 (degrees),the fit of the mixing,92.8486702,3.221271583e-06,85.5,11.81058847,8.594935901,0.6222103339,experiment,yes,"zlebcik2026, charles2017","87.0 +11.8 -4.7, less 1.5(5) for the electroweak loops"
+phi_s,phi_s (rad),the fit of the mixing,-0.03733964769,2.188153761e-09,-0.0598,0.0167,37.55911758,1.344931276,experiment,yes,"hflav2026osc, lhcb2026phis, debruyn2025","-0.056(13) with the later -0.046(31), and the loops"
+dm_d,Delta m_d (1/ps),the fit of the mixing,0.4853081246,0.03584006346,0.5069,0.0019,-4.259592704,-11.36414495,ours,no,pdg2026,as printed
+dm_s,Delta m_s (1/ps),the fit of the mixing,17.23808325,1.211845669,17.765,0.006,-2.966038551,-87.81945811,ours,no,pdg2026,as printed
+Bs_mumu,B(B_s -> mu mu) (1e-9),the fit of the mixing,3.488017696,0.1176437387,3.32,0.25,5.060773987,0.6720707854,experiment,part,"hflav2026nov, lhcb2026mumu",as printed
+eps_K,|epsilon_K| (1e-3),the fit of the mixing,2.128872132,0.09994361419,2.228,0.011,-4.449186165,-9.011624342,ours,no,pdg2026,as printed
+Lambda,Lambda (MeV),hadrons,1106.581045,6.691212269,1115.683,0.006,-0.8158191113,-1516.992523,ours,no,pdg2026,as printed
+Sigma,"Sigma, without light (MeV)",hadrons,1184.129431,8.675767685,1190.66,0.12,-0.548483093,-54.42140663,ours,yes,"pdg2026, bali2023","without electromagnetism, by lattice QCD"
+Xi,"Xi, without light (MeV)",hadrons,1312.679875,10.24686567,1316.9,0.3,-0.3204590581,-14.06708446,ours,yes,"pdg2026, bali2023","without electromagnetism, by lattice QCD"
+Omega,"Omega-, without light (MeV)",hadrons,1671.380689,17.57247244,1669.5,3,0.1126498398,0.6268963585,ours,yes,"pdg2026, bali2023","without electromagnetism, by lattice QCD"
+Delta,Delta (MeV),hadrons,1221.611108,55.84312167,1232,2,-0.8432542385,-5.194446109,ours,no,pdg2026,as printed
+Sigma*,Sigma*+ (MeV),hadrons,1379.027217,35.35905496,1382.83,0.34,-0.2750000304,-11.18465565,ours,no,pdg2026,as printed
+Xi*,Xi*0 (MeV),hadrons,1551.212052,22.86885046,1531.8,0.32,1.267270691,60.66266387,ours,no,pdg2026,as printed
+eta,eta (MeV),hadrons,551.3091747,8.961822744,547.862,0.017,0.6292049256,202.7749817,ours,no,pdg2026,as printed
+eta_prime,eta' (MeV),hadrons,955.2334771,19.24860338,957.78,0.06,-0.2658776477,-42.44204891,ours,no,pdg2026,as printed
+rho,rho0 (MeV),hadrons,771.5296414,10.45989768,775.26,0.23,-0.4811751716,-16.21895059,ours,no,pdg2026,as printed
+K*,K*+ (MeV),hadrons,902.5539432,15.90080308,891.88,0.23,1.196791412,46.40844891,ours,no,pdg2026,as printed
+omega,omega (MeV),hadrons,770.5133338,13.01753802,782.66,0.13,-1.55197227,-93.4358936,ours,no,pdg2026,as printed
+phi,phi (MeV),hadrons,1017.289574,11.84134927,1019.46,0.016,-0.212899584,-135.6516312,ours,no,pdg2026,as printed
+pi+,pi+ (MeV),hadrons,138.8673976,0.7042293807,139.57039,0.00018,-0.5036830851,-3905.51359,ours,no,pdg2026,as printed
+K+,K+ (MeV),hadrons,490.9280285,2.513667764,493.677,0.015,-0.5568360508,-183.2647674,ours,no,pdg2026,as printed
+J/psi,J/psi (MeV),hadrons,3096.770484,26.00106177,3096.9,0.006,-0.004182127008,-21.58604855,ours,no,pdg2026,as printed
+Upsilon,Upsilon (MeV),hadrons,9440.640842,47.40911072,9460.4,0.1,-0.2088617569,-197.5915765,ours,no,pdg2026,as printed
+m_n-m_p,m_n - m_p (MeV),hadrons,1.754384203,0.2092764605,1.2933325,4e-07,35.64835053,1152629.258,ours,no,pdg2026,as printed
+Sigma-_Sigma+,Sigma- less Sigma+ (MeV),hadrons,8.700860047,0.7986809825,8.08,0.08,7.683911477,7.760750592,ours,no,pdg2026,as printed
+Xi-_Xi0,Xi- less Xi0 (MeV),hadrons,6.738425525,0.8320593586,6.85,0.21,-1.628824447,-0.531307022,ours,no,pdg2026,as printed
+g_A,"g_A, less the photons",hadrons,1.264122541,0.009147176948,1.25,0.008,1.129803241,1.765317563,ours,yes,cirigliano2022,without its radiative correction
+mu_p,the proton's moment,hadrons,2.769543303,0.05568642746,2.792847345,8.2e-10,-0.834418758,-28419563.57,ours,no,pdg2026,as printed
+mu_n,the neutron's moment,hadrons,-1.861571553,0.05301224174,-1.91304276,4.5e-07,2.690541388,114380.4605,ours,no,pdg2026,as printed
+g_T,the nucleon's tensor charge,hadrons,0.9889459459,0.01220600207,0.548,0.1875853139,80.46458868,2.350642152,experiment,yes,arXiv:2611.12745,"0.548 +0.076 -0.088, and half the distance to the fit with lattice QCD's constraint"
+c_1,c_1 (1/GeV),hadrons,-0.9233611548,0.1130926375,-1.11,0.03,16.81431038,6.221294841,ours,yes,hoferichter2016,as printed
+proton_spin,the quarks' share of the proton's spin,hadrons,0.3505999061,0.0336136041,0.32,0.07,9.56247067,0.4371415164,experiment,yes,compass2017,as printed
+Q,Q of the light quarks,hadrons,22.22311391,6.534637307e-05,22.1,0.7,0.5570764995,0.1758770091,experiment,yes,pdg2026,as printed
+f_pi,f_pi (MeV),hadrons,129.4786906,1.577818256,130.4553289,0.1334003993,-0.7486381315,-7.321105051,ours,part,pdg2026,"f_pi |V_ud|, which is what is measured; we divide it by our |V_ud|"
+a_0^2,a_0^2 M_pi,hadrons,-0.04417516711,0.0009928030643,-0.043,0.005,-2.732946761,-0.2350334215,experiment,yes,komatsubara2012,as printed
+r_pi,r(pi) (fm),hadrons,0.6579380179,0.01069370657,0.659,0.004,-0.161150539,-0.265495513,ours,yes,pdg2026,as printed
+r_E_p,r_E(p) (fm),hadrons,0.8278985473,0.01546434361,0.8407,0.0006,-1.522713541,-21.33575457,ours,part,pdg2026,as printed
+r2_E_n,<r_E^2>(n) (fm^2),hadrons,-0.1189843991,0.01443092997,-0.1155,0.0017,-3.016795739,-2.049646517,ours,yes,pdg2026,as printed
+r_M_p,r_M(p) (fm),hadrons,0.8167262693,0.01220721157,0.851,0.026,-4.027465414,-1.318220411,experiment,yes,pdg2026,as printed
+r_M_n,r_M(n) (fm),hadrons,0.823642392,0.01815069734,0.864,0.009,-4.671019439,-4.484178661,ours,yes,pdg2026,as printed
+a_mu,"the muon's moment, a_mu (1e-11)",hadrons,116592260.2,130.3370701,116592071.5,14.5,0.0001618537589,13.01438968,ours,no,muong2_2025,as printed
+tau_pi0,tau(pi0) (1e-17 s),decays,8.365270689,0.3072280241,8.43,0.13,-0.7678447371,-0.4979177795,ours,no,pdg2026,as printed
+tau_pi+,tau(pi+) (ns),decays,27.36407104,1.369683446,26.033,0.005,5.113014394,266.2142074,ours,no,pdg2026,as printed
+tau_n,tau_n (s),decays,862.4069639,13.30010775,878.3,0.4,-1.809522498,-39.73259026,ours,no,pdg2026,as printed
+K_to_pi_nunu,B(K+ -> pi+ nu nu) (1e-11),decays,8.087463577,0.2746922717,9.6,1.8,-15.75558774,-0.8402980128,experiment,no,na62_2024,as printed
+B_to_tau_nu,B(B+ -> tau+ nu) (1e-4),decays,0.9151156062,0.02479572903,1.12,0.19,-18.29324945,-1.078338915,experiment,no,pdg2026,as printed
+eps_prime,epsilon'/epsilon (1e-4),decays,20.32661008,9.468090137,16.6,2.3,22.44945832,1.620265253,ours,no,pdg2026,as printed
+B_to_s_gamma,B(B -> X_s gamma) (1e-4),decays,3.580018572,0.142305873,3.49,0.19,2.579328715,0.4737819587,experiment,part,misiak2026,as printed
+R_D,R(D),decays,0.29108953,0.005446181017,0.358,0.024,-18.69007542,-2.78793625,experiment,part,hflav2026,as printed
+R_Dst,R(D*),decays,0.2575813625,0.005218957518,0.278,0.01,-7.344833636,-2.041863751,experiment,part,hflav2026,as printed
+tau_B0,tau(B0) (ps),decays,1.557365096,0.1022108923,1.5113,0.0027,3.048044475,17.06114672,ours,no,pdg2026,as printed
+tau_B+/B0,tau(B+)/tau(B0),decays,1.0683593,0.02820072602,1.0832,0.0034,-1.370079406,-4.364911802,ours,no,pdg2026,as printed
+tau_Bs/B0,tau(B_s)/tau(B0),decays,1.01249988,0.008500066284,1.003,0.004,0.9471465845,2.374970061,ours,no,pdg2026,as printed
+tau_Lb/B0,tau(Lambda_b)/tau(B0),decays,0.948550462,0.01640051142,0.97,0.006,-2.21129258,-3.574923004,ours,no,pdg2026,as printed
+tau_Bc,tau(B_c) (ps),decays,0.2936708613,0.1212051846,0.51,0.009,-42.41747817,-24.03657096,ours,no,pdg2026,as printed
+Michel_rho,"rho, muon decay",decays,0.75,0,0.74979,0.00026,0.0280078422,0.8076923077,experiment,no,pdg2026,as printed
+Michel_eta,"eta, muon decay",decays,0,0,0.057,0.034,,-1.676470588,experiment,no,pdg2026,as printed
+Michel_delta,"delta, muon decay",decays,0.75,0,0.75047,0.00034,-0.06262742015,-1.382352941,experiment,no,pdg2026,as printed
+Michel_xi,"xi P_mu, muon decay",decays,1,0,1.0009,0.0007,-0.08991907283,-1.285714286,experiment,no,pdg2026,1.0009 +0.0016 -0.0007
+tau_mu/e,tau -> mu over tau -> e,decays,0.9725677513,8.764095072e-10,0.973,0.004,-0.04442432545,-0.1080621717,experiment,no,pdg2026,"the direct average, S = 1.6"
+tau_lifetime,tau lifetime (fs),decays,291.1396962,2.534026163,290.77,0.14,0.1271438467,2.640686879,ours,no,"belle2026tau, pdg2026",mean of 290.3(5) and the preliminary 290.81(10)(11)
+t_width,Gamma_t (GeV),decays,1.284104418,0.01345836355,1.42,0.15,-9.570111414,-0.9059705472,experiment,yes,pdg2026,S = 1.4
+m_t/m_b,m_t/m_b at m_t,"particles, neutrinos",59.38871048,0.0009049124565,59.5,0.6,-0.1870412116,-0.1854825349,experiment,yes,pdg2026,"the top from its cross section, 162.5 +2.1 -1.5 GeV, over 4.186(6) GeV, at the top's scale"
+V_tb,|V_tb|,"particles, neutrinos",0.9991134708,1.07570222e-09,1.002,0.024,-0.2880767639,-0.1202720489,experiment,yes,pdg2026,as printed
+H_width,Gamma_H (MeV),"particles, neutrinos",4.136906897,0.03702346148,4.46,1.34,-7.244239968,-0.2411142557,experiment,yes,"atlas2026mu, cms2026gh",mean of 3.6 +2.1 -1.6 and 5.1 +2.0 -1.8
+H_to_bb,"H -> b b, over the SM","particles, neutrinos",1,0,0.94,0.11,6.382978723,0.5454545455,experiment,yes,pdg2026,as printed
+H_to_WW,"H -> W W, over the SM","particles, neutrinos",1,0,1,0.08,0,0,experiment,yes,pdg2026,as printed
+H_to_ZZ,"H -> Z Z, over the SM","particles, neutrinos",1,0,1.02,0.08,-1.960784314,-0.25,experiment,yes,pdg2026,as printed
+H_to_tautau,"H -> tau tau, over the SM","particles, neutrinos",1,0,0.91,0.09,9.89010989,1,experiment,yes,pdg2026,as printed
+H_to_gammagamma,"H -> gamma gamma, over the SM","particles, neutrinos",1,0,1.1,0.06,-9.090909091,-1.666666667,experiment,yes,pdg2026,as printed
+H_to_mumu,"H -> mu mu, over the SM","particles, neutrinos",1,0,1.31,0.29,-23.66412214,-1.068965517,experiment,yes,pdg2026,as printed
+angle_cesium,"s^2(0), cesium","particles, neutrinos",0.2387386091,0.0002007097463,0.2372,0.0014,0.6486547757,1.09900652,experiment,yes,pdg2026,as printed
+angle_E158,"s^2(161 MeV), E158","particles, neutrinos",0.2386353521,0.0002007279928,0.2403,0.0013,-0.6927373768,-1.280498397,experiment,part,pdg2024,as printed
+Q_W_proton,"Q_W(p), Qweak","particles, neutrinos",0.07044095691,0.0009029511881,0.0719,0.0045,-2.02926717,-0.3242317989,experiment,part,pdg2024,as printed
+nu_mu_e,sigma(nu_mu e -> mu nu_e)/E (1e-42 cm^2/GeV),"particles, neutrinos",17.23320894,0.001171035215,16.5,0.9,4.443690571,0.8146766046,experiment,no,vilain1995,as printed
+R_7_10.5,"R, 7 to 10.5 GeV","particles, neutrinos",3.535609723,0.000149883067,3.549,0.062,-0.3772971812,-0.215972209,experiment,no,cleo2007,"the mean of its seven energies, by R_WEIGHTS"
+R_3.1_3.7,"R, 3.1 to 3.7 GeV","particles, neutrinos",2.153969267,0.0001398889008,2.204,0.03,-2.269996949,-1.667691092,experiment,no,kedr2019r,as printed
+gallium,"neutrinos on gallium, six runs","particles, neutrinos",1,0,0.835,0.03231098884,19.76047904,5.1066218,experiment,yes,"barinov2022, elliott2026","six runs, with the error of the cross section"
+reactors,"the neutrinos' rate at reactors, over the expected","particles, neutrinos",1,0,0.955,0.0204,4.712041885,2.205882353,experiment,yes,giunti2026,"by the flux of CEA, 0.955 +0.020 -0.019 and 2.2 standard deviations; the error agrees with both"
+m_beta^2,m_beta^2 (eV^2),"particles, neutrinos",7.976806298e-05,1.895096798e-07,-0.14,0.13,,1.077536677,experiment,no,katrin2025,as printed
+d_e,d_e (1e-30 e cm),"particles, neutrinos",0,0,-1.3,2.1,,0.619047619,experiment,no,roussy2023,as printed
+antiproton,"the antiproton's q/m over the proton's, in size, less one (1e-11)","particles, neutrinos",0,0,0.3,1.6,,-0.1875,experiment,no,borchert2022,as printed
+neutron_charge,the neutron's charge (1e-21 e),"particles, neutrinos",0,0,-0.2,0.8,,0.25,experiment,no,pdg2026,as printed
+alpha_dot,the drift of alpha (1e-19/yr),"particles, neutrinos",0,0,1.8,2.5,,-0.72,experiment,no,filzinger2023,as printed
+paraPs,"para-positronium, rate (1/us)",atoms,7989.617907,0.018,7990.9,1.7,-0.01604441254,-0.7541723304,experiment,no,alramadhan1994,as printed
+orthoPs,"ortho-positronium, rate (1/us)",atoms,7.03997904,1.9e-05,7.0401,0.0007,-0.001718157881,-0.1728000472,experiment,no,kataoka2009,its mean
+Ps_hfs,"positronium, triplet over singlet, 1S (GHz)",atoms,203.3916899,0.0004599999999,203.3892,0.0016,0.001224224289,1.556212492,experiment,no,ishida2014,"the mean of all measurements, with its error scaled"
+Ps_1S2S,"positronium, 1 3S1 to 2 3S1 (MHz)",atoms,1233607222,0.5799999999,1233607218,2.8,3.1470761e-07,1.386519926,experiment,no,arXiv:2512.16018,as printed
+Ps_2S2P0,"positronium, 2 3S1 to 2 3P0 (MHz)",atoms,18498.24999,0.07999999998,18501.02,4.053298533,-0.01497217698,-0.6833953718,experiment,no,"Phys. Rev. Lett. 125, 073002; Phys. Rev. A 103, 042805; 104, 062810",with the 4 MHz that its group estimates for reflections in the chamber
+Ps_2S2P1,"positronium, 2 3S1 to 2 3P1 (MHz)",atoms,13012.41,0.07999999998,13012.765,0.84,-0.002728119961,-0.4226236184,experiment,no,"Phys. Rev. A 114, 062820; Phys. Rev. Lett. 71, 2887",the mean of 13012.88(97) and 13012.42(1.68)
+Ps_2S2P2,"positronium, 2 3S1 to 2 3P2 (MHz)",atoms,8626.709997,0.07999999998,8626.8,1,-0.001043290043,-0.09000254539,experiment,no,"Phys. Rev. Lett. 136, 033001; 131, 043001; 71, 2887",as printed
+Ps_2S1P1,"positronium, 2 3S1 to 2 1P1 (MHz)",atoms,11185.37,0.07999999998,11180,6.4,0.04803217084,0.8390619843,experiment,no,"Phys. Lett. A 177, 43",as printed
+uranium,"U91+, 1S shift beyond Dirac (eV)",atoms,463.8,0.4999999999,460.2,4.6,0.7822685683,0.7826086851,experiment,part,gumberidze2005,as printed
+antihydrogen,"antihydrogen, a_g/g",gravity,1,0,0.75,0.2061552813,33.33333333,1.212678125,experiment,no,anderson2023,as printed
+free_fall,"free fall, eta (1e-15)",gravity,0,0,-1.5,2.745906044,,0.5462677805,experiment,no,touboul2022,as printed
+self_bound_fall,fall of self-bound bodies (1e-6),gravity,0,0,0.5,0.9,,-0.5555555556,experiment,no,voisin2020,as printed
+redshift,"redshift, Galileo and S2 (1e-5)",gravity,0,0,0.2,2.5,,-0.08,experiment,no,"delva2018, gravity2019",as printed
+delay,"delay, gamma - 1 (1e-5)",gravity,0,0,2.1,2.3,,-0.9130434783,experiment,no,bertotti2003,as printed
+delay_shape,"delay, shape, double pulsar, over GR",gravity,1,0,1.00009,0.00018,-0.008999190073,-0.5,experiment,no,kramer2021,as printed
+periapsis,"periapsis, Mercury and S2, beta - 1 (1e-5)",gravity,0,0,-2.7,3.9,,0.6923076923,experiment,no,"park2017, gravity2024",as printed
+geodetic,"geodetic, over GR",gravity,1,0,0.9994,0.0028,0.06003602161,0.2142857143,experiment,no,"everitt2011, lower2024",as printed
+dragging,"dragging, over GR",gravity,1,0,1.001,0.002236067977,-0.0999000999,-0.4472135955,experiment,no,"ciufolini2026, everitt2011",as printed
+shadow,shadow of Sgr A*,gravity,0,0,-0.08,0.09,,0.8888888889,experiment,no,eht2022,as printed
+orbital_decay,"orbital decay, double pulsar, over GR",gravity,1,0,0.999963,6.3e-05,0.003700136905,0.5873015873,experiment,no,kramer2021,as printed
+preferred_frame,alpha_1 (1e-5),gravity,0,0,-0.4,1.9,,0.2105263158,experiment,no,shaowex2012,as printed
+G_dot,the drift of G (1e-15/yr),gravity,0,0,-5,9.6,,0.5208333333,experiment,no,biskupek2021,as printed
+memory,"the waves' memory, over GR",gravity,1,0,0.3,4.1,233.3333333,0.1707317073,experiment,no,mitman2026,as printed
+wide_binaries,"wide binaries, over Newton",gravity,1,0,0.98,0.05,2.040816327,0.4,experiment,part,arXiv:2610.28220,as printed
+ringing_damping,"ringing of black holes, damping, over GR",gravity,1,0,1.09,0.03647740164,-8.256880734,-2.467281,experiment,no,gwtc5tgr,"the mean over the mergers, 1.09 +0.07 -0.06 at 90%, converted to one standard deviation"
+ringing_tone,"ringing of black holes, tone",gravity,1,0,1.01,0.01215913388,-0.9900990099,-0.822427,experiment,no,gwtc5tgr,"1.01 +0.02 -0.02 at 90%, converted to one standard deviation"
+deuterium,D/H (1e-5),the early universe,2.416201465,0.03912734216,2.508,0.029,-3.660228663,-3.16546672,ours,no,pdg2026,as printed
+helium,Y_p,the early universe,0.2435105454,0.002748945253,0.2458,0.0013,-0.9314298458,-1.761118893,ours,yes,lbt2026,as printed
+lithium,7Li/H in the oldest stars (1e-10),the early universe,5.406145949,0.2164144779,1.45,0.25,272.8376517,15.8245838,experiment,yes,pdg2026,in the oldest stars
+N_eff,N_eff,the early universe,3.044,0,2.82,0.12,7.943262411,1.866666667,experiment,yes,spt3g2025,as printed
+rotation,the polarization's rotation (degrees),the early universe,0,0,0.2,0.073,,-2.739726027,experiment,part,lonappan2026,as printed
+Omega_k,Omega_k,the early universe,0,0,-0.0048,0.0048,,1,experiment,yes,omori2026,the microwave background alone
+r,r,the early universe,7.326113007e-05,0,0.014,0.011,,-1.26606717,experiment,yes,bicep2021,0.014 +0.010 -0.011
+running,the running of n_s,the early universe,-0.0005048206837,0,0.006,0.0055,,-1.18269467,experiment,yes,arXiv:2503.14454,as printed
+f_NL_local,"f_NL, local",the early universe,0.0114941768,0,-0.1,5,,0.02229883536,experiment,yes,jung2025,as printed
+f_NL_equilateral,"f_NL, equilateral",the early universe,0.0114941768,0,6,46,,-0.1301849092,experiment,yes,jung2025,as printed
+A_L,A_L,the early universe,1,0,1.037,0.034,-3.567984571,-1.088235294,experiment,yes,omori2026,as printed
+dipole,"the dipole of distant quasars, over that of our motion",the early universe,1,0,1.73,0.2345,-42.19653179,-3.113006397,experiment,part,"secrest2026, arXiv:2612.35505",1.73(23) and 3.1 standard deviations; the error agrees with both
+H_0,"H_0, direct (km/s/Mpc)",the later universe,67.30498575,0.01065265782,73.21,0.72,-8.065857463,-8.201408679,experiment,part,"ldn2025, tdcosmo2026, abac2026, vogl2024, schuldt2026, mortsell2026, pascale2025, pierel2025","the mean of eight independent direct measurements, each by its error on the side of the mean"
+Omega_m,"Omega_m, supernovae",the later universe,0.3153342589,0.0002166852635,0.31,0.012,1.720728684,0.4445215767,experiment,part,camilleri2026,as printed
+S_8,"S_8, lensing of galaxies",the later universe,0.837939604,0.001022326822,0.792,0.01706604817,5.800455045,2.691871224,experiment,yes,des2026,one mean of the lensing of galaxies
+forest_power,"Lyman-alpha forest, power at z = 3",the later universe,0.357010325,0.0006255754788,0.382,0.026,-6.541799729,-0.9611413448,experiment,yes,"desi2026lya, arXiv:2412.05372",as printed
+forest_slope,"Lyman-alpha forest, slope",the later universe,-2.300707902,9.911889667e-05,-2.313,0.006,0.5314352587,2.048682922,experiment,yes,"desi2026lya, arXiv:2412.05372",as printed
+streaming,the streaming of galaxies,the later universe,,0,,,,-2.3,experiment,part,bulk2026,its source gives the difference in sigma alone
+D_V_0.295,D_V/r_d at z = 0.295,the later universe,8.067754234,0.003861275587,7.942,0.075,1.583407632,1.676723122,experiment,part,desi2025,as printed
+D_M_0.510,D_M/r_d at z = 0.510,the later universe,13.51840723,0.006343934111,13.588,0.167,-0.512163441,-0.4167231639,experiment,part,desi2025,as printed
+D_H_0.510,D_H/r_d at z = 0.510,the later universe,22.76913592,0.009619602352,21.863,0.425,4.144609255,2.132084521,experiment,part,desi2025,as printed
+D_M_0.706,D_M/r_d at z = 0.706,the later universe,17.72398171,0.008051107604,17.351,0.177,2.149626587,2.107241294,experiment,part,desi2025,as printed
+D_H_0.706,D_H/r_d at z = 0.706,the later universe,20.19465506,0.008078935539,19.455,0.33,3.801876452,2.241378981,experiment,part,desi2025,as printed
+D_M_0.934,D_M/r_d at z = 0.934,the later universe,22.02342338,0.009698095003,21.576,0.152,2.073708641,2.943574844,experiment,part,desi2025,as printed
+D_H_0.934,D_H/r_d at z = 0.934,the later universe,17.59062719,0.006733121037,17.641,0.193,-0.2855439455,-0.2609990022,experiment,part,desi2025,as printed
+D_M_1.321,D_M/r_d at z = 1.321,the later universe,28.11778372,0.01190661285,27.601,0.318,1.872336932,1.625106027,experiment,part,desi2025,as printed
+D_H_1.321,D_H/r_d at z = 1.321,the later universe,14.08174687,0.005164212212,14.176,0.221,-0.6648781855,-0.4264847583,experiment,part,desi2025,as printed
+D_M_1.484,D_M/r_d at z = 1.484,the later universe,30.31435124,0.01267654362,30.512,0.76,-0.6477738714,-0.2600641627,experiment,part,desi2025,as printed
+D_H_1.484,D_H/r_d at z = 1.484,the later universe,12.89535844,0.004679311924,12.817,0.516,0.6113633798,0.1518574504,experiment,part,desi2025,as printed
+D_M_2.330,D_M/r_d at z = 2.330,the later universe,39.23176575,0.01572077049,39.32,0.33,-0.2244004248,-0.2673765062,experiment,part,desiforest2026,as printed
+D_H_2.330,D_H/r_d at z = 2.330,the later universe,8.626000239,0.003052037437,8.6,0.066,0.3023283604,0.3939430151,experiment,part,desiforest2026,as printed

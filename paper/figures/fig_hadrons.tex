@@ -1,0 +1,93 @@
+\begin{figure*}[tp]
+\centering
+\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctWeak}{HTML}{009E73}
+\definecolor{ctRed}{HTML}{CF3F4F}\definecolor{ctGreen}{HTML}{4E9A2E}\definecolor{ctBlue}{HTML}{4468D6}
+\begin{tikzpicture}[scale=0.518, every node/.style={font=\footnotesize},
+  site/.style={draw, circle, line width=0.7pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.4mm}, d3/.style={site, minimum size=4.3mm}, d4/.style={site, minimum size=5.3mm},
+  dk/.style={d2, fill=black, text=white}, dark/.style={black!35}, stub/.style={black!45, line width=0.6pt},
+  qk/.style={draw, circle, line width=0.7pt, fill=white, minimum size=5.2mm, inner sep=0pt},
+  str/.style={#1, line width=2.3pt, -{Stealth[length=6.6pt, width=7.6pt]}},
+  slot/.style={circle, draw=ctLight, line width=1.8pt, fill=#1, text=white, inner sep=0pt,
+    minimum size=3.9mm, font=\scriptsize\bfseries},
+  col/.style={circle, draw=#1, line width=1pt, fill=#1, text=white, inner sep=0pt, minimum size=3.6mm,
+    font=\scriptsize\bfseries},
+  anti/.style={col=#1, fill=white, text=#1},
+  kout/.style={-{Stealth[length=5pt, width=4.8pt]}}, kin/.style={{Stealth[length=5pt, width=4.8pt]}-},
+  calm/.style={line width=0.8pt}, diff/.style={ctWeak, line width=1.7pt}, lab/.style={align=center},
+  ttl/.style={anchor=base west, inner sep=0pt}]
+\newcommand{\R}{{\color{ctRed}\textbf{r}}}\newcommand{\G}{{\color{ctGreen}\textbf{g}}}
+\newcommand{\B}{{\color{ctBlue}\textbf{b}}}\newcommand{\cc}[2]{{\color{#1}$\mathbf{#2}\,\bar{\mathbf{#2}}$}}
+\newcommand{\half}[5]{
+  \begin{scope}[rotate=#1, xscale=#3, yshift=#4]
+    \node[d3] (#2Q) at (0,0) {3}; \node[d3] (#2A) at (0,1.15) {3};
+    \node[d3] (#2B) at (-0.8,2.3) {3}; \node[d3] (#2C) at (0.8,2.3) {3};
+    \node[dk] (#2w2) at (1.55,3) {2}; \coordinate (#2o2) at (2.3,3.7);
+    \node[d4] (#2H) at (1.2,0.4) {4}; \node[d2] (#2h1) at (2.05,-0.1) {2};
+    \node[d2] (#2h2) at (2.3,0.65) {2}; \node[d2] (#2h3) at (1.7,1.3) {2}; \coordinate (#2o3) at (2.15,1.85);
+    #5
+  \end{scope}
+  \draw[dark, line width=2.4pt] (#2Q) -- (#2A) -- (#2B) -- (#2C) -- (#2A);
+  \draw[line width=1pt] (#2C) -- (#2w2); \draw[dark, line width=3.6pt] (#2Q) -- (#2H);
+  \draw[dark, line width=1.9pt] (#2H) -- (#2h1) (#2H) -- (#2h2) (#2H) -- (#2h3);
+  \draw[line width=0.6pt] (#2h1) -- (#2h2); \draw[stub] (#2h3) -- (#2o3);}
+\newcommand{\first}[4]{
+  \half{#1}{#2}{#3}{#4}{\node[dk] (#2w1) at (-1.55,3) {2}; \coordinate (#2o1) at (-2.3,3.7);}
+  \draw[line width=1pt] (#2B) -- (#2w1);}
+\newcommand{\second}[4]{
+  \half{#1}{#2}{#3}{#4}{\node[d4] (#2K) at (-1.75,3.05) {4}; \node[d2] (#2p) at (-2.75,2.7) {2};
+    \node[d2] (#2q) at (-2.65,3.65) {2}; \node[d2] (#2s) at (-1.4,4.15) {2};
+    \node[d2] (#2w1) at (-0.6,4.75) {2}; \coordinate (#2o1) at (0.2,5.35);}
+  \draw[dark, line width=3.6pt] (#2B) -- (#2K);
+  \draw[dark, line width=1.9pt] (#2K) -- (#2p) (#2K) -- (#2q) (#2K) -- (#2s);
+  \draw[line width=0.6pt] (#2p) -- (#2q) (#2s) -- (#2w1);}
+\newcommand{\junction}[2]{\node[d3, minimum size=8.2mm, line width=0.9pt] (#1) at (#2,0) {3};
+  \begin{scope}[shift={(#2,0)}]
+    \node[slot=ctRed] (#1r) at (90:0.79) {r}; \node[slot=ctGreen] (#1g) at (210:0.79) {g};
+    \node[slot=ctBlue] (#1b) at (330:0.79) {b};
+    \begin{scope}[on background layer]
+      \fill[ctWeak!14, rounded corners=9pt] (-2.75,2.05) rectangle (2.85,7.2);
+    \end{scope}
+  \end{scope}}
+\newcommand{\docks}[5]{\draw[#4,#2] (#1w1) -- (#1o1); \draw[#5,#3] (#1w2) -- (#1o2);}
+\newcommand{\meson}[2]{
+  \draw[str=ctRed] (#1Q) -- (#2Q);
+  \node[col=ctRed] at (-0.78,0.68) {r}; \node[anti=ctRed] at (0.78,0.68) {$\bar{\mathbf{r}}$};}
+\junction{J}{0}
+\first{0}{a}{1}{2.65cm}\docks{a}{kin}{kout}{diff}{diff}\draw[str=ctRed] (aQ) -- (Jr);
+\first{120}{b}{-1}{2.65cm}\docks{b}{kout}{kin}{calm}{calm}\draw[str=ctGreen] (bQ) -- (Jg);
+\first{240}{c}{1}{2.65cm}\docks{c}{kin}{kout}{calm}{calm}\draw[str=ctBlue] (cQ) -- (Jb);
+\node at (0,6.65) {\textbf{up}, $+\frac{2}{3}$}; \node at (-4.9,-0.45) {down, $-\frac{1}{3}$};
+\node at (4.9,-0.45) {up, $+\frac{2}{3}$};
+\node[ttl] at (-6.6,7.75) {(a)~\textbf{proton}, charge $1$};
+\junction{N}{10.3}
+\begin{scope}[shift={(10.3,0)}]
+\first{0}{d}{1}{2.65cm}\docks{d}{kout}{kin}{diff}{diff}\draw[str=ctRed] (dQ) -- (Nr);
+\node[qk] (nd) at (210:2.5) {$d$}; \node[qk] (nu) at (330:2.5) {$u$};
+\draw[str=ctGreen] (nd) -- (Ng); \draw[str=ctBlue] (nu) -- (Nb);
+\node at (0,6.65) {\textbf{down}, $-\frac{1}{3}$};
+\node[ttl] at (-2.75,7.75) {(b)~\textbf{neutron}, charge $0$};
+\end{scope}
+\node[lab] (cnt) at (5.15,1.15) {the same junction,\\$2871$ ways};
+\draw[stub] (cnt.west) -- (0.98,0.6); \draw[stub] (cnt.east) -- (9.32,0.6);
+\node[lab, anchor=north] at (10.6,-2.35) {the slots, where\\a photon can come};
+\node[circle, draw=ctLight, line width=1.8pt, inner sep=0pt, minimum size=3.9mm] at (7.6,-3.1) {};
+\node[anchor=base] at (10.3,-4.8) {\phantom{${}-{}$}\R\,\G\,\B${}+{}$\G\,\B\,\R${}+{}$\B\,\R\,\G};
+\node[anchor=base] at (10.3,-5.6) {${}-{}$\R\,\B\,\G${}-{}$\B\,\G\,\R${}-{}$\G\,\R\,\B};
+\begin{scope}[shift={(20.6,4.55)}]
+\node[ttl] at (-6.7,3.2) {(c)~\textbf{pion $\boldsymbol{\pi^{+}}$}, charge $1$};
+\first{90}{u}{1}{1.55cm}\first{-90}{v}{-1}{1.55cm}\meson{u}{v}
+\docks{u}{kin}{kout}{calm}{calm}\docks{v}{kin}{kout}{calm}{calm}
+\node[lab] at (-5.6,0) {up\\$+\frac{2}{3}$}; \node[lab] at (5.6,0) {antidown\\$+\frac{1}{3}$};
+\node[lab] at (0,-1.1) {one string,\\no junction};
+\end{scope}
+\begin{scope}[shift={(20.6,-2.45)}]
+\node[ttl] at (-6.7,3.2) {(d)~\textbf{$\boldsymbol{J/\psi}$}, charge $0$};
+\second{90}{e}{1}{1.55cm}\second{-90}{f}{-1}{1.55cm}\meson{e}{f}
+\docks{e}{kin}{kout}{calm}{calm}\docks{f}{kout}{kin}{calm}{calm}
+\node[lab] at (-5.75,0.35) {charm\\$+\frac{2}{3}$}; \node[lab] at (5.75,0.35) {anticharm\\$-\frac{2}{3}$};
+\node[anchor=base] at (0,-3.15) {\cc{ctRed}{r}${}+{}$\cc{ctGreen}{g}${}+{}$\cc{ctBlue}{b}};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:nucleon}\label{fig:mesons}Two baryons and two mesons. In a nucleon, the strings of three quarks (thick arrows) end at one qutrit, the junction. The proton and the neutron differ in the shaded quark alone, by the arrows at its docks, so the junction and the count of its ways are the same. In a meson, one string joins a quark to an antiquark, a quark with every arrow reversed, and no count gives its mass. In each, the colors, red, green, and blue (r, g, b), form a singlet, the sum below, of which the first term is drawn. Arrows run out of ket ends and into bra ends (Sec.~\ref{p:reading-nucleon}).}
+\end{figure*}

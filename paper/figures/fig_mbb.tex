@@ -1,0 +1,35 @@
+\begin{figure}[t]
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctNu}{HTML}{5B2A86}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm, ax/.style={line width=0.5pt, black!60}, tk/.style={font=\scriptsize, inner sep=0pt}, tx/.style={font=\scriptsize, inner sep=1.5pt}]
+\begin{scope}
+\clip (1.2,1.02) rectangle (8.35,6.55);
+\fill[white] (1.2,1.02) rectangle (8.35,6.55);
+\fill[ctTick!13] (3.742,1.02) rectangle (8.35,6.55);
+\fill[black!9] (1.2,4.403) rectangle (8.35,6.55); \fill[black!17] (1.2,5.287) rectangle (8.35,6.55);
+\fill[ctNu!42] plot[smooth] coordinates {(3.208,3.22) (3.353,3.359) (3.515,3.474) (3.677,3.565) (3.833,3.643) (4.01,3.719) (4.18,3.785) (4.345,3.843) (4.528,3.902) (4.705,3.955) (4.877,4.002) (5.043,4.046) (5.224,4.093) (5.399,4.135) (5.567,4.172) (5.749,4.212) (5.927,4.249) (6.099,4.284) (6.28,4.319) (6.456,4.351) (6.627,4.383) (6.807,4.415) (6.982,4.446) (7.15,4.474) (7.326,4.503) (7.499,4.53) (7.677,4.558) (7.851,4.585) (8.03,4.612) (8.204,4.638) (8.351,4.659)} -- plot[smooth] coordinates {(8.351,3.897) (8.306,3.889) (8.135,3.858) (7.96,3.826) (7.79,3.794) (7.614,3.761) (7.446,3.728) (7.272,3.692) (7.094,3.652) (6.924,3.612) (6.748,3.57) (6.581,3.527) (6.409,3.481) (6.232,3.428) (6.065,3.374) (5.891,3.315) (5.731,3.256) (5.567,3.187) (5.399,3.108) (5.243,3.024) (5.099,2.932) (4.964,2.829) (4.838,2.714) (4.703,2.564) (4.595,2.391) (4.505,2.207) (4.433,2.011) (4.388,1.815) (4.343,1.527) (4.325,1.296) (4.298,0.928)} -- plot[smooth] coordinates {(3.38,0.985) (3.353,1.596) (3.326,1.896) (3.272,2.264) (3.208,2.518)} -- cycle;
+\draw[ctTick, line width=1.1pt] (3.742,1.02) -- (3.742,6.55);
+\draw[black!65, line width=1.1pt] (1.2,4.403) -- (8.35,4.403); \draw[black!50, line width=0.6pt] (1.2,5.287) -- (8.35,5.287);
+\end{scope}
+\draw[black!75, line width=0.6pt, densely dashed] (1.2,3.722) -- (8.35,3.722); \node[tx, anchor=south west] at (1.26,3.712) {LEGEND-1000};
+\draw[black!75, line width=0.6pt, densely dashed] (1.2,3.332) -- (8.35,3.332); \node[tx, anchor=south west] at (1.26,3.322) {nEXO};
+\path[fill=ctNu, draw=white, line width=1.2pt] (3.334,2.969) circle (3.4pt); \draw[ctNu, line width=0.9pt] (3.334,2.969) circle (5.4pt);
+\node[font=\footnotesize, anchor=east, align=right, inner sep=0pt] at (3.054,2.549) {\textbf{ours}\\$\Sigma m=\valNuSum{}$\\$m_{\beta\beta}=\valNuMbb{}$};
+\node[tx, anchor=north east, align=right] at (8.27,6.45) {excluded by KamLAND-Zen};
+\node[tx, anchor=south east, align=right, text=ctTick!62!black] at (8.27,1.12) {excluded by DESI, in $\Lambda$CDM};
+\node[font=\scriptsize\bfseries, text=ctNu!75!black, rotate=12] at (6.818,4.056) {normal ordering};
+\draw[ax] (1.2,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (1.2,0.71) {$40$};
+\draw[ax] (3.393,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (3.393,0.71) {$60$};
+\draw[ax] (4.95,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (4.95,0.71) {$80$};
+\draw[ax] (6.157,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (6.157,0.71) {$100$};
+\draw[ax] (8.35,1.02) -- ++(0,-0.07); \node[tk, anchor=base] at (8.35,0.71) {$150$};
+\draw[ax] (1.2,1.02) -- ++(-0.07,0); \node[tk, anchor=east] at (1.08,1.02) {$0.1$};
+\draw[ax] (1.2,2.402) -- ++(-0.07,0); \node[tk, anchor=east] at (1.08,2.402) {$1$};
+\draw[ax] (1.2,3.785) -- ++(-0.07,0); \node[tk, anchor=east] at (1.08,3.785) {$10$};
+\draw[ax] (1.2,5.167) -- ++(-0.07,0); \node[tk, anchor=east] at (1.08,5.167) {$100$};
+\draw[ax] (1.2,6.55) -- ++(-0.07,0); \node[tk, anchor=east] at (1.08,6.55) {$1000$};
+\draw[ax] (1.2,6.55) -- (1.2,1.02) -- (8.35,1.02);
+\node[font=\footnotesize, anchor=base] at (4.775,0.27) {sum of the masses, $\Sigma m$ (meV)}; \node[font=\footnotesize, rotate=90] at (0.33,3.785) {$m_{\beta\beta}$ (meV)};
+\end{tikzpicture}
+\caption{\label{fig:mbb}Neutrinoless double-$\beta$ decay. Our prediction lies near the lightest end of the band of normal ordering (violet; NuFIT~6.1 over $\pm3\sigma$, every Majorana phase~\cite{nufit61}) and below the present bounds, $m_{\beta\beta}<28$ to $122$~meV by the nuclear matrix element~\cite{kamlandzen2025} and $\Sigma m<64$~meV at $95\%$ in $\Lambda$CDM~\cite{desi2025}. Dashed, the least $m_{\beta\beta}$ that two planned experiments are to reach~\cite{giuliani2026}.}
+\end{figure}

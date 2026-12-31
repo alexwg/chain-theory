@@ -1,0 +1,75 @@
+relic-closure | m_X, 10^12 GeV | 9.822 | 9.822117 | agrees
+relic-closure | its entropy | 30.23 | 30.23463 | agrees
+relic-closure | entropy of the horizon | 1.12e14 | 1.123932e+14 | agrees
+relic-closure | H_e, 10^12 GeV | 2.041 | 2.041175 | agrees
+relic-closure | next order | 1e-13 | 1.345039e-13 | agrees
+relic-closure | omega_b at half the temperature | 0.069 | 0.06869616 | agrees
+relic-closure | one state against none | 7e-14 | 7.400598e-14 | agrees
+relic-closure | omega_b if it paid for the lowest wave in a ball | 0.036 | 0.03612276 | agrees | a round wave in a ball of the radius 1/H_e, k = pi H_e
+relic-closure | no spin, plasma: H_e | 1.8% | 0.01782906 | agrees
+relic-closure | no spin, plasma: omega_b | 2.7% | 0.02686244 | agrees
+relic-closure | no spin, plasma: omega_c | 6% | 0.06380484 | agrees
+relic-closure | no spin, motion: H_e | 5.7% | 0.05671092 | agrees
+relic-closure | no spin, motion: omega_b | 9% | 0.08626126 | agrees
+relic-closure | no spin, motion: omega_c | 21% | 0.2129606 | agrees
+relic-closure | no spin, de Sitter: H_e | -4.8% | -0.04814043 | agrees
+relic-closure | no spin, de Sitter: omega_b | -7% | -0.07133449 | agrees
+relic-closure | no spin, de Sitter: omega_c | -16% | -0.158595 | agrees
+relic-closure | one state in the weight too, omega_c | 9% | 0.09097705 | agrees
+relic-closure | in the plasma, lower | -47% | -0.4680976 | agrees
+relic-closure | or higher | 16% | 0.1605867 | agrees
+relic-closure | twice the chance | 0.0217 | 0.02171419 | agrees
+relic-closure | relics if each bit closed, too many | 7e12 | 6.756211e+12 | agrees
+relic-closure | high-temperature share, larger by | 6% | 0.06499513 | agrees
+relic-closure | dark over baryonic | 5.315 | 5.314556 | agrees
+relic-closure | its error, by the sphalerons and f_BL | 0.018 | 0.01771408 | agrees
+relic-closure | a bit over the radius | 3e-7 | 2.783862e-07 | agrees
+relic-closure | energy of a unit at a bit, over the relic's | 7e5 | 746496 | agrees
+relic-closure | links kept whole for each severed | 2e6 | 2394755 | agrees
+relic-closure | closings kept whole | 2e-6 | 2.126714e-06 | agrees
+relic-closure | to a part in, millions | 3 | 2.821254 | agrees
+relic-closure | chance of the partner | 3e-7 | 3.544523e-07 | agrees
+relic-closure | one in every horizon takes, by the bound of coverings | 17 | 17.1708 | agrees
+relic-closure | never two allows | 9 | 8.885766 | agrees
+relic-closure | units at q=0.02 | 12.2 | 12.2449 | agrees
+relic-closure | q that the densities allow, two errors | 0.0025 | 0.0025 | agrees
+relic-closure | units at q=0.06 | 12.8 | 12.76596 | agrees
+relic-closure | dark matter for each unit at q=0.02 | 1.9 | 1.885922 | agrees
+relic-closure | dark matter for each unit at q=0.06 | 6 | 6.228531 | agrees
+relic-closure | units side by side | 5e7 | 5.747411e+07 | agrees
+relic-closure | one after another, units | 9 | 9.216 | agrees
+relic-closure | omega_b | 0.017 | 0.01688849 | agrees
+relic-closure | as dense as balls lie | 0.033 | 0.03334827 | agrees
+relic-closure | cells with the bits on their faces | 0.0257 | 0.02575002 | agrees
+relic-closure | cells with a ball's volume | 0.0246 | 0.02462417 | agrees
+relic-closure | share that the data ask for | 0.500 | 0.4995833 | agrees
+relic-closure | closed twice | 0.0450 | 0.04503598 | agrees
+relic-closure | n_BL (f_BL) | 10.51 | 10.5072 | agrees
+relic-closure | its error | 0.03 | 0.0312 | agrees
+relic-closure | entropy, least time | 0.9993 | 0.9993136 | agrees
+relic-closure | eta's coefficient | 0.0763 | 0.07632744 | agrees
+relic-closure | eta, 10^-10 (f_BL) | 6.15 | 6.153966 | agrees
+relic-closure | omega_b (f_BL) | 0.02252 | 0.02251799 | agrees
+relic-closure | its error | 0.00008 | 7.493624e-05 | agrees
+relic-closure | relics to a horizon | 1.78e-12 | 1.776144e-12 | agrees
+relic-closure | omega_c | 0.1197 | 0.1196731 | agrees
+relic-closure | one relic to a cube of, km | 19.8 | 19.82268 | agrees
+relic-closure | near the Earth, m | 2.9e2 | 290.6576 | agrees | 0.4 GeV to a cubic centimeter
+relic-closure | through a square meter a second | 0.01 | 0.0101811 | agrees
+relic-closure | mass, pg | 17.5 | 17.50951 | agrees
+relic-closure | power of m_X in omega_c | 4.75 | 4.747923 | agrees
+relic-closure | own gravity | 6e-13 | 6.472314e-13 | agrees
+relic-closure | a muon's factor, omega_c | 0.42% | 0.004162978 | agrees
+relic-closure | the angle then, sigma | -0.4 | -0.4148814 | agrees
+relic-closure | share of light, m_X/M_a | 1e-6 | 1.339592e-06 | agrees
+relic-closure | two ends raised, omega_c | 37% | 0.372726 | agrees
+relic-closure | all four | 88% | 0.8843768 | agrees
+relic-closure | the muon over the electron | 11% | 0.1052653 | agrees
+relic-closure | plasma, both densities | 0.03% | 0.0002377104 | agrees
+relic-closure | the time of the heat | 0.03% | 0.0002746526 | agrees
+relic-closure | motion for 0.31% | 0.0021 | 0.002066667 | agrees
+relic-closure | its error | 0.0012 | 0.0012 | agrees
+relic-anatomy | two bare spokes, mass | 0.79 | 0.7901235 | agrees
+relic-anatomy | lightest without (2,4) links | 4.3 | 4.340278 | agrees, not found in the passage
+relic-anatomy | self-scattering at M_a, cm^2/g | 3.6e-46 | 3.613249e-46 | agrees
+74 numbers: 73 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

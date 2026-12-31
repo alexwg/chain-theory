@@ -1,0 +1,125 @@
+muon-under-definition-def | 1/a_eff(m_mu) | 136.0787 | 136.0787 | agrees
+muon-under-definition-def | m_mu/m_e | 206.7682849 | 206.7683 | agrees
+muon-under-definition-def | ppm | 0.011 | 0.01068875 | agrees
+muon-under-definition-def | errors | 0.5 | 0.4804555 | agrees
+muon-under-definition-def | the integral | 1.124584 | 1.124584 | agrees
+muon-under-definition-def | with whole pairs | 1.124566 | 1.124566 | agrees
+muon-under-definition-def | to that order, ppm | -0.049 | -0.04921996 | agrees
+muon-under-definition-def | the loop beyond its logarithm | -0.873 | -0.8735 | agrees
+muon-under-definition-def | ppm | -4.76 | -4.76272 | agrees
+muon-under-definition-def | errors | -211 | -214.0825 | agrees
+muon-under-definition-def | by quantum electrodynamics, ppm | 0.187 | 0.1854839 | agrees
+muon-under-definition-def | errors | 8.4 | 8.33743 | agrees
+muon-under-definition-def | c | -0.002 | -0.001669824 | agrees
+muon-under-definition-def | the second order that the ratio asks for | 1.1226 | 1.122585 | agrees
+muon-under-definition-def | its error | 0.0041 | 0.004123282 | agrees
+muon-under-definition-def | the place | 0.99 | 0.9921071 | agrees
+muon-under-definition-def | its error | 0.02 | 0.01649313 | agrees
+muon-under-definition-def | added to the mass, errors low | 16.8 | 16.81286 | agrees
+muon-under-definition-def | in two halves | 8.2 | 8.166204 | agrees
+polarization-coefficients | the two-loop term, ppm | 0.0174 | 0.01744204 | agrees
+polarization-coefficients | of zeta_3 | 0.0057 | 0.005729251 | agrees
+muon-remainders | rM of the top, 1e-17 | 3 | 2.339369 | agrees
+sec:s-tau | MeV | 0.01 | 0.009587786 | agrees
+sec:s-tau | 1/alpha_e(m_tau) | 135.4787 | 135.4787 | agrees
+sec:s-tau | one loop, 1e-2 | 1.13365 | 1.13365 | agrees
+sec:s-tau | two loops, 1e-5 | 2.74 | 2.735922 | agrees
+sec:s-tau | the electron's pairs, 1e-5 | -8.62 | -8.624758 | agrees
+sec:s-tau | the muon's | -1.35 | -1.349479 | agrees
+sec:s-tau | the tau's own | -0.08 | -0.08195622 | agrees
+sec:s-tau | the leptons alone, MeV | 1777.040 | 1777.04 | agrees
+sec:s-tau | m_tau | 1776.997 | 1776.997 | agrees
+sec:s-tau | m_tau/m_e | 3477.497 | 3477.497 | agrees
+sec:s-tau | PDG, errors | 0.7 | 0.7451856 | agrees
+sec:s-tau | PDG, % | 0.0038 | 0.003774302 | agrees
+sec:s-tau | Belle II, errors | -0.7 | -0.6638093 | agrees
+sec:s-tau | Belle II, % | -0.0052 | -0.005229521 | agrees
+sec:s-tau | CODATA, errors | 1.1 | 1.142223 | agrees
+sec:s-tau | CODATA, % | 0.0077 | 0.007713984 | agrees
+sec:s-tau | Koide, 1e-6 | 1.58 | 1.581944 | agrees
+sec:s-tau | without the hadrons | 4.01 | 4.009386 | agrees
+sec:s-tau | slope | 56.5 | 56.43634 | agrees
+sec:s-tau | measured | -2.2 | -2.20326 | agrees
+sec:s-tau | its error | 5.1 | 5.080824 | agrees
+sec:s-tau | errors away | 0.7 | 0.7446155 | agrees
+sec:s-tau | % | 172 | 171.8182 | agrees
+charged-leptons | (v/M_a)^2, 1e-33 | 2 | 1.127647 | agrees
+first-channel-gauge-invariance | u = (1,1,1), sin^2 theta_13 | 0.34 | 0.3419273 | agrees
+neutrinos-scale | the other turn, delta | 96 | 95.51439 | agrees
+neutrinos-scale | kappa dressed | 0.1021 | 0.102116 | agrees
+neutrinos-matrix-act-calculus | m_1 | 0.51 | 0.5083332 | agrees
+neutrinos-matrix-act-calculus | 9/8 kappa^2, by the determinant | 1.125 | 1.124538 | agrees, not found in the passage
+neutrinos-matrix-act-calculus | the ratio | 0.0300 | 0.03002384 | agrees
+neutrinos-matrix-act-calculus | delta | 264 | 264.4869 | agrees
+neutrinos-matrix-act-calculus | alpha_21 | 264 | 264.3094 | agrees
+neutrinos-matrix-act-calculus | alpha_31 | 336 | 335.6515 | agrees
+neutral-contraction | the open ring with the other sign, sin^2 theta_13 | 0.015 | 0.01460603 | agrees | without the closed state 0.0142
+neutrinos-own-routes | one measurement alone, ways | 219 | 219 | agrees
+neutrinos-own-routes | times too heavy | 10.7 | 10.68412 | agrees, not found in the passage
+neutrinos-own-routes | the muon network's own ways | 1.60 | 1.597015 | agrees
+neutrinos-own-routes | the tau network's | 2.19 | 2.19403 | agrees
+neutrinos-own-routes | only the ways reached, m_mu/m_e | 185 | 185.3787 | agrees
+neutrinos-own-routes | v, GeV | 731 | 730.8157 | agrees | the count
+operator-among-neutral-webs | the electron, % | 0.566 | 0.5659284 | agrees
+neutrinos-scale-dressing | a round of one tick | 0.83 | 0.8284271 | agrees
+neutrinos-scale-dressing | the scale then, meV | 32 | 32.15732 | agrees
+neutrinos-scale-dressing | by pi/4 | 34 | 33.9191 | agrees
+neutrinos-scale-dressing | the docks with the phases +-pi/4 | 15 | 15.38061 | agrees
+neutrinos-scale-dressing | no dressing, % | 7 | 6.899999 | agrees
+neutrinos-scale-dressing | squared, % | -6 | -6.454629 | agrees
+neutrinos-scale-dressing | the factor | 1.0339 | 1.033925 | agrees
+neutrinos-scale-dressing | amplitude, first | 0.730 | 0.7302824 | agrees
+neutrinos-scale-dressing | second | 0.719 | 0.7188009 | agrees
+neutrinos-scale-dressing | measured couplings | 1.03392 | 1.033909 | agrees
+neutrinos-scale-dressing | the scale with r = 0.7614 | 26.52 | 26.5157 | agrees
+neutrinos-scale-dressing | with our own r | 26.64 | 26.63705 | agrees
+neutrinos-scale-dressing | its r | 0.7650 | 0.7649619 | agrees
+neutrinos-scale-dressing | m_2 | 8.66 | 8.662722 | agrees
+neutrinos-scale-dressing | m_3 | 49.91 | 49.90999 | agrees
+neutrinos-scale-dressing | sum | 59.08 | 59.07883 | agrees | from the rounded scale, 26.52
+neutrinos-scale-dressing | beta | 8.89 | 8.892398 | agrees | from the rounded scale, 26.52
+neutrinos-scale-dressing | bb | 2.56 | 2.555829 | agrees | from the rounded scale, 26.52
+neutrinos-scale-dressing | at our own scale | 8.70 | 8.70065 | agrees
+neutrinos-scale-dressing | at our own scale | 50.13 | 50.13008 | agrees
+neutrinos-scale-dressing | at our own scale | 59.34 | 59.33906 | agrees
+neutrinos-scale-dressing | at our own scale | 8.93 | 8.931297 | agrees
+neutrinos-scale-dressing | at our own scale | 2.57 | 2.567009 | agrees
+neutrinos-scale-dressing | the first intermediate's energy | 1.067 | 1.066988 | agrees
+neutrinos-scale-dressing | above the splittings, % | 0.2 | 0.263455 | agrees
+neutrinos-scale-dressing | m_bb over kappa Lambda | 0.9437 | 0.9437293 | agrees, not found in the passage | sqrt(57)/8
+neutrinos-scale-dressing | kappa^2 Lambda, meV | 0.277 | 0.2765637 | agrees
+neutrinos-scale-dressing | (67 x 8/81)^2 v^2 r/M_a | 0.277 | 0.2764972 | agrees
+neutrinos-scale-dressing | at our own masses | 0.278 | 0.2778151 | agrees
+neutrinos-scale-dressing | errors | 0.9 | 0.92 | agrees
+neutrinos-scale-dressing | errors at our masses | 1.2 | 1.16 | agrees
+neutrinos-scale-dressing | % | 2.2 | 2.205882 | agrees
+neutrinos-scale-dressing | m_beta^2 over m_bb^2 | 12.105 | 12.10526 | agrees | 230/19
+neutrinos-scale-dressing | the ratio at the measured angle | 0.0296 | 0.0295639 | agrees
+neutrinos-scale-dressing | sin^2 theta_12, from | 0.308 | 0.3080415 | agrees
+neutrinos-scale-dressing | to | 0.310 | 0.3104394 | agrees
+neutrinos-scale-dressing | delta, from | 263 | 263.5081 | agrees
+neutrinos-scale-dressing | to | 266 | 265.4787 | agrees
+neutrinos-scale-dressing | one dressing for both, D21 | 7.10 | 7.144612 | agrees
+neutrinos-scale-dressing | the ring's weight | 0.10212 | 0.102116 | agrees
+neutrinos-scale-dressing | the second energy | 1.0339 | 1.033925 | agrees
+neutrinos-scale-dressing | per GeV of the top along the line, % | 1.05 | 1.039 | agrees
+neutrinos-scale-dressing | the census's pair, D21 over the measured, % | 1.1 | 1.062162 | agrees
+neutrinos-scale-dressing | D31, % | 0.1 | 0.134159 | agrees
+neutrinos-scale-dressing | chi^2 at our own scale | 6.3 | 6.277555 | agrees
+neutrinos-scale | the scale that the six select | 26.57 | 26.57309 | agrees
+neutrinos-scale | its chi^2 | 5.3 | 5.28679 | agrees
+neutrinos-scale-dressing | the ring's weight, the best | 0.1013 | 0.1013787 | agrees
+neutrinos-scale-dressing | 2 sigma from | 0.1002 | 0.1002374 | agrees
+neutrinos-scale-dressing | 2 sigma to | 0.1025 | 0.1025201 | agrees
+neutrinos-scale-dressing | sin^2 at M_a from the neutrinos | 0.4670 | 0.4668906 | agrees
+neutrinos-scale-dressing | its error | 0.0014 | 0.001289846 | agrees
+phases | the turn of the neutrinos' ring | 119.7 | 119.6027 | agrees
+phases | its error | 0.4 | 0.3476864 | agrees
+neutrinos-scale-dressing | through the measured m_b: D21, errors | 1.8 | 1.830561 | agrees
+neutrinos-scale-dressing | D31, errors | 1.6 | 1.56803 | agrees
+neutrinos-scale-dressing | D21, % | 1.8 | 1.765578 | agrees
+neutrinos-scale-dressing | D31, % | 0.8 | 0.8310673 | agrees
+neutrinos-scale-dressing | the scale above the selected, % | 0.6 | 0.5892602 | agrees
+neutrinos-scale-dressing | the census's pair: D21, errors | 1.1 | 1.101255 | agrees
+neutrinos-scale-dressing | D31, errors | 0.3 | 0.2531267 | agrees
+124 numbers: 121 agree, 0 with another number of the passage, 3 not found there, 0 not printed there, 0 differ

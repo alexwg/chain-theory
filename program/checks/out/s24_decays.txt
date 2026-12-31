@@ -1,0 +1,80 @@
+sum-over-sequences | |V_cb| with one entry taking both, amplitudes | 0.082 | 0.08196095 | agrees
+sum-over-sequences | the same, chances | 0.059 | 0.05885792 | agrees
+decay-ways | integral of x1 x2 x3, 7/60 | 0.11667 | 0.1166667 | agrees
+decay-ways | mean chance, 5/14 | 0.35714 | 0.3571429 | agrees
+decay-ways | 1 - F for the muon | 1.87e-4 | 0.0001870508 | agrees
+decay-ways | photons, first order | -4.2e-3 | -0.004203844 | agrees
+decay-ways | second order | 3.6e-5 | 3.63656e-05 | agrees
+decay-ways | the W's line | 1.0e-6 | 1.037219e-06 | agrees
+decay-ways | gluons at 0.121 | 1.040 | 1.0397 | agrees
+decay-ways | B(W to l nu), percent | 10.83 | 10.82707 | agrees
+decay-ways | the same from K=1.039 | 0.1083 | 0.1082954 | agrees
+decay-ways | K less gluons, percent | 0.05 | 0.03487206 | agrees
+decay-channels | channel bb, pull | +0.5 | 0.5454545 | agrees
+decay-channels | channel WW, pull | 0.0 | 0 | agrees
+decay-channels | channel ZZ, pull | -0.3 | -0.25 | agrees
+decay-channels | channel tautau, pull | +1.0 | 1 | agrees
+decay-channels | channel gg, pull | -1.7 | -1.666667 | agrees
+decay-channels | channel mumu, pull | -1.1 | -1.068966 | agrees
+decay-channels | chi-squared of the six | 5.3 | 5.280486 | agrees
+decay-channels | move of the W share, percent | 2 | 1.780321 | agrees
+decay-channels | of the Z share | 2 | 2.397284 | agrees
+decay-channels | of b and tau | 1 | 0.6418657 | agrees
+decay-channels | E/m in the ring | 29.30 | 29.30012 | agrees
+decay-channels | D, nats | 3.38 | 3.377592 | agrees
+decay-channels | lifetime in the ring | 64.4 | 64.36946 | agrees
+decay-channels | m_bb, meV | 2.57 | 2.567009 | agrees
+decay-channels | half-life, low | 4.5e28 | 4.510591e+28 | agrees
+decay-channels | half-life, high | 8.6e29 | 8.563218e+29 | agrees
+decay-channels | lowest reach over ours | 1.8 | 1.830925 | agrees
+decay-channels | in half-life | 3 | 3.352285 | agrees
+lifetimes | para rate, 1/us | 7989.618 | 7989.618 | agrees
+lifetimes | its error | 0.018 | 0.01804036 | agrees
+lifetimes | ortho rate, 1/us | 7.039979 | 7.039979 | agrees
+lifetimes | its error | 0.000019 | 1.909498e-05 | agrees
+lifetimes | tau to mu over tau to e | 0.97257 | 0.9725678 | agrees
+lifetimes | tau to e over muon to e | 1346126 | 1346126 | agrees
+lifetimes | the muon's lifetime, us | 2.1969 | 2.196905 | agrees
+lifetimes | R_tau | 3.633 | 3.633266 | agrees
+lifetimes | the tau's lifetime, fs | 291.1 | 291.1289 | agrees
+lifetimes | its error, fs | 1.7 | 1.661924 | agrees
+lifetimes | isospin breaking, 1% of the rate, fs | 1.9 | 1.886941 | agrees
+lifetimes | long by | 0.13% | 0.001271438 | agrees
+lifetimes | errors of the experiment | 2.6 | 2.640687 | agrees
+lifetimes | R_tau larger by | 0.2% | 0.001961726 | agrees
+lifetimes | of the lattice's error | 0.25 | 0.2227335 | agrees
+lifetimes | of the isospin breaking of 1% | 0.2 | 0.1961726 | agrees
+lifetimes | time of orthogonality, s | 6e-24 | 6.259899e-24 | agrees
+lifetimes | over the lifetime | 3e-18 | 2.84932e-18 | agrees
+lifetimes | lifetimes until the exponential law ends, estimate | 630 | 637.1777 | agrees | amplitude with the rate rising as the fifth power of the energy
+lifetimes | nu_2 radiative, years | 3e47 | 3.273465e+47 | agrees
+lifetimes | nu_3 radiative, years, by the one channel | 2e43 | 2.053625e+43 | agrees
+lifetimes | by the other | 4e43 | 3.78602e+43 | agrees
+top-width | g_A | 1.289 | 1.289405 | agrees
+top-width | its error | 0.012 | 0.01190801 | agrees
+top-width | the neutron's lifetime, s | 863.2 | 863.2279 | agrees
+top-width | its error, s | 13.3 | 13.28565 | agrees | the second value, with the same g_A, has 13.3
+top-width | error of the second value | 13.3 | 13.26882 | agrees
+top-width | lifetime at a correction of 1.008 | 880 | 880.3817 | agrees
+top-width | lifetime at a correction of 1.03 | 849 | 849.2884 | agrees
+top-width | below the bottles, sigma | 40 | 39.73259 | agrees
+top-width | below the bottles, percent | 1.8% | 0.01809522 | agrees
+top-width | error with the range of the correction | 20 | 19.75574 | agrees
+top-width | v by the counts lower by | 0.0008% | 8.010803e-06 | agrees
+top-width | lifetime at our own difference, s | 135 | 133.6821 | agrees
+top-width | lifetime at 1.75+0.21 MeV, minutes | 1 | 1.182938 | agrees
+top-width | lifetime at 1.75-0.21 MeV, minutes | 5 | 4.815775 | agrees
+top-width | f tau, s | 1456 | 1456.347 | agrees
+top-width | its error | 22 | 22.45971 | agrees
+top-width | measured f tau | 1483.2 | 1483.185 | agrees
+top-width | its error | 7 | 6.7548 | agrees
+top-width | lifetime with the measured g_A | 878.3 | 878.3548 | agrees
+top-width | its error | 1.5 | 1.486051 | agrees
+top-width | g_A asked for | 1.2753 | 1.275348 | agrees
+top-width | product too high, percent | 1.1 | 1.106014 | agrees
+top-width | its error | 0.9 | 0.9235272 | agrees
+top-width | lifetime at g_A = 1.278 | 874.8 | 874.8094 | agrees | with g_A = 1.2784 (p:emission-probability-flips-count)
+top-width | |V_ud| above the measured mean, sigma | 1.1 | 1.066378 | agrees
+top-width | width of the Higgs boson, sigma | -0.2 | -0.2410448 | agrees
+top-width | the same, percent | -7.2% | -0.07242152 | agrees
+79 numbers: 79 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

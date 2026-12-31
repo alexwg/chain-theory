@@ -1,0 +1,51 @@
+\begin{figure*}[t!]
+\centering
+\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  site/.style={draw, circle, line width=0.7pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.2mm}, d3/.style={site, minimum size=4mm}, d4/.style={site, minimum size=5mm}, dk/.style={d2, fill=black, text=white},
+  dark/.style={black!35}, stub/.style={black!45, line width=0.6pt}, kout/.style={line width=0.8pt, -{Stealth[length=5pt, width=4.8pt]}}, kin/.style={line width=0.8pt, {Stealth[length=5pt, width=4.8pt]}-},
+  fl/.style={line width=1.3pt, postaction={decorate}, decoration={markings, mark=at position 0.62 with {\arrow{Stealth[length=6.5pt, width=6pt]}}}},
+  halo/.style={line width=11pt, black!20, line cap=round}, one/.style={line width=1.2pt}, two/.style={line width=1.2pt, densely dashed}, dot/.style={circle, fill=black, inner sep=0pt, minimum size=1.8mm},
+  card/.style={rounded corners=5pt}, hd/.style={font=\small, anchor=base west, inner sep=0pt}, ln/.style={font=\footnotesize, anchor=base west, inner sep=0pt}, lb/.style={font=\footnotesize, inner sep=0pt}]
+\newcommand{\core}[3]{
+  \begin{scope}[shift={(#2)}, xscale=0.46*#3, yscale=0.46]
+    \node[d3] (#1A) at (0,0) {3}; \node[d3] (#1B) at (-0.8,1.15) {3}; \node[d3] (#1C) at (0.8,1.15) {3}; \node[d4] (#1H) at (0,-1.2) {4};
+    \node[d2] (#1x) at (-1.1,-1.6) {2}; \node[d2] (#1y) at (-0.5,-2.3) {2}; \node[d2] (#1z) at (0.9,-1.95) {2}; \coordinate (#1zo) at (1.5,-2.45);
+    \node[dk] (#1r) at (1.6,1.9) {2}; \coordinate (#1l) at (-1.6,1.9); \coordinate (#1lo) at (-2.35,2.6);
+  \end{scope}
+  \draw[dark, line width=2pt] (#1A) -- (#1B) -- (#1C) -- (#1A); \draw[dark, line width=3.1pt] (#1A) -- (#1H);
+  \draw[dark, line width=1.6pt] (#1H) -- (#1x) (#1H) -- (#1y) (#1H) -- (#1z); \draw[line width=0.6pt] (#1x) -- (#1y); \draw[stub] (#1z) -- (#1zo);
+  \draw[line width=0.9pt] (#1C) -- (#1r);}
+\newcommand{\hubb}[3]{
+  \begin{scope}[shift={(#2)}, xscale=0.46*#3, yscale=0.46]
+    \node[d4] (#1K) at (-1.8,1.85) {4}; \node[d2] (#1p) at (-1.45,3.0) {2}; \node[d2] (#1q) at (-2.45,2.95) {2}; \node[d2] (#1s) at (-2.85,1.55) {2}; \node[d2] (#1t) at (-3.5,0.85) {2}; \coordinate (#1to) at (-4.05,0.15);
+  \end{scope}
+  \draw[dark, line width=3.1pt] (#1B) -- (#1K); \draw[dark, line width=1.6pt] (#1K) -- (#1p) (#1K) -- (#1q) (#1K) -- (#1s); \draw[line width=0.6pt] (#1p) -- (#1q) (#1s) -- (#1t);}
+\fill[card, ctLight!13] (0,0) rectangle (10.9,-5.2); \fill[card, black!5] (11.1,0) rectangle (14.35,-5.2); \fill[card, ctLight!13] (14.55,0) rectangle (17.8,-5.2);
+\core{e}{1.35,-2.42}{1} \node[dk] (el2) at (el) {2}; \draw[line width=0.9pt] (eB) -- (el2); \draw[kin] (el2) -- (elo);
+\core{f}{3.65,-2.42}{-1} \node[dk] (fl2) at (fl) {2}; \draw[line width=0.9pt] (fB) -- (fl2); \draw[kout] (fl2) -- (flo);
+\core{m}{6.76,-2.42}{1} \hubb{m}{6.76,-2.42}{1} \draw[kin] (mt) -- (mto);
+\core{n}{8.96,-2.42}{-1} \hubb{n}{8.96,-2.42}{-1} \draw[kout] (nt) -- (nto);
+\coordinate (V) at (2.50,-1.0); \coordinate (U) at (7.86,-1.0);
+\draw[ctLight, line width=1.5pt, decorate, decoration={snake, amplitude=0.9mm, segment length=3mm, pre length=1pt, post length=1pt}] (V) .. controls (3.3,-0.12) and (7.06,-0.12) .. (U);
+\draw[fl] (er) -- (V); \draw[fl] (V) -- (fr); \draw[fl] (nr) -- (U); \draw[fl] (U) -- (mr); \node[dot] at (V) {}; \node[dot] at (U) {};
+\foreach \x/\t in {1.35/electron,3.65/positron,6.76/muon,8.96/antimuon} \node[lb, anchor=base] at (\x,-3.88) {\t};
+\node[hd] at (0.2,-4.42) {(a)~\textbf{One photon}}; \node[ln] at (0.2,-4.87) {The electron's line turns back, and so does the muon's.};
+\foreach \y in {-0.62,-2.55} {\begin{scope}[shift={(12.08,\y)}]
+  \node[lb, anchor=east] at (-0.28,0) {$e^{-}$}; \node[lb, anchor=east] at (-0.28,-0.85) {$e^{+}$}; \node[lb, anchor=west] at (1.58,0) {$\mu^{-}$}; \node[lb, anchor=west] at (1.58,-0.85) {$\mu^{+}$};
+  \end{scope}}
+\draw[halo] (12.08,-0.62) -- (13.38,-0.62) (12.08,-1.47) -- (13.38,-1.47); \draw[one] (12.08,-0.62) -- (13.38,-0.62) (12.08,-1.47) -- (13.38,-1.47);
+\draw[halo] (12.08,-2.55) -- (13.38,-3.40) (12.08,-3.40) -- (13.38,-2.55); \draw[two] (12.08,-2.55) -- (13.38,-3.40) (12.08,-3.40) -- (13.38,-2.55);
+\foreach \y in {-0.62,-1.47,-2.55,-3.40} \foreach \x in {12.08,13.38} \node[dot] at (\x,\y) {};
+\node[hd] at (11.3,-4.42) {(b)~\textbf{Two pairings}}; \node[ln] at (11.3,-4.87) {of the four, in singlets};
+\begin{scope}[shift={(16.17,-3.30)}, x=1.18cm, y=1.25cm]
+\draw[line width=0.7pt, black!75] (-1.12,0) -- (1.12,0);
+\foreach \t in {-1,0,1} {\draw[line width=0.7pt, black!75] (\t,0) -- (\t,-0.07); \node[lb, anchor=base] at (\t,-0.34) {$\t$};}
+\draw[one] plot[domain=-1:1, samples=40] (\x,{0.5*(1-\x)*(1-\x)}); \draw[two] plot[domain=-1:1, samples=40] (\x,{0.5*(1+\x)*(1+\x)});
+\draw[ctLight, line width=2.6pt] plot[domain=-1:1, samples=40] (\x,{1+\x*\x}); \node[lb] at (0,1.50) {$1+\cos^{2}\theta$};
+\end{scope}
+\node[hd] at (14.75,-4.42) {(c)~\textbf{Their sum}}; \node[ln] at (14.75,-4.87) {is the rate, by $\cos\theta$};
+\end{tikzpicture}
+\caption{\label{fig:pairings}An electron and a positron make two muons. (a)~As in a Feynman diagram, a particle and its antiparticle are one line. (b)~Where the photon acts at docks of unlike handedness, the electron pairs with the muon (solid), and where they are alike, with the antimuon (dashed). (c)~The rate of each pairing, and their sum, Eq.~(\ref{eq:eemumu}) (amber).}
+\end{figure*}

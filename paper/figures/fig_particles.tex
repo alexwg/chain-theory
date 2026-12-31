@@ -1,0 +1,438 @@
+\begin{figure*}[p]
+\definecolor{trailgreen}{HTML}{1B9E77}
+\centering
+\begin{tikzpicture}[x=0.945cm, every node/.style={font=\footnotesize},
+  site/.style={draw, thick, circle, inner sep=0pt, font=\tiny, fill=white},
+  d2/.style={site, minimum size=2.7mm}, d3/.style={site, minimum size=3.5mm}, d4/.style={site, minimum size=4.3mm},
+  light/.style={d2, fill=black, text=white}, colq/.style={d3, fill=black!18},
+  outside/.style={d3, dash pattern=on 1.4pt off 1.1pt},
+  readable/.style={black}, dark/.style={gray!70},
+  dock/.style={dash pattern=on 2pt off 1.3pt}, string/.style={dash pattern=on 2.6pt off 1.3pt},
+  w4/.style={line width=0.48pt}, w6/.style={line width=1.08pt}, w8/.style={line width=1.92pt},
+  w9/.style={line width=2.43pt}, w12/.style={line width=4.32pt},
+  arr/.style={postaction={decorate}, decoration={markings, mark=at position 0.5 with {\pgftransformxshift{2.2pt}\arrow[solid, black]{Stealth[length=4.4pt, width=4pt]}}}},
+  clash/.style={postaction={decorate}, decoration={markings,
+    mark=at position 0.36 with {\arrow[solid, black]{Stealth[length=4.4pt, width=4pt]}},
+    mark=at position 0.64 with {\arrowreversed[solid, black]{Stealth[length=4.4pt, width=4pt]}}}},
+  cell/.style={rounded corners=5pt, line width=0.9pt},
+  val/.style={font=\scriptsize, anchor=north west, align=left, inner sep=0pt},
+  nm/.style={font=\small\bfseries}, wb/.style={font=\scriptsize, text=black!60},
+  wk/.style={font=\scriptsize\itshape}, dd/.style={font=\scriptsize\itshape, text=black!55, anchor=north west, inner sep=0.5pt},
+  rt/.style={line width=1.7pt, trailgreen, line cap=round, line join=round},
+  slot/.style={line width=0.7pt, black!75}]
+\newcommand{\hubat}[6][1]{%
+  \begin{scope}[shift={(#2)}, rotate=#5, xscale=#1]
+    \node[d4] (#4H) at (0,0) {4};
+    \node[d2] (#4q1) at (-1.05,0.55) {2};
+    \node[d2] (#4q2) at (-0.4,1.15) {2};
+    \node[d2] (#4q3) at (0.85,0.7) {2};
+    \coordinate (#4leaf) at (1.6,1.3);
+  \end{scope}
+  \draw[dark,w12] (#3) -- (#4H);
+  \draw[dark,w8] (#4H) -- (#4q1); \draw[dark,w8] (#4H) -- (#4q2);
+  \draw[readable,w4] (#4q1) -- (#4q2);
+  #6}
+\newcommand{\corebare}{%
+  \node[d3] (A) at (0,1.25) {3}; \node[d3] (B) at (-1.1,-0.55) {3}; \node[d3] (C) at (1.1,-0.55) {3};
+  \draw[dark,w9] (A) -- (B) -- (C) -- (A);}
+\node[font=\small] at (6.319999999999999,0.62) {three generations of matter (fermions)};
+\draw[black!40] (0.85,0.40) -- (11.790000000000001,0.40);
+\node[font=\small] at (14.650000000000002,0.62) {interactions (bosons)};
+\draw[black!40] (12.13,0.40) -- (17.169999999999998,0.40);
+\node[font=\small] at (2.56,0.17) {I};
+\node[font=\small] at (6.32,0.17) {II};
+\node[font=\small] at (10.08,0.17) {III};
+\node[font=\scriptsize, text=black!60, anchor=base east, inner sep=0pt] at (0.66,-0.36) {derived mass};
+\node[font=\scriptsize, text=black!60, anchor=base east, inner sep=0pt] at (0.66,-0.71) {derived charge};
+\node[font=\scriptsize, text=black!60, anchor=base east, inner sep=0pt] at (0.66,-1.06) {derived spin};
+\node[rotate=90, font=\large\bfseries, text=violet!60!black] at (0.33,-3.98) {QUARKS};
+\node[rotate=90, font=\large\bfseries, text=green!45!black] at (0.33,-12.08) {LEPTONS};
+\draw[cell, fill=violet!7, draw=violet!45] (0.75,0.0) rectangle (4.37,-3.91);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-0.36) {2.13 MeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-0.71) {$+\tfrac{2}{3}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-1.06) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(2.8200000000000003,-2.1376999999999997)}, scale=0.385]
+\corebare
+\node[colq] (Q) at (0,2.35) {3}; \draw[dark,w9] (A) -- (Q);
+\node[outside] (X) at (1.75,2.35) {3};
+\draw[dark,w9,string,arr] (Q) -- (X);
+\hubat{0,3.45}{Q}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\node[light] (w1) at (-2.15,-1.35) {2};
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w6,dock] (B) -- (w1);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w1) -- ($(w1)!-8.6mm!(B)$);
+\draw[readable,w6,dock] (C) -- (w2);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w2) -- ($(w2)!-8.6mm!(C)$);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (B) -- (A) -- (C) -- (w2);
+\end{scope}
+\node[nm] at (2.56,-3.5300000000000002) {up};
+\draw[cell, fill=violet!7, draw=violet!45] (4.51,0.0) rectangle (8.129999999999999,-3.91);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-0.36) {1.280 GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-0.71) {$+\tfrac{2}{3}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-1.06) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(6.58,-2.1376999999999997)}, scale=0.385]
+\corebare
+\node[colq] (Q) at (0,2.35) {3}; \draw[dark,w9] (A) -- (Q);
+\node[outside] (X) at (1.75,2.35) {3};
+\draw[dark,w9,string,arr] (Q) -- (X);
+\hubat{0,3.45}{Q}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w4,dock] (bq3) -- (w1);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w1) -- ($(w1)!-8.6mm!(bq3)$);
+\draw[readable,w6,dock] (C) -- (w2);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w2) -- ($(w2)!-8.6mm!(C)$);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (A) -- (C) -- (w2);
+\end{scope}
+\node[nm] at (6.32,-3.5300000000000002) {charm};
+\draw[cell, fill=violet!7, draw=violet!45] (8.27,0.0) rectangle (11.89,-3.91);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-0.36) {\valTopPredicted{} GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-0.71) {$+\tfrac{2}{3}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-1.06) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(10.205,-2.1376999999999997)}, scale=0.385]
+\corebare
+\node[colq] (Q) at (0,2.35) {3}; \draw[dark,w9] (A) -- (Q);
+\node[outside] (X) at (1.75,2.35) {3};
+\draw[dark,w9,string,arr] (Q) -- (X);
+\hubat{0,3.45}{Q}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\hubat[-1]{1.95,-1.5}{C}{c}{-185}{\draw[dark,w8] (cH) -- (cq3);}
+\node[d2] (w2) at (cleaf) {2};
+\draw[readable,w4,dock] (bq3) -- (w1);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w1) -- ($(w1)!-8.6mm!(bq3)$);
+\draw[readable,w4,dock] (cq3) -- (w2);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w2) -- ($(w2)!-8.6mm!(cq3)$);
+\node[wk, anchor=north east] at ([xshift=1pt,yshift=1pt]w2.south west) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (A) -- (C) -- (cH) -- (cq3) -- (w2);
+\end{scope}
+\node[nm] at (10.08,-3.5300000000000002) {top};
+\draw[cell, fill=violet!7, draw=violet!45] (0.75,-4.05) rectangle (4.37,-7.96);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-4.41) {4.68 MeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-4.76) {$-\tfrac{1}{3}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-5.109999999999999) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(2.8200000000000003,-6.1876999999999995)}, scale=0.385]
+\corebare
+\node[colq] (Q) at (0,2.35) {3}; \draw[dark,w9] (A) -- (Q);
+\node[outside] (X) at (1.75,2.35) {3};
+\draw[dark,w9,string,arr] (Q) -- (X);
+\hubat{0,3.45}{Q}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\node[light] (w1) at (-2.15,-1.35) {2};
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w6,dock] (B) -- (w1);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w1) -- ($(w1)!-8.6mm!(B)$);
+\draw[readable,w6,dock] (C) -- (w2);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w2) -- ($(w2)!-8.6mm!(C)$);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (B) -- (C) -- (w2);
+\end{scope}
+\node[nm] at (2.56,-7.58) {down};
+\draw[cell, fill=violet!7, draw=violet!45] (4.51,-4.05) rectangle (8.129999999999999,-7.96);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-4.41) {92.7 MeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-4.76) {$-\tfrac{1}{3}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-5.109999999999999) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(6.58,-6.1876999999999995)}, scale=0.385]
+\corebare
+\node[colq] (Q) at (0,2.35) {3}; \draw[dark,w9] (A) -- (Q);
+\node[outside] (X) at (1.75,2.35) {3};
+\draw[dark,w9,string,arr] (Q) -- (X);
+\hubat{0,3.45}{Q}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w4,dock] (bq3) -- (w1);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w1) -- ($(w1)!-8.6mm!(bq3)$);
+\draw[readable,w6,dock] (C) -- (w2);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w2) -- ($(w2)!-8.6mm!(C)$);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (C) -- (w2);
+\end{scope}
+\node[nm] at (6.32,-7.58) {strange};
+\draw[cell, fill=violet!7, draw=violet!45] (8.27,-4.05) rectangle (11.89,-7.96);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-4.41) {\valMb{} GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-4.76) {$-\tfrac{1}{3}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-5.109999999999999) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(10.205,-6.1876999999999995)}, scale=0.385]
+\corebare
+\node[colq] (Q) at (0,2.35) {3}; \draw[dark,w9] (A) -- (Q);
+\node[outside] (X) at (1.75,2.35) {3};
+\draw[dark,w9,string,arr] (Q) -- (X);
+\hubat{0,3.45}{Q}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\hubat[-1]{1.95,-1.5}{C}{c}{-185}{\draw[dark,w8] (cH) -- (cq3);}
+\node[d2] (w2) at (cleaf) {2};
+\draw[readable,w4,dock] (bq3) -- (w1);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w1) -- ($(w1)!-8.6mm!(bq3)$);
+\draw[readable,w4,dock] (cq3) -- (w2);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w2) -- ($(w2)!-8.6mm!(cq3)$);
+\node[wk, anchor=north east] at ([xshift=1pt,yshift=1pt]w2.south west) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (C) -- (cH) -- (cq3) -- (w2);
+\end{scope}
+\node[nm] at (10.08,-7.58) {bottom};
+\draw[cell, fill=green!7, draw=green!50!black!60] (0.75,-8.1) rectangle (4.37,-12.01);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-8.459999999999999) {0.511 MeV$^{u}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-8.809999999999999) {$-1$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-9.16) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(2.8200000000000003,-9.9877)}, scale=0.385]
+\corebare
+\hubat{0,2.35}{A}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\node[light] (w1) at (-2.15,-1.35) {2};
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w6,dock] (B) -- (w1);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w1) -- ($(w1)!-8.6mm!(B)$);
+\draw[readable,w6,dock] (C) -- (w2);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w2) -- ($(w2)!-8.6mm!(C)$);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (B) -- (C) -- (w2);
+\node[font=\tiny\itshape] at (0,0.42) {A}; \node[font=\tiny\itshape] at (-0.42,-0.2) {B}; \node[font=\tiny\itshape] at (0.42,-0.2) {C};
+\end{scope}
+\node[nm] at (2.56,-11.629999999999999) {electron};
+\draw[cell, fill=green!7, draw=green!50!black!60] (4.51,-8.1) rectangle (8.129999999999999,-12.01);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-8.459999999999999) {105.658 MeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-8.809999999999999) {$-1$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-9.16) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(6.58,-9.9877)}, scale=0.385]
+\corebare
+\hubat{0,2.35}{A}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w4,dock] (bq3) -- (w1);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w1) -- ($(w1)!-8.6mm!(bq3)$);
+\draw[readable,w6,dock] (C) -- (w2);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w2) -- ($(w2)!-8.6mm!(C)$);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (C) -- (w2);
+\end{scope}
+\node[nm] at (6.32,-11.629999999999999) {muon};
+\draw[cell, fill=green!7, draw=green!50!black!60] (8.27,-8.1) rectangle (11.89,-12.01);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-8.459999999999999) {1.777 GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-8.809999999999999) {$-1$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-9.16) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(10.205,-9.9877)}, scale=0.385]
+\corebare
+\hubat{0,2.35}{A}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\hubat[-1]{1.95,-1.5}{C}{c}{-185}{\draw[dark,w8] (cH) -- (cq3);}
+\node[d2] (w2) at (cleaf) {2};
+\draw[readable,w4,dock] (bq3) -- (w1);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (w1) -- ($(w1)!-8.6mm!(bq3)$);
+\draw[readable,w4,dock] (cq3) -- (w2);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (w2) -- ($(w2)!-8.6mm!(cq3)$);
+\node[wk, anchor=north east] at ([xshift=1pt,yshift=1pt]w2.south west) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (C) -- (cH) -- (cq3) -- (w2);
+\end{scope}
+\node[nm] at (10.08,-11.629999999999999) {tau};
+\draw[cell, fill=green!7, draw=green!50!black!60] (0.75,-12.149999999999999) rectangle (4.37,-16.06);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-12.509999999999998) {\valNuMone{} meV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-12.86) {$0$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (0.87,-13.209999999999999) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(2.8200000000000003,-14.0377)}, scale=0.385]
+\corebare
+\hubat{0,2.35}{A}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\node[d2] (w1) at (-2.15,-1.35) {2};
+\node[d2] (w2) at (2.15,-1.35) {2};
+\draw[readable,w6] (B) -- (w1);
+\draw[readable,w6] (C) -- (w2);
+\draw[readable,w4,clash] (w1) to[bend right=25] (w2);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (B) -- (C) -- (w2);
+\draw[rt] (w1) to[bend right=25] (w2);
+\end{scope}
+\node[nm] at (2.56,-15.679999999999998) {electron neutrino};
+\node[wb, anchor=north east, align=right] at (4.2700000000000005,-12.249999999999998) {$m_{1}$};
+\draw[cell, fill=green!7, draw=green!50!black!60] (4.51,-12.149999999999999) rectangle (8.129999999999999,-16.06);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-12.509999999999998) {\valNuMtwo{} meV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-12.86) {$0$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (4.63,-13.209999999999999) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(6.58,-14.0377)}, scale=0.385]
+\corebare
+\hubat{0,2.35}{A}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\node[d2] (w2) at (2.15,-1.35) {2};
+\draw[readable,w4] (bq3) -- (w1);
+\draw[readable,w6] (C) -- (w2);
+\draw[readable,w4,clash] (w1) .. controls +(0.6,-0.8) and +(0.2,-1.6) .. (w2);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (C) -- (w2);
+\draw[rt] (w1) .. controls +(0.6,-0.8) and +(0.2,-1.6) .. (w2);
+\end{scope}
+\node[nm] at (6.32,-15.679999999999998) {muon neutrino};
+\node[wb, anchor=north east, align=right] at (8.03,-12.249999999999998) {$m_{2}$};
+\draw[cell, fill=green!7, draw=green!50!black!60] (8.27,-12.149999999999999) rectangle (11.89,-16.06);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-12.509999999999998) {\valNuMthree{} meV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-12.86) {$0$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (8.389999999999999,-13.209999999999999) {$\tfrac{1}{2}$};
+\begin{scope}[shift={(10.01,-14.0377)}, scale=0.385]
+\corebare
+\hubat{0,2.35}{A}{a}{0}{\draw[dark,w8] (aH) -- (aq3); \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (aq3) -- ($(aq3)!-8.6mm!(aH)$); \node[dd] at ([xshift=1.2pt]aq3.south east) {d};}
+\hubat{-1.95,-1.5}{B}{b}{185}{\draw[dark,w8] (bH) -- (bq3);}
+\node[d2] (w1) at (bleaf) {2};
+\hubat[-1]{1.95,-1.5}{C}{c}{-185}{\draw[dark,w8] (cH) -- (cq3);}
+\node[d2] (w2) at (cleaf) {2};
+\draw[readable,w4] (bq3) -- (w1);
+\draw[readable,w4] (cq3) -- (w2);
+\draw[readable,w4,clash] (w1) .. controls +(0.8,-0.7) and +(-0.8,-0.7) .. (w2);
+\node[wk, anchor=south west] at ([xshift=-1pt,yshift=-1pt]w2.north east) {w};
+\draw[rt] (w1) -- (bq3) -- (bH) -- (B) -- (C) -- (cH) -- (cq3) -- (w2);
+\draw[rt] (w1) .. controls +(0.8,-0.7) and +(-0.8,-0.7) .. (w2);
+\end{scope}
+\node[nm] at (10.08,-15.679999999999998) {tau neutrino};
+\node[wb, anchor=north east, align=right] at (11.790000000000001,-12.249999999999998) {$m_{3}$};
+\draw[cell, fill=orange!9, draw=orange!70!black!70] (12.030000000000001,0.0) rectangle (14.580000000000002,-3.91);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-0.36) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-0.71) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-1.06) {1};
+\draw[line width=2.43pt, gray!70] (12.755,-2.0332000000000003) -- (13.855000000000002,-2.0332000000000003);
+\draw[slot] (12.7550,-2.0332) -- (12.4359,-1.7839);
+\draw[slot] (12.7550,-2.0332) -- (12.4359,-2.2825);
+\draw[slot] (13.8550,-2.0332) -- (14.1741,-1.7839);
+\draw[slot] (13.8550,-2.0332) -- (14.1741,-2.2825);
+\node[d3, minimum size=4.1000000000000005mm, font=\scriptsize] (p1) at (12.755,-2.0332000000000003) {3};
+\node[d3, minimum size=4.1000000000000005mm, font=\scriptsize] (p2) at (13.855000000000002,-2.0332000000000003) {3};
+\node[font=\scriptsize, text=black!60] at (13.305000000000001,-2.5832000000000006) {$(3,3)$};
+\node[nm] at (13.305000000000001,-3.49) {gluon};
+\draw[cell, fill=orange!9, draw=orange!70!black!70] (12.030000000000001,-4.05) rectangle (14.580000000000002,-7.96);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-4.41) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-4.76) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-5.109999999999999) {1};
+\draw[line width=1.08pt, black] (12.755,-6.0832) -- (13.855000000000002,-6.0832);
+\draw[slot] (12.7550,-6.0832) -- (12.3950,-6.0832);
+\draw[slot] (13.8550,-6.0832) -- (14.1741,-5.8339);
+\draw[slot] (13.8550,-6.0832) -- (14.1741,-6.3325);
+\node[d2, minimum size=3.2mm, font=\scriptsize] (p1) at (12.755,-6.0832) {2};
+\node[d3, minimum size=4.1000000000000005mm, font=\scriptsize] (p2) at (13.855000000000002,-6.0832) {3};
+\node[font=\scriptsize, text=black!60] at (13.305000000000001,-6.6331999999999995) {$(2,3)$};
+\node[nm] at (13.305000000000001,-7.54) {photon};
+\draw[cell, fill=orange!9, draw=orange!70!black!70] (12.030000000000001,-8.1) rectangle (14.580000000000002,-12.01);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-8.459999999999999) {\valMZD{} GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-8.809999999999999) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-9.16) {1};
+\draw[line width=1.92pt, gray!70] (12.755,-10.1332) -- (13.855000000000002,-10.1332);
+\draw[slot] (12.7550,-10.1332) -- (12.3950,-10.1332);
+\draw[slot] (13.8550,-10.1332) -- (14.0663,-9.7359);
+\draw[slot] (13.8550,-10.1332) -- (14.3050,-10.1332);
+\draw[slot] (13.8550,-10.1332) -- (14.0663,-10.5305);
+\node[d2, minimum size=3.2mm, font=\scriptsize] (p1) at (12.755,-10.1332) {2};
+\node[d4, minimum size=5.0mm, font=\scriptsize] (p2) at (13.855000000000002,-10.1332) {4};
+\node[font=\scriptsize, text=black!60] at (13.305000000000001,-10.683200000000001) {$(2,4)$};
+\node[nm] at (13.305000000000001,-11.59) {$Z$ boson};
+\draw[cell, fill=orange!9, draw=orange!70!black!70] (12.030000000000001,-12.149999999999999) rectangle (14.580000000000002,-16.06);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-12.509999999999998) {\valMWAlt{} GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-12.86) {$\pm1$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.15,-13.209999999999999) {1};
+\draw[line width=1.92pt, gray!70] (12.755,-14.1832) -- (13.855000000000002,-14.1832);
+\draw[slot] (12.7550,-14.1832) -- (12.3950,-14.1832);
+\draw[slot] (13.8550,-14.1832) -- (14.0663,-13.7859);
+\draw[slot] (13.8550,-14.1832) -- (14.3050,-14.1832);
+\draw[slot] (13.8550,-14.1832) -- (14.0663,-14.5805);
+\node[d2, minimum size=3.2mm, font=\scriptsize] (p1) at (12.755,-14.1832) {2};
+\node[d4, minimum size=5.0mm, font=\scriptsize] (p2) at (13.855000000000002,-14.1832) {4};
+\node[font=\scriptsize, text=black!60] at (13.305000000000001,-14.7332) {$(2,4)$};
+\node[nm] at (13.305000000000001,-15.639999999999999) {$W$ boson};
+\draw[cell, fill=yellow!14, draw=yellow!60!black!70] (14.72,0.0) rectangle (17.27,-3.91);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-0.36) {125.2 GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-0.71) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-1.06) {0};
+\draw[line width=7.68pt, gray!70] (15.445,-2.0332000000000003) -- (16.545,-2.0332000000000003);
+\draw[slot] (15.4450,-2.0332) -- (15.2337,-1.6359);
+\draw[slot] (15.4450,-2.0332) -- (14.9950,-2.0332);
+\draw[slot] (15.4450,-2.0332) -- (15.2337,-2.4305);
+\draw[slot] (16.5450,-2.0332) -- (16.7563,-1.6359);
+\draw[slot] (16.5450,-2.0332) -- (16.9950,-2.0332);
+\draw[slot] (16.5450,-2.0332) -- (16.7563,-2.4305);
+\node[d4, minimum size=5.0mm, font=\scriptsize] (p1) at (15.445,-2.0332000000000003) {4};
+\node[d4, minimum size=5.0mm, font=\scriptsize] (p2) at (16.545,-2.0332000000000003) {4};
+\node[font=\scriptsize, text=black!60] at (15.995000000000001,-2.5832000000000006) {$(4,4)$};
+\node[nm] at (15.995000000000001,-3.49) {Higgs};
+\node[font=\scriptsize\bfseries, text=orange!70!black, align=center] at (13.305000000000001,0.17) {gauge bosons};
+\node[font=\scriptsize\bfseries, text=yellow!50!black, rotate=90] at (17.62,-1.955) {scalar};
+\draw[cell, fill=yellow!6, draw=yellow!60!black!70, dash pattern=on 3pt off 2pt] (14.72,-4.05) rectangle (17.27,-7.96);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-4.41) {---};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-4.76) {---};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-5.11) {---};
+\draw[line width=4.32pt, gray!70] (15.445,-5.75) -- (16.545,-5.75);
+\draw[slot] (15.4450,-5.7500) -- (15.1259,-5.5007);
+\draw[slot] (15.4450,-5.7500) -- (15.1259,-5.9993);
+\draw[slot] (16.5450,-5.7500) -- (16.7563,-5.3527);
+\draw[slot] (16.5450,-5.7500) -- (16.9950,-5.7500);
+\draw[slot] (16.5450,-5.7500) -- (16.7563,-6.1473);
+\node[d3, minimum size=4.1mm, font=\scriptsize] at (15.445,-5.75) {3};
+\node[d4, minimum size=5.0mm, font=\scriptsize] at (16.545,-5.75) {4};
+\node[font=\scriptsize, text=black!60, align=center] at (15.995,-6.37) {$(3,4)$, in\\ every fermion};
+\node[font=\scriptsize, text=black!60] at (15.995,-6.95) {no carrier};
+\node[nm] at (15.995,-7.54) {Yukawa};
+\draw[cell, fill=cyan!7, draw=black, line width=1.6pt] (14.72,-8.1) rectangle (17.27,-12.01);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-8.46) {\valMa{}$\times10^{18}$ GeV$^{t}$};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-8.81) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-9.16) {---};
+\draw[line width=0.48pt, black] (15.445,-9.8204) -- (16.545,-9.8204);
+\draw[slot] (15.4450,-9.8204) -- (15.0850,-9.8204);
+\draw[slot] (16.5450,-9.8204) -- (16.9050,-9.8204);
+\node[d2, minimum size=3.2mm, font=\scriptsize] at (15.445,-9.8204) {2};
+\node[d2, minimum size=3.2mm, font=\scriptsize] at (16.545,-9.8204) {2};
+\node[font=\scriptsize, text=black!60] at (15.995000000000001,-10.3704) {$(2,2)$, the tick};
+\node[font=\scriptsize, text=black!60, align=center] at (15.995000000000001,-10.8704) {unit of interval,\\not a particle};
+\node[nm] at (15.995000000000001,-11.59) {spacetime};
+\draw[cell, fill=black!5, draw=black, line width=1.6pt] (14.72,-12.15) rectangle (17.27,-16.06);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-12.51) {\valCosRelicMass{}$\times10^{12}$ GeV};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-12.86) {0};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (14.84,-13.21) {$\tfrac{1}{2}$};
+\node[font=\scriptsize, text=black!60, anchor=base east, inner sep=0pt] at (17.15,-12.86) {the relic};
+\node[d4, minimum size=4.3mm] (rH) at (15.995,-13.97) {4};
+\node[d2] (rq1) at (15.6026,-13.5776) {2};
+\node[d2] (rq2) at (16.3874,-13.5776) {2};
+\node[d2] (rq3) at (15.6026,-14.3624) {2};
+\node[d2] (rq4) at (16.3874,-14.3624) {2};
+\draw[gray!70, line width=1.92pt] (rH) -- (rq1);
+\draw[gray!70, line width=1.92pt] (rH) -- (rq2);
+\draw[gray!70, line width=1.92pt] (rH) -- (rq3);
+\draw[gray!70, line width=1.92pt] (rH) -- (rq4);
+\draw[black, line width=0.48pt] (rq1) -- (rq2);
+\node[d2] (rD1) at (15.6026,-14.9024) {2};
+\draw[black, line width=0.48pt, dash pattern=on 2pt off 1.3pt] (rq3) -- (rD1);
+\node[d2] (rD2) at (16.3874,-14.9024) {2};
+\draw[black, line width=0.48pt, dash pattern=on 2pt off 1.3pt] (rq4) -- (rD2);
+\draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (rD1) -- ++(0,-0.4);
+\draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (rD2) -- ++(0,-0.4);
+\node[font=\scriptsize, text=black!60, anchor=west] at (16.5,-13.5776) {tick};
+\node[nm] at (15.995,-15.64) {dark matter};
+\draw[black!70, line width=0.6pt] (17.40,-8.16) -- (17.46,-8.16) -- (17.46,-16) -- (17.40,-16);
+\node[font=\scriptsize\bfseries, rotate=90] at (17.66,-12.08) {beyond the Standard Model};
+\draw[cell, fill=black!2, draw=black!35] (0.75,-16.3) rectangle (17.27,-18.52);
+\node[rotate=90, font=\bfseries] at (0.33,-17.41) {key};
+\node[d2] (k1) at (1.10,-16.66) {2}; \draw[line width=0.75pt, -{Stealth[length=4.4pt, width=4pt]}] (k1) -- ++(0.33,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (1.52,-16.745) {ket end};
+\node[d2] (k2) at (2.78,-16.66) {2}; \draw[line width=0.75pt, {Stealth[length=4.4pt, width=4pt]}-] (k2) -- ++(0.33,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (3.20,-16.745) {bra end};
+\draw[black, line width=1.08pt, dash pattern=on 2pt off 1.3pt] (0.93,-17.16) -- ++(0.42,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (1.52,-17.245) {dock link, where a body is measured};
+\node[light] at (1.14,-17.66) {2};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (1.52,-17.745) {light dock, where light acts};
+\node[wk] at (1.14,-18.16) {w};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (1.52,-18.245) {weak dock, where the weak force acts};
+\draw[black, line width=0.48pt] (6.65,-16.66) -- ++(0.42,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (7.24,-16.745) {link that one measurement can fix};
+\draw[gray!70, line width=1.92pt] (6.65,-17.16) -- ++(0.42,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (7.24,-17.245) {dark link, which none can fix};
+\node[font=\tiny\itshape, inner sep=0pt] at (6.86,-17.66) {ABC};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (7.24,-17.745) {core, a ring of three qutrits};
+\draw[rt] (6.65,-18.16) -- ++(0.42,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (7.24,-18.245) {row from dock to dock};
+\node[font=\scriptsize\itshape, text=black!55] at (12.29,-16.66) {d};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.67,-16.745) {dark doublet, not measured};
+\node[colq] at (12.29,-17.16) {3};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.67,-17.245) {color qutrit, the quark's color};
+\draw[gray!70, line width=2.43pt, dash pattern=on 2.6pt off 1.3pt] (12.08,-17.66) -- ++(0.42,0);
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.67,-17.745) {color string, by which color leaves};
+\node[outside] at (12.29,-18.16) {3};
+\node[font=\scriptsize, anchor=base west, inner sep=0pt] at (12.67,-18.245) {string's end, outside the quark};
+\end{tikzpicture}
+\caption{\footnotesize\label{fig:webs}The particles, as derived in Secs.~\ref{sec:anatomies} and~\ref{sec:generations}. No network here is assumed, and we show that no other network is a particle (Theorem~\ref{thm:particles}). A fermion is drawn as its network of entangled pairs, a boson as the pair that carries its interaction. Circled numbers are dimensions of qudits, and line width grows as $(d_{a}d_{b})^{2}$. An antiparticle has every arrow reversed. The two quarks of a column share one network, on which the row of links from one dock to the other runs in two ways. The masses in the row of the neutrinos are $m_{1}$, $m_{2}$, and $m_{3}$. None of them is the mass of the flavor below it, because each flavor is a mixture of all three (Table~\ref{tab:neutrinos}). $^{t}$:~$M_{a}$, where an area holds one bit [Eq.~(\ref{eq:lightG})]. $^{u}$:~the unit (Sec.~\ref{p:reading-webs}). Table~\ref{tab:vocabulary} defines the terms of the key.}
+\end{figure*}

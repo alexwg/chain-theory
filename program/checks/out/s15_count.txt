@@ -1,0 +1,175 @@
+configuration | configurations | 76 | 76 | agrees
+configuration | at a qubit center | 23 | 23 | agrees
+configuration | at a qutrit center | 53 | 53 | agrees
+configuration | admitted by the measurement bound | 42 | 42 | agrees
+configuration | measurable | 23 | 23 | agrees
+configuration | measurable with the links at the bound | 16 | 16 | agrees
+configuration | left at a qubit center with (2,2) measurements alone | 4 | 4 | agrees
+configuration | place of the object by readout dimension | 13 | 13 | agrees
+configuration | the object's readout | 31104 | 31104 | agrees
+configuration | a shared qubit, 3R 3R 3U | 46656 | 46656 | agrees
+configuration | its records | 438 | 438 | agrees
+configuration | Table, readout (2, (2, 2), ()) | 256 | 256 | agrees
+configuration | Table, records (2, (2, 2), ()) | 57 | 57 | agrees
+configuration | Table, readout (2, (2, 3), ()) | 576 | 576 | agrees
+configuration | Table, records (2, (2, 3), ()) | 102 | 102 | agrees
+configuration | Table, readout (2, (3, 3), ()) | 1296 | 1296 | agrees
+configuration | Table, records (2, (3, 3), ()) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2), ()) | 1296 | 1296 | agrees
+configuration | Table, records (3, (2, 2), ()) | 172 | 172 | agrees
+configuration | Table, readout (2, (2, 2), (2,)) | 4096 | 4096 | agrees
+configuration | Table, records (2, (2, 2), (2,)) | 138 | 138 | agrees
+configuration | Table, readout (2, (2, 2, 2), ()) | 4096 | 4096 | agrees
+configuration | Table, records (2, (2, 2, 2), ()) | 138 | 138 | agrees
+configuration | Table, readout (2, (2, 3), (2,)) | 9216 | 9216 | agrees
+configuration | Table, records (2, (2, 3), (2,)) | 213 | 213 | agrees
+configuration | Table, readout (2, (2, 2), (3,)) | 9216 | 9216 | agrees
+configuration | Table, records (2, (2, 2), (3,)) | 213 | 213 | agrees
+configuration | Table, readout (2, (2, 2, 3), ()) | 9216 | 9216 | agrees
+configuration | Table, records (2, (2, 2, 3), ()) | 213 | 213 | agrees
+configuration | Table, readout (2, (3, 3), (2,)) | 20736 | 20736 | agrees
+configuration | Table, records (2, (3, 3), (2,)) | 313 | 313 | agrees
+configuration | Table, readout (2, (2, 3), (3,)) | 20736 | 20736 | agrees
+configuration | Table, records (2, (2, 3), (3,)) | 313 | 313 | agrees
+configuration | Table, readout (2, (2, 3, 3), ()) | 20736 | 20736 | agrees
+configuration | Table, records (2, (2, 3, 3), ()) | 313 | 313 | agrees
+configuration | Table, readout (3, (2, 2), (2,)) | 31104 | 31104 | agrees
+configuration | Table, records (3, (2, 2), (2,)) | 172 | 172 | agrees
+configuration | Table, readout (2, (3, 3), (3,)) | 46656 | 46656 | agrees
+configuration | Table, records (2, (3, 3), (3,)) | 438 | 438 | agrees
+configuration | Table, readout (2, (3, 3, 3), ()) | 46656 | 46656 | agrees
+configuration | Table, records (2, (3, 3, 3), ()) | 438 | 438 | agrees
+configuration | Table, readout (3, (2, 2, 2), ()) | 46656 | 46656 | agrees
+configuration | Table, records (3, (2, 2, 2), ()) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2), (3,)) | 82944 | 82944 | agrees
+configuration | Table, records (3, (2, 2), (3,)) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2), (2, 2)) | 746496 | 746496 | agrees
+configuration | Table, records (3, (2, 2), (2, 2)) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2, 2), (2,)) | 1119744 | 1119744 | agrees
+configuration | Table, records (3, (2, 2, 2), (2,)) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2, 2, 2), ()) | 1679616 | 1679616 | agrees
+configuration | Table, records (3, (2, 2, 2, 2), ()) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2), (2, 3)) | 1990656 | 1990656 | agrees
+configuration | Table, records (3, (2, 2), (2, 3)) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2, 2), (3,)) | 2985984 | 2985984 | agrees
+configuration | Table, records (3, (2, 2, 2), (3,)) | 172 | 172 | agrees
+configuration | Table, readout (3, (2, 2), (3, 3)) | 5308416 | 5308416 | agrees
+configuration | Table, records (3, (2, 2), (3, 3)) | 172 | 172 | agrees
+why-whole-r | the closed form | 137.035999189566155 | 137.036 | agrees
+why-whole-r | alpha(0) | 0.007297352563662260 | 0.007297353 | agrees
+configuration | two (2,2) measurements at a qubit: records | 57 | 57 | agrees
+configuration | their readout dimension | 256 | 256 | agrees
+configuration | the electron's network without a measurement at the qubit | 79 | 79 | agrees
+configuration | the muon's | 1017 | 1017 | agrees
+configuration | the tau's | 3969 | 3969 | agrees
+configuration | m_mu/m_e | 166 | 165.7249 | agrees
+configuration | letters on the link of their measurement | 184.0 | 184.0084 | agrees
+configuration | the same without the commutators | 192.4 | 192.3714 | agrees
+configuration | 1/alpha(0), no third link | 5.7 | 5.709833 | agrees
+configuration | 1/alpha(0), one to a qutrit | 365 | 365.4293 | agrees
+configuration | 1/alpha(0), one to a ququart | 685 | 685.18 | agrees
+configuration | 1/alpha(0), two to qubits | 3289 | 3288.864 | agrees
+configuration | 1/alpha(0), any of three types, their ways added | 1188 | 1187.645 | agrees
+configuration | v with no third arm, GeV | 0.19 | 0.1855798 | agrees
+configuration | v with one to a qutrit, TeV | 1.2 | 1.247838 | agrees
+configuration | plane alone: records | 57 | 57 | agrees
+configuration | plane alone: 1/alpha(0) | 79 | 79.18656 | agrees
+configuration | third direction left over: operators | 20 | 20 | agrees
+configuration | records | 76 | 76 | agrees
+configuration | 1/alpha(0) | 94 | 94.11543 | agrees
+configuration | tr Q^2 on the direct sum | -30 | -30 | agrees
+joint-state | planes carried along: 1/alpha(0) at least | 138.2 | 138.1971 | agrees
+records-slots | two-slot products | 169 | 169 | agrees
+records-slots | odd | 79 | 79 | agrees
+why-exchange-eigenbasis | with the three sums | 135.2 | 135.2484 | agrees
+why-exchange-eigenbasis | with the eight differences at the qutrit | 129.2 | 129.1516 | agrees
+nine-records | outcomes of two measurements that trade places | 136 | 136 | agrees
+nine-records | 36 x 3 + 28 | 136 | 136 | agrees
+nine-records | with a minus sign | 120 | 120 | agrees
+nine-records | 1/alpha(0) with a minus sign, from | 142 | 142.0765 | agrees
+nine-records | to (the commutators once) | 145 | 144.9558 | agrees
+nine-records | ways for an order | 18 | 18 | agrees
+nine-records | 36 with four ways: 1/alpha(0) | 131.4 | 131.4496 | agrees
+nine-records | m_p/m_e | 2274 | 2273.967 | agrees
+nine-records | ways | 144 | 144 | agrees
+nine-records | m_p/m_e if the two powers were alike | 918 | 918.0763 | agrees
+nine-records | the exchange only sorts | 108.5 | 108.4892 | agrees
+nine-records | the 51 have no state | 176.8 | 176.7505 | agrees
+nine-records | the six at the qubits | 138.20 | 138.1971 | agrees
+nine-records | m_p/m_e | 1767.7 | 1767.731 | agrees
+nine-records | and the commutators too | 139.03 | 139.0301 | agrees
+nine-records | m_p/m_e | 1700.6 | 1700.608 | agrees
+nine-records | trace | 319 | 319 | agrees
+count-by-traces | tr X | 82 | 82 | agrees
+count-by-traces | tr Y | 70 | 70 | agrees
+count-by-traces | tr XY | -8 | -8 | agrees
+count-by-traces | eigenspace 1 1 | 79 | 79 | agrees
+count-by-traces | eigenspace 1 -1 | 48 | 48 | agrees
+count-by-traces | eigenspace -1 1 | 42 | 42 | agrees
+count-by-traces | eigenspace -1 -1 | 3 | 3 | agrees
+closed-form | the 51 no records: 1/alpha(0) | 176.75 | 176.7505 | agrees
+closed-form | m_p/m_e | 1296 | 1295.976 | agrees
+closed-form | m_c/m_s with 58 of 121 | 12.3 | 12.27874 | agrees
+closed-form | light passes for the opposite too | 115.4 | 115.3912 | agrees
+alpha-comparison | over CODATA 2022, errors | 0.6 | 0.598388 | agrees
+alpha-comparison | electron moment | 1.6 | 1.571076 | agrees
+alpha-comparison | the same, 1e-8 % | 2 | 1.719704 | agrees
+alpha-comparison | rubidium | -1.5 | -1.493987 | agrees
+alpha-comparison | the same, 1e-8 % | -1 | -1.199236 | agrees
+alpha-comparison | cesium | 5.3 | 5.317265 | agrees
+alpha-comparison | the same, 1e-7 % | 1 | 1.047653 | agrees
+alpha-comparison | 1/alpha from m_p/m_e | 137.035977 | 137.036 | agrees
+alpha-comparison | its error | 0.000064 | 6.378084e-05 | agrees
+strength-reasoned | the measured strength over the chance, less one, 1e-7 | -2 | -1.590228 | agrees
+strength-reasoned | error, 1e-7 | 5 | 4.654312 | agrees
+strength-reasoned | kappa, less one, 1e-7 | 2 | 1.590228 | agrees
+strength-reasoned | c from the measured strength, less one, 1e-10 | 0.9 | 0.9169954 | agrees
+strength-reasoned | error | 1.5 | 1.532444 | agrees
+definitional-identification | light passes no ways | 180.8 | 180.8372 | agrees
+definitional-identification | there and back | 97.5 | 97.5047 | agrees
+strength-place | two passages, 1 in | 18779 | 18778.87 | agrees
+strength-place | four pairs of docks | 34.3 | 34.259 | agrees
+strength-place | the count at one link | 169 | 169.4289 | agrees
+strength-reasoned | kappa = 2/pi | 87.2 | 87.23983 | agrees
+strength-reasoned | half as often | 274 | 274.072 | agrees
+strength-reasoned | a clock | 174 | 174.4797 | agrees
+strength-reasoned | two bits to a swap | 193.8 | 193.7982 | agrees
+strength-reasoned | the halves distinguished | 68.5 | 68.518 | agrees
+strength-rivals | e^2 | 1722 | 1722.045 | agrees
+strength-rivals | flux | 861 | 861.0226 | agrees
+strength-rivals | clock | 174 | 174.4797 | agrees
+strength-rivals | rapidity | 87.2 | 87.23983 | agrees
+strength-rivals | alpha/pi | 43.6 | 43.61991 | agrees
+strength-rivals | a cycle | 21.8 | 21.80996 | agrees
+strength-rivals | alpha/3 | 45.7 | 45.67867 | agrees
+strength-rivals | the spin's qubit | 111.9 | 111.8894 | agrees
+strength-rivals | the square | 11.7 | 11.70624 | agrees
+strength-rivals | the sign for certain | 8.3 | 8.292703 | agrees
+strength-rivals | what light records in one crossing | 274.07 | 274.0696 | agrees
+strength-rivals | back beside not | 136.036 | 136.036 | agrees
+strength-rivals | sine | 137.0348 | 137.0348 | agrees
+strength-rivals | tangent | 137.0384 | 137.0384 | agrees
+strength-rivals | two light bodies | 137.0369 | 137.0369 | agrees
+share-count | at one bit | 104.64 | 104.6431 | agrees
+share-count | the object itself | 137.04 | 137.036 | agrees
+share-count | every order recorded | 162.8 | 162.8482 | agrees
+definitional-identification | each photon whole, 1/alpha(0) | 197.8 | 197.7889 | agrees
+definitional-identification | the phase lost within | 240 | 237.6457 | agrees
+sure-link | one photon at a time, a helium ion, % | 1.4 | 1.443649 | agrees
+strength-rivals | the bits of the docks | 9.95 | 9.950761 | agrees
+strength-rivals | the closest, 1e4 errors | 4 | 4.343662 | agrees
+strength-rivals | at 274, e-folds | 49 | 48.73713 | agrees
+strength-rivals | gravity weaker, power of ten | 42 | 42.33253 | agrees
+strength-rivals | at 1722, e-folds | 560 | 563.7117 | agrees
+share-count | the electron's pairs | 10.8 | 10.82634 | agrees
+share-count | the muon's | 9.7 | 9.694944 | agrees
+share-count | the tau's | 9.1 | 9.095998 | agrees
+share-count | the difference | 1.13 | 1.131214 | agrees
+alpha-comparison | the muon's mass low by, 1e3 errors | 7.6 | 7.580596 | agrees
+read-letters-graded-support | eight more records at the qutrit | 132.4 | 132.3705 | agrees
+read-letters-graded-support | each at sqrt3 | 129.2 | 129.1516 | agrees
+sure-link | hydrogen, one electron in 137, keV | 3.7 | 3.728939 | agrees
+sure-link | hydrogen, eV | 13.6 | 13.60569 | agrees
+nine-records | the way without an interchange as one more | 117.1 | 117.076 | agrees
+nine-records | the same for the 28 odd ones alone | 130.4 | 130.3742 | agrees
+174 numbers: 174 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

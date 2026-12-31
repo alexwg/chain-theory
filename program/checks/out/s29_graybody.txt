@@ -1,0 +1,8 @@
+holes-no-gravitons | power, real scalar | 7.44e-5 | 7.438318e-05 | agrees | G^2 M^2 P
+holes-no-gravitons | power, neutrino, two states | 8.18e-5 | 8.183209e-05 | agrees | G^2 M^2 P
+holes-no-gravitons | power, photon | 3.36e-5 | 3.363839e-05 | agrees | G^2 M^2 P
+holes-no-gravitons | power, gravitons | 3.84e-6 | 3.836768e-06 | agrees | G^2 M^2 P
+holes-no-gravitons | power of the photon alone | 3.364e-5 | 3.363839e-05 | agrees
+horizon-acts | entropy of the photons for each bit that the horizon loses | 1.50 | 1.500264 | agrees
+horizon-acts | the same with gravitons | 1.485 | 1.484692 | agrees
+7 numbers: 7 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

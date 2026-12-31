@@ -1,0 +1,67 @@
+static-wave | bending at v=0.1 | 202.000 | 202 | agrees
+static-wave | bending at v=0.3 | 24.222 | 24.22222 | agrees
+static-wave | bending at v=0.6 | 7.556 | 7.555556 | agrees
+static-wave | bending at v=1 | 4.000 | 4 | agrees
+static-wave | bending at the Sun's limb, arcsec | 1.751 | 1.75119 | agrees
+static-wave | Mercury, arcsec a century | 42.98 | 42.98047 | agrees
+static-wave | S2, arcmin an orbit | 12.2 | 12.19485 | agrees
+static-wave | signal to Saturn, us | 264 | 264.8543 | agrees
+static-wave | shadow, micro-arcsec | 53 | 53.27149 | agrees
+static-wave | geodetic, Gravity Probe B, mas a year | 6604 | 6603.876 | agrees
+static-wave | dragging | 40.8 | 40.81098 | agrees
+static-wave | toward the guide star | 39.1 | 39.05864 | agrees
+static-wave | nodes of LAGEOS and LARES-2 | 61.4 | 61.36717 | agrees
+static-wave | pulsar B, degrees a year | 5.07 | 5.074005 | agrees
+static-wave | satellite behind a far clock in one turn | 9.42 | 9.424778 | agrees
+static-wave | height of the throw | 2.23 | 2.229783 | agrees
+static-wave | thrown clock behind by | 4.25 | 4.252487 | agrees
+clocks-light | shift from 3 to 4 | 1.2247 | 1.224745 | agrees
+clocks-light | shift from 3 to 6 | 1.4142 | 1.414214 | agrees
+clocks-light | shift from 3 to 12 | 1.5811 | 1.581139 | agrees
+clocks-light | shift from 3 to 50 | 1.6971 | 1.697056 | agrees
+clocks-light | from 10 to 20 | 1.0607 | 1.06066 | agrees
+clocks-light | small field, 3 to 4 | 1.0833 | 1.083333 | agrees
+clocks-light | small field, 3 to 50 | 1.3133 | 1.313333 | agrees
+clocks-light | square root, 3 to 6 | 1.1892 | 1.189207 | agrees
+clocks-light | 3 to 12 | 1.2574 | 1.257433 | agrees
+clocks-light | ratio of the slopes | 1.80 | 1.804035 | agrees
+clocks-light | its error | 0.12 | 0.1181931 | agrees
+clocks-light | Fermat's | 1.81 | 1.813362 | agrees
+clocks-light | Einstein radius | 1.6 | 1.6 | agrees
+gem | light over gravity, 10^42 | 4.16558 | 4.165584 | agrees
+gem | by the measured G, the mean of CODATA and NIST | 4.16565 | 4.165645 | agrees
+gem | its error | 0.00009 | 9.361882e-05 | agrees
+classical-tests | side of a bit, Planck lengths | 1.67 | 1.665109 | agrees
+classical-tests | side of a bit, m | 2.69e-35 | 2.691241e-35 | agrees
+classical-tests | acceleration of Lambda | 5.4e-10 | 5.449649e-10 | agrees
+classical-tests | against 2 pi a0 | 28% | 0.2772178 | agrees
+classical-tests | term of Lambda at 1e+11 suns | 1.1e-15 | 1.098907e-15 | agrees
+classical-tests | term of Lambda at 1.5 suns | 4e-21 | 4.256048e-21 | agrees
+classical-tests | pull toward the mean | 5.3e-18 | 5.33944e-18 | agrees
+waves-energy | far zone, m | 1e26 | 9.521651e+25 | agrees
+waves-energy | decay of the double pulsar, 10^-12 | -1.24781 | -1.24781 | agrees
+waves-energy | power, W | 2.4e25 | 2.362576e+25 | agrees
+waves-energy | kinetic energy, J | 2.5e41 | 2.509066e+41 | agrees
+waves-energy | the geometry's entry, J | -5.0e41 | -5.018132e+41 | agrees
+waves-energy | background of the pulsars | 4e-9 | 3.623465e-09 | agrees
+waves-energy | waves of the perturbations | 2e-22 | 1.903554e-22 | agrees
+holes-no-gravitons | Page's total | 2.01e-4 | 0.00020108 | agrees
+holes-no-gravitons | share, percent | 81.4 | 81.36065 | agrees
+holes-no-gravitons | share, percent | 16.7 | 16.72966 | agrees
+holes-no-gravitons | share, percent | 1.9 | 1.909688 | agrees
+holes-no-gravitons | with gravitons | 3.748e-5 | 3.748e-05 | agrees
+holes-no-gravitons | life of a solar mass, years | 1.29e67 | 1.290889e+67 | agrees
+holes-no-gravitons | with gravitons | 1.16e67 | 1.158632e+67 | agrees
+holes-no-gravitons | every particle | 4.4e-3 | 0.00438228 | agrees
+holes-no-gravitons | gravitons would add | 0.09% | 0.0008762562 | agrees
+holes-no-gravitons | longer | 11% | 0.1141498 | agrees
+holes-no-gravitons | bits a second, a solar mass | 248 | 247.64 | agrees | power over T ln2
+holes-no-gravitons | photon and one neutrino near the greatest spin | 4.7e-3 | 0.00470833 | agrees
+holes-no-gravitons | gravitons there | 0.101 | 0.1012992 | agrees
+holes-no-gravitons | their share | 96% | 0.9555849 | agrees
+holes-no-gravitons | less by a factor | 22 | 22.51489 | agrees
+holes-no-gravitons | their share without spin | 10% | 0.1024546 | agrees
+clicks | one quantum of the bar, J | 7e-32 | 6.62607e-32 | agrees
+clicks | noise in strain | 3e-42 | 2.70277e-42 | agrees
+clicks | chance of one quantum | 37% | 0.3678794 | agrees
+66 numbers: 66 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

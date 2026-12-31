@@ -1,0 +1,9 @@
+reactions | barrier of p = 2, over the energy that tears one | 1.49 | 1.489248 | agrees
+reactions | barrier of p = 3, over the energy that tears one | 0.85 | 0.8531548 | agrees
+reactions | barrier of p = 4, over the energy that tears one | 1.79 | 1.787788 | agrees
+reactions | barrier of p = 5, over the energy that tears one | 1.46 | 1.456546 | agrees
+reactions | two molecules through a square, kcal/mol | 146 | 146.25 | agrees
+reactions | three through a hexagon | 84 | 83.70054 | agrees
+reactions | tearing one | 97 | 97.40956 | agrees
+reactions | a free atom and a molecule | 15 | 14.79791 | agrees
+8 numbers: 8 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

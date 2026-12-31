@@ -1,0 +1,222 @@
+label	kind	number	title	Lean	theorems	what Lean covers or leaves out	a script or an exact small case
+prop:readcap	proposition	1	Measurement bound	none		Lean has another road to the line d1 d2 <= 6 (Coupling.readers_reproduce_the_bound); the paper's own road is not in Lean	yes
+prop:act	proposition	2	Swap	part	QM.outcomes_orthogonal, QM.outcomes_complete, QM.swaps, QM.absorbing_ends, QM.ghz_effect_no_pairing, Swap.main	(i)'s outcomes, at ranks 2 to 4, and what a swap keeps; not that nothing else is a swap, nor (ii) to (iv)	yes
+thm:known	theorem	3	Knowability	part	QM.envariance	of (d), that nothing at one end tells a pair's directions apart and that k of m of them weigh k of m, at ranks 2 to 4; not the step from alike to equally likely, nor (a) to (c)	yes
+thm:record	theorem	4	Records	part	Records.only_one, Records.the_average, Records.the_mean, Records.tower, Records.weight, QubitRecords.a_qubit_measured	that there is one map at most, for every algebra of records and at every dimension, and that the average over the changes which no record registers is one; that the projectors of the algebra tell its elements apart is a hypothesis; not that every prediction is made by it	no
+prop:sprinkling	proposition	5	Sprinkling	none			yes
+prop:size	proposition	6	Size	none		Part R names it as a step (Inputs.Step.unitOfArea)	yes
+prop:motion	proposition	7	Motion through a swap	whole	Motion.made_eq, Motion.outcome_turns, Motion.einstein, Motion.chance_concurrence, Motion.at_a_link, Motion.chances_add_up		no
+prop:anyplace	proposition	8	Unmeasured swaps	none			yes
+prop:type	proposition	9	Ends	none		Lean has the parity of intermediate qubits on a line (QM.relay_parity), which is near by	yes
+lem:ends	lemma	10	The ends	part	Spacetime.like_ends_sl, Spacetime.like_ends_gl, Spacetime.ket_bra_gl, Color.valence	the invariants of two ends at d = 2, 3, 4 and of three to five at d = 3	yes
+lem:count	lemma	11	What a count needs	part	Insertions.complete, Insertions.fewest, Insertions.open_color	which ends a pairing needs, that none begins before the fewest insertions, and one that no insertions complete; not that a count begins there	no
+thm:kept	theorem	12	Conservation	part	Kept.unrecorded_turn, Kept.recorded_range, Kept.turned_sum, Kept.behind_a_surface	(i), for turns in equal steps, with the bound that a recorded range leaves, and (ii); that the turned swaps add rests on Theorem "Knowability"(c)	no
+lem:core	lemma	13	The core	part	Swap.core_lemma	a loop of three slots at sites of three levels or more is three qutrits; not the enumeration of loops	yes
+prop:generations	proposition	14	Bodies	part	Leptons.three_generations, Leptons.one_doublet	every filling of the core; not that a body has this core	yes
+prop:spin	proposition	15	Spin	whole	Leptons.spin_half, Leptons.rotation_by_two_pi, Leptons.rest_letter, Leptons.rest_letter_two, Leptons.rest_letter_two_exists, Leptons.dirac_algebra		no
+prop:charge	proposition	16	Charge	part	Leptons.charge_register, Leptons.commutant_scalar, Leptons.join_pairing	the charge on the measured ends of two docks; not the vertex	yes
+prop:neutral	proposition	17	One measurement	part	Insertions.only_majorana, Insertions.no_dirac, Insertions.second_order, Leptons.rest_letter_iff, Leptons.body_iff	the pairings of one dock and the two insertions; not that such a body is measured at one dock	no
+prop:one-sign	proposition	18	One sign	none			yes
+prop:quarkcharge	proposition	19	Quark charges	part	Leaves.rows, Charge.quantization, Charge.bodies	the charges and the orientations at the leaves; not that these are the balanced ones, nor where the record runs	yes
+prop:anomalyfree	proposition	20	Charges from anomaly freedom	whole	Charge.anomalies, Charge.anomaly_free, Charge.quantization		no
+thm:particles	theorem	21	Which particles exist	none		Lean has the counts behind the four lemmas on which its proof rests (WhichParticles)	yes
+prop:ticks	proposition	22	Ticks	none			yes
+prop:strand	proposition	23	Level	none		Part R names it as a step (Inputs.Step.strand)	yes
+cor:mass	corollary	24	Every mass	part	Insertions.insertions, Insertions.boson_masses, Insertions.one_higgs, Insertions.more_higgs	the fewest insertions, the masses of the W and the Z at tree level, and the Higgs boson's couplings; not that a count is not zero	no
+prop:mass	proposition	25	Mass identity	part	Leptons.leading_order, Muon.muon_mass, Inputs.Result.muon	the leading order and the number for the muon; the cloud's factor stands as a named step	no
+prop:strongcp	proposition	26	Strong phase	part	Quarks.determinants_negative	the signs of the two determinants	yes
+prop:mirrors	proposition	27	Conjugates	none		Lean has a step behind it: on the walk, a body with a mass and without its conjugate has no light cone, and the whole walk has one (Mirrors.bodies_alone, two_energies, cone)	no
+prop:area	proposition	28	Area law	none		Part R names it as a step (Inputs.Step.areaLaw) and draws G = a/4 ln 2 from it (Inputs.Result.newton)	yes
+lem:ticks	lemma	29	Coupling of the ticks	part	Kept.ticks, Kept.only_closed_ways	the coupling through the momentum and the angular momentum at the free slots; not the size of the rest	yes
+prop:equivalence	proposition	30	Equivalence	part	Kept.one_mass, Kept.moved_keeps, Kept.ticks, Leptons.rest_mass	that the energy at rest is what a momentum carries in motion and what a mode of the ticks couples to, for any parts; the lemmas on carriers are taken from the paper	no
+prop:last	proposition	32	Final horizon	part	Cosmology.horizon_pairs, Cosmology.lambda_value, Cosmology.horizon_bits, Inputs.Result.cosmological_constant	the numbers, and the count with its steps named	no
+lem:s-closed-lines	lemma	S1.3	Closed lines	part	Lines.closed_lines, Frames.falling	(i) at one full qutrit for any three operators, (iii) up to five ends	yes
+lem:s-parts	lemma	S1.5	What a part of the pairs contributes	whole	Passings.passings, Passings.ways_of_links		no
+lem:s-passed-asked	lemma	S1.6	A part enters as a share or by its ways	part	Steps.ways_add, QM.outcomes_orthogonal	(ii); (i) and (iii) rest on theorems from the books	no
+lem:s-one-swap	lemma	S1.7	What one swap finds	part	Leptons.terms, Leptons.first_powers, Pairs.pairs_distinguished, Pairs.complete	that two ends have d1 d2 pairs which add up to the identity, and the counts; not the rule	yes
+lem:s-lorentz	lemma	S2.20	Lorentz group at a qubit end	part	Leptons.pair_lorentz, Leptons.ket_bra_pairing_scalar, Leptons.ket_ket_pairing_zero, Leptons.bra_bra_pairing_zero	the algebra at a qubit; not the double cover nor the ends of rank three and four	no
+cor:s-weights	corollary	S2.15	Weights of placements	none			no
+cor:s-passage	corollary	S2.16	Passage	part	Leptons.hub_passes_no_pair, Leptons.dressing_by_passage	at the lepton networks	yes
+a:cor:s-qudit	corollary	S2.2	A qudit	none			yes
+a:cor:s-distill	corollary	S2.3	Distilling	part	Shares.each_weight_is_one, Pairs.complete, Pairs.chances_add_up, QM.outcomes_orthogonal	that weights which add up to their number and are one at most are each one, and that the full pairs of any two ends add up to the identity; not that the pair which is left is the one that was found	no
+a:cor:s-read	corollary	S2.4	A measurement	part	Coupling.end_rule, Coupling.fixesFar_iff_le	(iii) and (iv) as ranks	yes
+a:cor:s-known	corollary	S2.5	The known and the commutator records	part	Coupling.weyl_sign, Coupling.commutator_records	the sign and the three commutator records	no
+a:cor:s-single	corollary	S2.6	A single copy	none		Lean has that swaps keep it (Swap.simple_swap)	no
+a:lem:s-matching	lemma	S2.7	The gauge transformations of an end	part	Coupling.matching_group_orders	the orders 32 and 384	no
+a:thm:s-pairket	theorem	S2.8	The pair ket and the amplitude level	part	Even.only_the_pair_ket, Even.pair_ket_kept, Even.amplitude_level, Even.compose	all clauses at every d from 2 on, for a state that every change of basis leaves as it is; not that what the average leaves, each change leaves	no
+a:lem:s-join	lemma	S2.18	The join is unitary	part	Coupling.join_probability, Qubits.two_swaps_find_nothing	the probability 1/6, and that a product of two unitaries is one; not that uniform means unitary	no
+a:lem:s-commutant	lemma	S2.24	The commutant	part	Coupling.commutant_dimension	the dimension three at d = 2 and 3	yes
+a:thm:s-readout	theorem	S2.25	The unique readout	whole	Even.only_the_trace	the unit and that no direction weighs more are hypotheses, as in the theorem	no
+a:lem:s-carry	lemma	S2.36	What measurements carry	none			no
+lem:s-found-pair	lemma	S2.28	What a found pair leaves open	part	Apart.places_apart, Apart.no_more_than_levels, Apart.left_open	(i), with real directions for its last clause, and the numbers of (iii); not the average of (ii)	no
+lem:s-found-site	lemma	S2.29	What the found pairs leave of a site	part	Frames.found_site_bits, Frames.three_singlets, QM.outcomes_orthogonal_24	(ii)'s chances and bits, and that two choices excluded exclude the third	yes
+a:lem:s-readrule	lemma	S2.34	The measurable types	whole	Coupling.selection_under_measurement_bound	the measurement bound is a hypothesis	no
+lem:s-docks	lemma	S11.2	Two docks	part	Leptons.signs_balance, Leptons.rest_letter_iff, Leptons.rest_letter_traceless, Leptons.body_iff	that a matrix beta exists just for an even number of docks, half of each sign, for every number; not the forms that carry it	no
+lem:s-vector	lemma	S11.5	Equivalent representations at the two docks	part	Apart.alike_at_rest	that the two blocks are of one size and the two actions equivalent; that a matrix beta which commutes with the rotations acts on the blocks alone is reasoned	no
+lem:s-acts	lemma	S3.6	What swaps keep	part	Swap.degree_swap, Swap.length_swap, Swap.ends_swap, Swap.hubs_swap, Swap.darkness_never_falls, Swap.core_protected, Swap.networks_kept	(i), (ii), (iv), (v), and (vi); not (iii) and (vii)	yes
+lem:s-no-more-bits	lemma	S2.10	Every bit is held by a pair	none			no
+lem:s-everything	lemma	S2.11	Swaps find pairs	part	Pairs.full, Pairs.complete, Pairs.chances_add_up, Pairs.cyclic_shifts, Pairs.two_places, Pairs.one_left_over	(i) whole, for any two ends and any state, and (iii)'s parity; (ii) is reasoned	no
+lem:s-outcomes	lemma	S4.1	The swap's outcomes	part	QM.outcomes_orthogonal, QM.outcomes_complete, QM.outcomes_are_pairs	at ranks 2 to 4, for the displacements	no
+thm:s-frames	theorem	S4.6	Average over bases	part	Coupling.commutant_dimension	one case	yes
+thm:s-place	theorem	S4.12	Where records lie	none		Lean has where the lepton clouds are cut (Leptons.cut_placement), not why	yes
+lem:s-unread	lemma	S4.15	An unmeasured link	part	Coupling.readout_dimension	the 24 of an unmeasured arm and the 36 of a measured one, as used	no
+lem:s-hub-direction	lemma	S19.5	What a hub lets through	part	Frames.passages, Lines.ends_add_up_4, Lines.ways_of_a_turn	the ranks of (i) and (ii) and the ways of a turn in (iii)	no
+lem:s-told-order	lemma	S11.24	The order of two whole changes gives no handedness	part	Neutrinos.eta_order, Passings.nine_shifts, Passings.open_shifts	(i), (ii), and the bounds of (iii); not (iv)	no
+lem:s-one-turn	lemma	S11.26	A turn at a full qutrit	whole	Lines.ends_add_up, Lines.ends_overlap, Lines.one_way_step, Lines.mean_one_way, Steps.even_ends, Steps.exchange_turns, Steps.mirror_turns, Steps.no_two_ways, Passings.one_end_even, Passings.two_ends_alike		no
+lem:s-turn-on	lemma	S11.28	A turn moved on by one end	part	Lines.ends_add_up	(ii)	yes
+lem:s-ring-site	lemma	S11.32	A ring is one site	part	Lines.ring_is_a_site, Lines.step_counts, Lines.nine_is_one_and_eight	(i) whole, the counts of (ii) to (iv)	no
+lem:s-alike	lemma	S6.16	A value that no pair holds is the same for all parts	part	Apart.alike, Apart.two_parts	(ii); (i) is reasoned	no
+lem:s-together	lemma	S6.3	When outcomes are independent	part	Apart.apart	(ii)'s product of the weights, before any power is taken; (i) and (iii) are reasoned	no
+lem:s-one-pair	lemma	S6.5	One pair at a time in a slot	none			yes
+lem:s-told-ends	lemma	S6.7	What swaps find at the ends of a thing	none			yes
+lem:s-one-more	lemma	S6.9	Two ways that nothing weighs are equally likely	part	Rules.no_bits_recorded, Rules.means	that every rational chance but one half records bits; not that no other thing weighs the two	no
+lem:s-two-acts	lemma	S6.11	What two swaps share	part	Steps.share_nothing, Steps.cut_is_product, Qubits.one_copy, Frames.no_mixed_answer, Lines.out_eq, Lines.out_halves, Lines.along_bounds	(i), (iii), (iv)'s chances, and (ii) at a (3,3) link; not the bits	yes
+lem:s-told	lemma	S6.13	Nothing recorded is lost	whole	Found.different, Found.stays_different, Found.no_other_outcome, Found.directions_left, Found.directions_of_a_mass	a change whose outcome is kept enters as one that keeps all overlaps	no
+lem:s-swap-gleason	lemma	S6.19	Gleason's theorem for swaps	none			yes
+lem:s-one-number	lemma	S6.20	Uniqueness of the chain functional	part	Shares.no_zero_falling, Shares.no_zero_rising, Shares.one_exponent, Even.unrecorded_frames	the factor c(r): that it is nowhere zero, and that one exponent serves all parts; not Gleason's theorem	no
+lem:s-two-counts	lemma	S6.21	States and outcomes	none			yes
+lem:s-shares	lemma	S6.23	Shares	part	Shares.few_records	(iii); not (i) and Hoeffding's bound in (ii)	no
+lem:s-unread-change	lemma	S6.28	Unmeasured changes	none			yes
+lem:s-place-hops	lemma	S7.3	A position from its hops	part	Spacetime.interval, Spacetime.sl2_keeps_interval, Spacetime.stays_hermitian	(iii)	no
+lem:s-coming-back	lemma	S5.4	The second law as an equality	none			yes
+lem:s-forgotten	lemma	S5.6	Forgotten and recorded again	none			no
+lem:s-two-times	lemma	S5.7	The second law between any two times	none			no
+lem:s-far-ties	lemma	S9.22	Correlations at a distance from near pairs	none			no
+a:lem:s-center	lemma	S10.3	The acting center	part	Coupling.Q_on_link, Coupling.Q_central, Coupling.center_one_dimensional, Coupling.Q_is_six_i_Y, Measurements.letter_is_a_number, Measurements.letter_zero	whole at (2,3); at other dimensions, the number d2 - d1 alone	no
+a:cor:s-quantization	corollary	S10.4	Charge quantization	whole	Charge.quantization, Leaves.quantization		no
+a:thm:s-stabilizer	theorem	S10.5	The stabilizer of the pair ket	whole	Coupling.action_rank, Coupling.stab_independent, Coupling.stab_annihilates, Coupling.stab_center_one_dimensional		no
+a:lem:s-conserved	lemma	S10.7	The conserved net number	part	Charge.weights_line, Leptons.ward_uniform	its core at the dimensions used	no
+a:thm:s-ward	theorem	S10.8	The Ward identity and the dressing per unit	part	Leptons.ward_uniform	for the lepton networks, not for the 172 records	yes
+lem:s-guard	lemma	S11.15	The handedness protects the core	part	Swap.core_protected_lepton	(iv) on the lepton networks	no
+lem:s-one-core	lemma	S11.17	One core ring	part	Steps.other_cores, Steps.rings_close, Steps.three_ways	that on the two other networks the charge is not defined, on all of their orientations	yes
+lem:s-pieces	lemma	S11.20	The pieces	part	Leptons.hub_forced	at a corner of the core; not the enumeration of the pieces	yes
+lem:dim-four	lemma	S11.38	Dimension four in bodies	part	WhichParticles.hubs_have_four	that every hub has four levels and what the others add, from the count of loops, at every size	yes
+lem:s-three-kinds	lemma	S11.46	Two measurements distinguish three kinds of bodies	none			yes
+lem:s-like-ends	lemma	S12.3	The sign from a pair of like ends	none		Lean has the order's sign at a qubit (Leptons.order_sign), which is near by	yes
+lem:s-doublet	lemma	S13.2	One doublet	whole	Leptons.one_doublet	the pieces up to intermediate qubits	yes
+lem:s-leaves	lemma	S13.8	Leaves	part	Leaves.quantization	one clause	yes
+lem:s-corners	lemma	S13.6	The weak dock	part	Leaves.t3_form, Leaves.agreement_one_string, Leaves.agreement_no_string, WhichParticles.forms_agree	the one form of T3 among the 125, and where the two forms of Q agree, on every orientation; not where a record runs	yes
+lem:s-balance	lemma	S13.4	Balance	whole	Balance.main		no
+lem:s-flip-swap	lemma	S13.12	A flip is a swap with its $W$	part	Lines.flip_is_swap, Lines.like_ends_qubit, Lines.like_ends_qutrit, Steps.flip_on_bras, QM.swap_2	(i), (ii), (iii) for all 64 choices, and (v); (iv) follows from them	no
+prop:forms	proposition	S13.23	What distillation forms	part	Swap.degree_swap, Swap.qudits_swap	what swaps keep; not which networks are reached	yes
+prop:sterile	proposition	S13.27	Sterile networks	none			yes
+lem:s-dark-stay	lemma	S13.31	Swaps and bodies	part	Swap.degree_swap, Swap.hubs_swap, Swap.core_protected	what swaps keep: every degree, the hubs where no ququart takes part, and the core; not that the four links of a swap have one rank, nor the flips	yes
+lem:s-lone-dark	lemma	S13.32	One link of rank three	part	WhichParticles.weights, WhichParticles.one_direction	the weights at the site, and the one direction that is left; not that the turn of a ring changes nothing	yes
+lem:s-only-docks	lemma	S13.33	Bodies open at two docks alone	part	WhichParticles.loops_two_docks, WhichParticles.even_qutrits, WhichParticles.forty_five, WhichParticles.thirty_six	the counts at every size; not the shapes of the networks	yes
+lem:s-three-parts	lemma	S13.34	Bodies with a dark doublet	part	WhichParticles.loops_from_slots, WhichParticles.corners_are_qutrits, WhichParticles.ways_of_bodies	(ii)'s loops, qutrits, and ways, at every size; not the weak dock, nor how the parts hang	yes
+lem:soft	lemma	S14.2	Coupling at the ends	part	Kept.only_closed_ways, Kept.only_uniform, Kept.at_the_free_slots, Kept.total_charge, Leptons.hub_passes_no_pair, Leptons.hub_forced, Leptons.lemma1_fills_the_core	on every connected network, that phases act through closed ways alone and a change of basis through the free slots, and the bound kr; not the size of the flux through a closed way	no
+cor:ququart-pairs	corollary	S14.6	Ququart pairs	none			yes
+a:thm:s-config	theorem	S15.3	The configurations under the derived bounds	part	Coupling.configuration_unique, Coupling.selection_under_measurement_bound	which one is chosen; not the list of 76	yes
+a:lem:s-twice	lemma	S15.4	Where two measurements of light meet	part	Frames.passages, Frames.lined_up	the ranks and the 24, and where the planes stand	yes
+a:thm:object	theorem	S15.5	Uniqueness	whole	Coupling.configuration_unique	the measurement bound is a hypothesis	no
+a:lem:s-register	lemma	S15.7	The readout dimension	whole	Coupling.readout_dimension		yes
+a:lem:s-unit	lemma	S15.8	The unit of the readout and of the count	part	Coupling.unit_of_the_count	B(Q, Q) = 1; not the forms compared	no
+a:lem:s-no-plane	lemma	S15.12	The count names no plane	part	Lines.any_two_planes, Lines.only_these, Lines.weight_of_a_full_pair, Lines.three_full_links, Lines.other_names	(i) and (ii), and that the interchange of (iii) is the plain one with other names; not the counts of open states	no
+a:cor:s-records	corollary	S15.14	The records	whole	Coupling.product_count, Coupling.record_count, Coupling.records_orthogonal, Coupling.records_exchange_eigenbasis, Measurements.record_table		yes
+a:thm:s-further	theorem	S15.21	The further records	whole	Coupling.commutators_single, Coupling.commutator_records, Measurements.product_spelling		yes
+lem:s-order-shows	lemma	S15.23	Where an order shows	none			yes
+a:lem:s-sectors	lemma	S15.25	The sizes of the eigenspaces	whole	Coupling.sectors, Coupling.sector_polynomials		no
+a:thm:s-gain	theorem	S15.27	The weight rule	part	Coupling.weight_factors, Coupling.exchanges_agree_with_pairings, Measurements.product_spelling	the weights on every record and on the four eigenspaces; that the interchanges weigh so enters as a definition	yes
+a:cor:s-gram	corollary	S15.29	The weight as a product	whole	Coupling.record_ways, Measurements.product_spelling		no
+a:thm:value	theorem	S15.34	Value	whole	Coupling.main, Values.alpha_inverse		yes
+lem:s-record-ways	lemma	S15.26	The ways of a record	none			yes
+a:lem:s-crossing	lemma	S15.40	A crossing counts its ways	part	Coupling.main, Coupling.record_ways	the number; not the crossings in time	yes
+lem:s-two-letters	lemma	S15.16	Two operators at one site	part	Quarks.phases, Lines.order_end, Steps.order_end_qubit, Steps.two_letters_step	(i), and the operator and the means of (ii) and (iii); not (iv)	no
+lem:s-order-end	lemma	S15.17	An order is the end at which a product stands	whole	Lines.order_end, Lines.order_end_rest, Lines.one_way_step, Steps.order_end_qubit, Steps.exchange_turns		no
+lem:s-in-out	lemma	S15.18	From one end of a site to another	part	Passings.in_out, Passings.in_out_one_way, Lines.two_ends_4	at a qutrit, and the ratio of (i) at a ququart	no
+lem:s-three-letters	lemma	S15.19	Three operators at one site	whole	Lines.three_letters, Lines.three_letters_order, Lines.three_letters_no_order, Lines.order_is_a_third, Lines.mean_no_turn, Lines.mean_one_way, Lines.three_letters_checked		no
+lem:s-four-ends	lemma	S15.67	Four ends to a node	part	Nets.Tree.four_ends, Nets.Tree.counts	which nodes have four free ends, over all networks without a loop; not that the vacuum asks for four	no
+lem:s-chain-ends	lemma	S15.68	Where a row ends	part	Nets.Tree.counts, Nets.Tree.four_ends, Nets.Tree.same_outside, Steps.trade, Nets.even_nodes, Nets.inner_chain_left_out	(i) whole, and the counts of (ii) and (iii); not that the two weigh alike	yes
+lem:s-open-leaves	lemma	S15.71	What an open network leaves	part	Steps.open_at_rest, Steps.never_open, Nets.open_move	(i) and (ii) at rest, from the Lagrangian given; not (iii)	no
+lem:s-one-qubit-turn	lemma	S15.72	A closed qubit turns under one group alone	whole	Qubits.one_qubit_one_turn, Qubits.vector_commutant, Qubits.doublet_commutant	the list of what a turn can be on three states is a hypothesis, from the books	no
+lem:s-one-way-open	lemma	S15.73	The one step that opens a closed qubit	part	Qubits.steady_level, Qubits.steady_second_order, Qubits.same_letter_other_sign, Qubits.three_open_states, Qubits.dot_square	(i)'s level, (iii)'s sizes, and (iv)	no
+lem:s-w-two-ends	lemma	S15.74	What an exchange with an end of a $W$ leaves	part	Qubits.either_end, Qubits.exchange_is_sixteen, Qubits.open_three_quarters, QM.swap_2	(i) whole, and (iii)'s quarter; not (ii)	no
+lem:s-directions	lemma	S15.59	The number of directions at short lengths	part	Nets.missing_polarizations, Nets.polarizations, Nets.two_polarizations, Steps.directions_from_slope	the equation and the counts of loops; not the integrals	no
+lem:s-beyond-first	lemma	S15.61	The scheme at every order	part	Steps.scheme_constants	(i)'s first two orders	no
+lem:s-read	lemma	S17.2	The measurement of a body	part	Leptons.first_powers, Leptons.dressing_by_passage, Leptons.dressing_by_count, Measurements.measurement_ranks, Measurements.products_needed, Measurements.label_not_recorded	the counts on every filling, the ranks 4, 7, and 9 at one placement, and that one measurement fixes no label at any; not that a measurement brings one operator	yes
+lem:s-mass	lemma	S17.3	The count as a mass	whole	Leptons.rest_mass, Leptons.rest_letter_as_mass_term		no
+lem:s-turn-ways	lemma	S17.8	A turn counts its ways	part	Steps.ways_add, Nets.turn_ways	one side's count, a way's own phase, and (iii)	no
+lem:s-ends	lemma	S17.6	The ends of a full site	part	Lines.ends_add_up, Lines.ends_add_up_4, Lines.ends_overlap, Lines.two_ends_4, Steps.order_end_qubit, Steps.exchange_turns	(i) at d = 2, 3, 4	no
+thm:s-numbers	theorem	S17.13	The numbers of a body	part	Leptons.commutant_scalar	the charge's part	no
+lem:s-step-price	lemma	S17.18	The price of an off-diagonal entry	part	Price.entry_unit, Price.pairings_diagonal, Price.step_gain, Nets.step_price, Nets.three_qubits_fixed	the 4^3 conditions on the coupling's measured ends, 36^3 - 4^3, and 2915/2912; that an entry fixes the third qubit is reasoned	yes
+lem:s-cloud-told	lemma	S17.24	What a count includes of a cloud	part	Leptons.closure, Leptons.cut_placement, Measurements.ends_of_light	which docks take light and where the clouds are cut; not why	yes
+lem:s-whole	lemma	S17.28	Bodies and light are found whole	part	Found.light_alone, Found.nothing_beside_light	(i); (iii) is an input	no
+lem:s-left-out	lemma	S17.29	What a count leaves out	part	Found.light_can_be_fixed, Found.light_alone	which carrier a measurement could fix, and that light alone could be found beside a body at rest	no
+cor:closure	corollary	S17.26	Whole clouds	part	Leptons.closure, Leptons.light_docks, Measurements.ends_of_light, Measurements.letter_zero	for the electron, the muon, and the tau; not for every body	yes
+lem:s-count-inside	lemma	S17.22	Swaps inside and outside a count	whole	Qubits.inside, Qubits.cut_kept, Qubits.outside, Qubits.across		yes
+lem:s-cloud-end	lemma	S17.33	Where a path ends	part	Nets.only_an_exponential, Nets.share_of_a_wave, Nets.share_even	(ii) at whole stretches and (iii)'s algebra; not (i)	yes
+lem:s-cloud-body	lemma	S17.37	Which body ends a cloud	part	Nets.largest_body, Measurements.long_wave, Measurements.neutral_whole, Measurements.ends_of_light	that the largest body has every wave that any of them has, (ii)'s phase, and at which docks light has an end; not (iii)	no
+lem:s-cloud-factor	lemma	S18.3	A cloud multiplies the mass	part	Nets.only_an_exponential, Leptons.cloud_constants, Leptons.share_constants, Muon.muon_mass	the exponential at whole stretches and the constants 3/2 and 3/8; not that light multiplies a mass	no
+lem:s-koide	lemma	S18.9	Koide's ratio from counts	part	Koide.from_counts, Koide.leading, Koide.even_core, Koide.no_whole_numbers, Koide.at_the_counts	(i), with 4/b^3 for its rest, and (ii); not (iii), which rests on Baker's theorem	yes
+lem:s-shared	lemma	S19.9	Shared count	none		Part R names it as a step (Inputs.Step.sharedCount)	yes
+lem:s-root-mean	lemma	S20.2	Root of the mean	whole	Means.root_of_the_mean, Means.cauchy	complex states as real ones of twice the entries	no
+lem:s-planes	lemma	S20.5	Planes that nothing records	whole	Lines.planes_add_up, Lines.unrecorded_link, Lines.both_planes, Lines.both_planes_any_way, Lines.twirl_exchange		yes
+lem:s-step-answers	lemma	S20.12	Outcomes at an off-diagonal entry	whole	Rules.step_answers		no
+lem:s-finds	lemma	S20.13	Joint outcomes	whole	Rules.finds_alike, Rules.finds_entry, Rules.finds_itself		no
+lem:s-held-answer	lemma	S20.7	Held outcomes	part	Qubits.one_copy, Qubits.no_rank_one, Frames.no_mixed_answer	that a two-valued answer is on one copy, at every d; that it keeps the pair of each copy is the hypothesis	no
+lem:s-label-or-color	lemma	S20.16	Label and color exclude each other	whole	Lines.label_or_color, Lines.color_passes, Lines.colors_stay, Lines.letters_order, Lines.colors_leave		no
+lem:s-one-letter	lemma	S20.17	What two measurements record together	whole	Lines.one_letter, Lines.two_ends_mean, Lines.one_question, Steps.one_letter_any		no
+lem:s-one-way	lemma	S20.21	Phase of one swap on one record	whole	Quarks.phases, Passings.one_swap_one_record		no
+lem:s-three-questions	lemma	S20.25	Three unbiased questions	whole	Lines.three_questions, Lines.two_questions, Lines.three_questions_kept, Lines.two_orders_one, Lines.two_ends_mean		no
+lem:s-one-way-all	lemma	S20.28	One sense for every turn	none		Lean has the turn that one step gives on the singlet ring of three qutrits and on the octet ring (Lines.one_way_ring)	yes
+lem:s-no-scheme	lemma	S20.34	A mass without a scheme	part	Steps.scheme_takes_all, Steps.scheme_first, Steps.start_kept, Nets.four_ninths	(i) on series and (ii) order by order; not (iii)	no
+lem:s-no-later	lemma	S20.35	The mass at a sure swap	part	Nets.sure_swap, Nets.mass_length	(i) and (iii)'s length; the rest is analysis	no
+lem:s-gives-takes	lemma	S22.7	What one end gives, the other takes back	none			yes
+lem:s-slot-chance	lemma	S22.9	One photon at a slot	part	Measurements.three_slots	(ii)'s chances; not the maps of (i)	no
+lem:s-junction-events	lemma	S22.11	Ways lost to events at a junction	none		Lean has the color that measurements leave at a junction (Quarks.junction_marginal), which is near by	yes
+lem:s-reads-end	lemma	S26.16	What shuts a measurement out	part	Measurements.one_end_free, Measurements.three_slots	the chances of (i) and (iv); what shuts a measurement out is reasoned	no
+lem:s-light-home	lemma	S26.18	Light from dock to dock	part	Measurements.once_each, Measurements.dock_states, Gravity.exponent, Gravity.newton, Inputs.Result.newton_by_light	(ii)'s 35 states, once each, and (v)'s number; the steps between stand by name in Part R	no
+lem:s-any-matter	lemma	S27.22	The same rate for all matter	none			yes
+lem:s-even-cut	lemma	S27.9	Every cut of a network is uniform	part	Even.side_of_a_cut, Even.outcome_on_a_cut, Even.unrecorded_frames, Even.no_more_directions	(i)'s uniform side, (ii), (iii)'s swap whose bases nothing records, and (iv); not that every allowed change keeps full pairs	no
+lem:s-count-chance	lemma	S27.10	Count and chance	part	Nets.count_and_chance	(ii) for a state that is mixed over sigma's ways	yes
+lem:s-all-cuts	lemma	S27.11	All cuts uniform at once	none			no
+lem:s-boundary	lemma	S27.13	What makes a boundary	none			yes
+lem:s-law-strength	lemma	S27.24	The area law and the strength of gravity	part	Gravity.pure_number, Inputs.Result.newton_by_light	(iii)'s number and the equation with its steps named	no
+lem:s-once-step	lemma	S27.4	One swap and one pair to a hop	part	Nets.one_corner, Nets.one_link_to_a_cube, Nets.links_by_volume, Nets.once, Nets.once_converse, Nets.swaps_to_bits, Nets.firstChances_eq	(iv)'s cube in any dimension and (iii)'s algebra; not (i) and (ii)	no
+lem:s-least	lemma	S27.6	The value of a number that nothing gives	part	Rules.least_or_sure	the last step of (i)	no
+lem:s-none-or-one	lemma	S27.7	Only a sure measurement fixes a thing	whole	Rules.only_a_sure_measurement, Rules.sixteen_answers		no
+lem:s-zero	lemma	S27.33	The sign of the cosmological constant	part	Found.areas, Found.edge, Rules.least_or_sure	(i)'s areas and (ii)'s last step; not (iii)	no
+lem:s-one-map	lemma	S27.44	A history is one linear map	none			yes
+lem:s-record-cone	lemma	S27.46	The cone of a record	none			no
+lem:s-kept	lemma	S27.48	One geometry while an outcome can be undone	part	Shares.History.seldom_undone, Shares.many_histories	(iii), on every finite history; not (i), (ii), and (iv)	no
+lem:s-way-pair	lemma	S30.17	A way and a pair	none			no
+lem:s-closed-count	lemma	S30.18	The count of an uninterrupted measurement	none			yes
+lem:s-like-ways	lemma	S30.20	Pairs of like ways	part	Bounds.all_pairs_count, Bounds.like_pairs_count	(i) and (ii); not (iii)	no
+lem:s-light-way	lemma	S30.23	One crossing, one passage	part	Found.as_a_logarithm, Found.to_the_crossing	that passages which go by the ratio alone add as a logarithm, and the two parts of the way to the final horizon; not one passage to a crossing	no
+lem:s-even-way	lemma	S30.25	Equal chances along the path	none			yes
+lem:s-told-once	lemma	S30.26	Light that is recorded once	part	Found.recorded_once, Found.each_part_alike, Found.all_the_outcomes, Found.not_a_each_time, Found.one_state_of_waves, Found.as_a_logarithm	(i), (ii)'s sum of amplitudes, and (iii)'s passages; not (iii)'s waves	no
+lem:s-left	lemma	S34.9	What the end of inflation records	none		Part R names it as a step (Inputs.Step.eachPlacement)	no
+lem:s-finds-nothing	lemma	S34.11	Chances independent of the state	whole	Qubits.finds_nothing, Qubits.two_swaps_find_nothing		no
+lem:s-plateau-zero	lemma	S33.7	The plateau's zero	none		Part R draws the number 4 pi 12^8 from its steps by name (Inputs.Result.zero_of_the_plateau)	no
+lem:s-first-web	lemma	S32.11	What the first network contained	none			no
+prop:crossing	proposition	31	Crossing	part	QM.swap_2, QM.swap_3, QM.swap_4	one swap at equal ranks	yes
+lem:s-at-horizon	lemma	S30.6	Nothing marks a horizon	none			no
+lem:s-told-outside	lemma	S30.7	What is recorded outside stays recorded	none			yes
+lem:s-old-hole	lemma	S30.8	A horizon of any age	none			no
+lem:s-finite-hole	lemma	S30.9	A black hole holds finitely many records	none			yes
+lem:s-lined-up	lemma	S32.7	Three full links at a qutrit	part	Frames.passed, Frames.lined_up	the trace, and the algebra over any ordered field; the determinant enters as given	no
+lem:s-loop	lemma	S32.13	Every first network condenses	none			no
+lem:s-no-turn	lemma	S32.16	No frame comes back turned	none			no
+lem:s-share-out	lemma	S33.4	The plateau in counts	whole	Rules.share_out, Rules.share_out_needs_exchange		no
+lem:s-told-end	lemma	S33.17	Why inflation ends	none		Part R names it as a step (Inputs.Step.endsAtZero)	no
+lem:s-where-ended	lemma	S33.18	Where inflation ended	none		Part R names it as a step (Inputs.Step.endsAtZero)	yes
+lem:s-heat-time	lemma	S33.19	The heat takes the least time	none		Part R names what it leaves as a step (Inputs.Step.allHeat)	no
+lem:s-last-horizon	lemma	S33.23	Inflation is over at the first zero	none			no
+lem:s-tick-waves	lemma	S33.14	Where the ticks have waves	none			yes
+lem:s-near-far	lemma	S34.16	Twelve units in each horizon	none		Lean has the sum behind the twelve units alone (Nets.twelve_units)	yes
+lem:s-no-way-in	lemma	S34.4	No carrier meets the relic	none		Lean has the ranks alone (Steps.no_way_in_ranks)	yes
+lem:s-one-ruler	lemma	S39.4	One path, two lengths	part	Gravity.two_lengths, Gravity.horizon_by_the_electron	(i), and the exponent of (ii); not (iii)	no
+lem:s-last-told	lemma	S40.7	A last thing recorded	none			yes
+lem:s-swap-parts	lemma	S41.5	The parts of a swap	part	Passings.order_of_labels	the numbers of (iii)	no
+lem:s-all-or-none	lemma	S41.7	All operators count, or none	whole	Rules.rule_form, Rules.all_or_none, Rules.both_rules, Rules.other_end, Rules.directions_and_orders, Witness.all_or_none_here, Frames.corner_all_or_none		no
+lem:s-bounded	lemma	S41.20	A bounded region has finitely many qudits	part	Bounds.chains_bounded	(i)'s bound on the rows; not (ii)	no
+lem:s-shared-ends	lemma	S26.11	Shared ends	part	Bounds.no_first_shared_end, Bounds.swap_needs_shared_end	(i) and (ii) for pairs by themselves; not with bodies among them; (iii) follows	no
+lem:s-vacuum-qudits	lemma	S26.12	The qudits of the vacuum	none			no
+lem:s-only-records	lemma	S7.13	Only records have positions	none			no
+lem:s-levels	lemma	S15.64	A full site and a field	none			no
+lem:s-one-insertion	lemma	S22.4	One insertion in a nucleon	part	Bounds.odd_insertions	that an amplitude in which one doublet is joined takes an odd number of inserted ends, so none without an insertion; not the least operators of (i), which a script counts, nor (iii)	yes
+lem:s-top-open	lemma	S16.12	The top's string is open	none			no
+lem:s-one-clock	lemma	S33.25	Why the perturbations are adiabatic	none			no
+lem:s-hold-pole	lemma	S17.35	The pole of a record	none			no
+lem:s-names	lemma	S41.22	Names	none			no
+lem:s-even-pure	lemma	S11.30	A uniform and pure turn goes one way	part	Steps.even_ends, Lines.one_way_step, Lines.ring_is_a_site	that a state uniform at the ends and pure goes one way, and that a ring is one site	no

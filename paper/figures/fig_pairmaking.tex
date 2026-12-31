@@ -1,0 +1,66 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[every node/.style={font=\footnotesize},
+  s/.style={draw, circle, line width=0.6pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={s, minimum size=3.4mm}, d3/.style={s, minimum size=4.3mm}, d4/.style={s, minimum size=5.4mm},
+  tk/.style={ctTick, line width=1.1pt}, l/.style={line width=0.8pt}, dk/.style={black!38, line width=2.2pt}, dh/.style={black!38, line width=3.2pt}, dl/.style={black!38, line width=1.7pt},
+  stu/.style={black!40, line width=0.6pt}, new/.style={ctTick!30, line width=6.5pt, line cap=round, line join=round}, trk/.style={draw=black!55, text=black!65}, ph/.style={ctLight, line width=2pt},
+  arr/.style={postaction={decorate}, decoration={markings, mark=at position 0.5 with {\pgftransformxshift{2.4pt}\arrow{Stealth[length=5pt, width=5pt]}}}},
+  cpt/.style={anchor=base, align=center}, pan/.style={anchor=base west}, mv/.style={-{Stealth[length=5.5pt, width=5pt]}, line width=0.9pt}]
+\newcommand{\side}[4]{
+  \begin{scope}[shift={(#2*#3,0)}, xscale=#2]
+  \node[d2] (#1h) at (3.0,0) {2}; \coordinate (#1o) at (3.4,0); \node[d2] (#1u) at (0.5,0.6) {2}; \node[d2] (#1v) at (0.5,-0.6) {2}; \node[d3] (#1A) at (1.65,0) {3};
+  \ifnum#4>1 \node[d3] (#1C) at (1.1,0.4) {3}; \node[d3] (#1B) at (1.1,-0.4) {3}; \fi
+  \ifnum#4>2 \node[d4] (#1H) at (2.35,0) {4}; \node[d2] (#1x) at (2.03,0.64) {2}; \node[d2] (#1y) at (2.67,0.64) {2}; \else \node[d2] (#1H) at (2.35,0) {2}; \fi
+  \end{scope}
+  \draw[stu] (#1h) -- (#1o);
+  \ifnum#4>1 \draw[dk] (#1A) -- (#1B) -- (#1C) -- (#1A); \draw[l] (#1C) -- (#1u) (#1B) -- (#1v); \else \draw[l] (#1A) -- (#1u) (#1A) -- (#1v); \fi
+  \ifnum#4>2 \draw[dh] (#1A) -- (#1H); \draw[dl] (#1H) -- (#1h) (#1H) -- (#1x) (#1H) -- (#1y); \draw[tk] (#1x) -- (#1y); \else \draw[l] (#1A) -- (#1H); \draw[tk] (#1H) -- (#1h); \fi}
+\begin{scope}[on background layer]\fill[ctTick!7, rounded corners=6pt] (-4.25,1.15) rectangle (4.25,-7.18);\end{scope}
+\node[cpt] at (0,0.75) {the vacuum: no measurement distinguishes (a) to (d)};
+\begin{scope}
+\node[pan] at (-4.2,0.2) {(a)};
+\foreach \k/\x in {1/-3.0,2/-2.35,3/-1.65,4/-0.5,5/0.5,6/1.65,7/2.35,8/3.0} \node[d2] (a\k) at (\x,0) {2};
+\foreach \i/\j in {1/2,2/3,3/4,4/5,5/6,6/7,7/8} \draw[tk] (a\i) -- (a\j); \draw[stu] (a1) -- (-3.4,0) (a8) -- (3.4,0);
+\node[cpt] at (0,-0.6) {a row of ticks};
+\end{scope}
+\begin{scope}[shift={(0,-1.62)}]
+\node[pan] at (-4.2,0.5) {(b)};
+\side{bl}{-1}{0}{1}\side{br}{1}{0}{1} \draw[tk] (blu) -- (bru) (blv) -- (brv);
+\begin{scope}[on background layer]\draw[new] (blA.center) -- (blv.center) -- (brv.center) -- (brA.center);\end{scope}
+\node[cpt] at (0,-1.04) {a second row beside it};
+\end{scope}
+\begin{scope}[shift={(0,-3.75)}]
+\node[pan] at (-4.2,0.5) {(c)};
+\side{cl}{-1}{0}{2}\side{cr}{1}{0}{2} \draw[tk] (clu) -- (cru) (clv) -- (crv);
+\begin{scope}[on background layer]\draw[new] (clC.center) -- (clB.center) (crC.center) -- (crB.center);\end{scope}
+\node[cpt] at (0,-1.04) {one more on each side completes a core};
+\end{scope}
+\begin{scope}[shift={(0,-5.88)}]
+\node[pan] at (-4.2,0.5) {(d)};
+\side{dl}{-1}{0}{3}\side{dr}{1}{0}{3} \draw[tk,arr] (dlu) -- (dru); \draw[tk,arr] (drv) -- (dlv); \node[ctTick] at (0,0) {ties};
+\begin{scope}[on background layer]\draw[new] (dlH.center) -- (dlx.center) -- (dly.center) -- cycle; \draw[new] (drH.center) -- (drx.center) -- (dry.center) -- cycle;\end{scope}
+\node[cpt] at (0,-1.04) {one more on each side makes a hub}; \node[cpt] at (-2.6,-0.65) {body}; \node[cpt] at (2.6,-0.65) {conjugate};
+\end{scope}
+\begin{scope}[shift={(0,-9.05)}]
+\node[pan] at (-4.2,1.2) {(e)};
+\side{el}{-1}{0}{3}\side{er}{1}{0}{3} \draw[tk,arr] (elu) -- (eru); \draw[tk,arr] (erv) -- (elv);
+\node[d3,trk] (z1) at (-0.5,1.25) {3}; \node[d2,trk] (q1) at (0.5,1.25) {2}; \node[d2,trk] (q2) at (-0.5,-1.25) {2}; \node[d3,trk] (z2) at (0.5,-1.25) {3};
+\draw[ph,arr] (q1) -- (z1); \draw[ph,arr] (q2) -- (z2); \draw[stu] (z1) -- +(-0.42,0.1) (z1) -- +(-0.15,0.38) (q1) -- +(0.42,0.1) (q2) -- +(-0.42,-0.1) (z2) -- +(0.42,-0.1) (z2) -- +(0.15,-0.38);
+\node[cpt] at (1.6,1.2) {photon}; \node[cpt] at (-1.6,-1.3) {photon};
+\end{scope}
+\begin{scope}[shift={(0,-12.75)}]
+\node[pan] at (-4.2,1.2) {(f)};
+\side{fl}{-1}{0.35}{3}\side{fr}{1}{0.35}{3}
+\node[d3,trk] (y1) at (-0.36,1.2) {3}; \node[d2,trk] (p1) at (0.36,1.2) {2}; \node[d2,trk] (p2) at (-0.36,-1.2) {2}; \node[d3,trk] (y2) at (0.36,-1.2) {3};
+\draw[ph,arr] (flu) -- (y1); \draw[tk,arr] (p1) -- (fru); \draw[tk,arr] (p2) -- (flv); \draw[ph,arr] (frv) -- (y2);
+\draw[stu] (y1) -- +(-0.42,0.1) (y1) -- +(-0.15,0.38) (p1) -- +(0.42,0.1) (p2) -- +(-0.42,-0.1) (y2) -- +(0.42,-0.1) (y2) -- +(0.15,-0.38);
+\node[cpt] at (-2.6,-0.75) {electron}; \node[cpt] at (2.6,-0.75) {positron};
+\node[cpt] at (0,-2.0) {each has a mass, its $67^{2}$ ways to turn back};
+\end{scope}
+\draw[mv] (-1.7,-10.55) -- node[left=2pt] {pair production} (-1.7,-11.25);
+\draw[mv] (1.7,-11.25) -- node[right=2pt] {annihilation} (1.7,-10.55);
+\end{tikzpicture}
+\caption{\label{fig:pairmaking}How light and the vacuum make an electron and a positron, and back. Circles are qudits with their dimensions, blue lines ticks, amber ones the $(2,3)$ pairs of light, and thick gray ones dark links. The core is the ring of three qutrits, and a hub is a ququart. Arrows run from ket to bra ends. (a)--(d)~A row of the vacuum can contain a body and its conjugate, tied at their docks. A halo marks what is new. (e),~(f)~Each photon trades partners with a tie. Backward, this is annihilation (Sec.~\ref{p:reading-pairmaking}).}
+\end{figure}

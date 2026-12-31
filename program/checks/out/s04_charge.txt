@@ -1,0 +1,14 @@
+charge-one-exchange | our own partition (errors) | 0.5 | 0.4804555 | agrees, not found in the passage
+charge-one-exchange | the muon's pairs by the spacelike profile (ppm) | 0.124 | 0.1240114 | agrees
+charge-one-exchange | the hadrons' pairs by the spacelike profile (ppm) | 0.089 | 0.09247172 | agrees
+charge-one-exchange | the spacelike charge at the pole (errors) | +10.1 | 10.21247 | agrees | as above
+agreement | one jump of the count (errors low) | 17 | 16.80275 | agrees
+agreement | one jump at each measurement | 8 | 8.163676 | agrees
+charge-one-exchange | the scale up to which the electron's pairs give MS-bar's charge (m_mu) | 2.30 | 2.300976 | agrees
+charge-one-exchange | the charge of MS-bar at the pole (errors) | +52 | 51.87612 | agrees
+charge-one-exchange | followed photon by photon, the second order (errors) | -211 | -211.2735 | agrees
+agreement | the same | -211 | -211.2735 | agrees
+charge-one-exchange | the electron's pairs below the pole against their polarization (alpha/pi, 5e-5) | 5e-5 | 4.676745e-05 | agrees
+charge-one-exchange | the charge at timelike q^2 = m_mu^2 (errors) | -10.7 | -10.59815 | agrees | the hadrons' part as above
+charge-one-exchange | the mean of the two | -0.3 | -0.1928384 | agrees | the same
+13 numbers: 12 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

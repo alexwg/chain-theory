@@ -1,0 +1,37 @@
+sec:s-known | ways of each direction of the junction | 957 | 957 | agrees
+record-principle-proofs | both copies keep their branch, joined | 0.4709 | 0.4709 | agrees
+record-principle-proofs | the state's | 0.9409 | 0.9409 | agrees
+record-instances | m_p/m_e with the records tied, in errors | 2.3e4 | 22796.5 | agrees
+one-rule-principles | the holonomy lost once | 2.3e4 | 22796.5 | agrees
+charge-one-exchange | the muon with the photon alone (errors) | -275 | -274.9516 | agrees
+charge-one-exchange | the charge at 2 m_mu | 43 | 43.22079 | agrees
+charge-one-exchange | the charge at m_mu/2 | -42 | -42.16738 | agrees
+fixed-unfixed | 1/alpha(0) with the closed letters | 205.6 | 205.554 | agrees
+fixed-unfixed | the trace alone out | 199.8 | 199.8442 | agrees
+fixed-unfixed | the six ways of the link | 34.3 | 34.259 | agrees
+fixed-unfixed | m_p/m_e with eight ways on the string | 1450.8 | 1450.814 | agrees
+fixed-unfixed | m_mu/m_e with eight on each core link | 213.9 | 213.8906 | agrees
+fixed-unfixed | in place of | 206.6 | 206.587 | agrees
+records-operators | the count of m_p/m_e (ppm high) | 18 | 18.39844 | agrees
+records-operators | the proton with the events (errors) | 0.4 | 0.410217 | agrees
+records-operators | kappa as it enters | 0.1021 | 0.102116 | agrees
+records-operators | sin^2 theta_13 | 0.0226 | 0.02256683 | agrees
+records-operators | delta | 264 | 264.4869 | agrees
+records-relation | h(1/3) in nats | 0.6365 | 0.6365142 | agrees
+records-across-dimensions | kappa from the corners over 11/108 | 1.0000 | 1 | agrees, not found in the passage
+ring-where-records-lie | the weight as an amplitude | 0.31 | 0.3142697 | agrees
+ring-where-records-lie | (8/81)/(sqrt2 sin theta_W) | 0.1021 | 0.102116 | agrees
+ring-where-records-lie | bits that any two labels share | 0.11 | 0.1109916 | agrees
+ring-where-records-lie | bits of all three | 1.41 | 1.408856 | agrees
+one-hand | open triples that step forward, back, neither | (216, 216, 216) | (216, 216, 216) | agrees
+ring-where-records-lie | letters that go one way alone | 432 | 432 | agrees
+ring-where-records-lie | one measurement distinguishes a third of a turn from none (in 100) | 93 | 93.30127 | agrees
+records-complete | trace distance at an overlap of 1/12 | 0.866 | 0.8660254 | agrees
+records-complete | overlap of the nine outcomes | 0.083 | 0.08333333 | agrees
+records-scale | a cutoff at twice the pole (%) | 0.24 | 0.2415084 | agrees
+records-scale | at 2 pi times the pole (%) | 0.64 | 0.6403585 | agrees
+records-scale | where a body costs one bit | 9.1 | 9.06472 | agrees
+records-scale | the muon then (%) | 0.77 | 0.76806 | agrees
+which-locality | the chance with the outcome known | 0.854 | 0.8535534 | agrees
+qt-from-pairs | 6 sqrt2 | 8.485 | 8.485281 | agrees
+36 numbers: 35 agree, 0 with another number of the passage, 1 not found there, 0 not printed there, 0 differ

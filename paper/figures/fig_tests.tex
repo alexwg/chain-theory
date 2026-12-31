@@ -1,0 +1,36 @@
+\begin{figure*}[tp]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctHiggs}{HTML}{56B4E9}\definecolor{ctNu}{HTML}{5B2A86}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={inner sep=0pt}, tk/.style={font=\scriptsize, anchor=base}]
+\newcommand{\dfrow}[5]{\fill[#1!15, rounded corners=5pt] (0,#2) rectangle (17.8,#2-0.9); \fill[white] (4.68,#2-0.07) rectangle (10.475,#2-0.83);
+  \foreach \x in {5.015,5.685,6.355,7.025,7.695,8.365,9.035,9.705,10.375} \draw[black!12, line width=0.5pt] (\x,#2-0.07) -- (\x,#2-0.83);
+  \node[font=\footnotesize\bfseries, anchor=west] at (0.2,#2-0.45) {#3};
+  \node[font=\footnotesize\bfseries\boldmath, anchor=base west] at (11.02,#2-0.37) {#4};
+  \node[font=\footnotesize, text=black!60, anchor=base west] at (11.02,#2-0.73) {#5};}
+\node[tk] at (5.015,0.14) {$2026$};
+\node[tk] at (6.355,0.14) {$2030$};
+\node[tk] at (7.695,0.14) {$2034$};
+\node[tk] at (9.035,0.14) {$2038$};
+\node[tk] at (10.375,0.14) {$2042$};
+\node[font=\footnotesize, anchor=base west] at (11.02,0.14) {\textbf{our prediction}\textcolor{black!60}{, and what would speak against it}};
+\dfrow{ctTick}{0}{Gaia, fourth release}{Newton's law for wide pairs of stars}{a stronger pull far apart}
+\path[fill=ctTick, draw=ctTick!65!black, line width=0.4pt, rounded corners=2.4pt] (5.333,-0.57) rectangle (5.685,-0.33);
+\dfrow{ctTick}{-0.99}{DESI, all five years; Euclid}{$w=-1$;\enspace $\Sigma m_{\nu}=\valNuSum{}$~meV}{a changing $w$, or a smaller $\Sigma m_{\nu}$}
+\path[fill=ctTick, draw=ctTick!65!black, line width=0.4pt, rounded corners=2.4pt] (5.333,-1.56) rectangle (6.02,-1.32);
+\dfrow{ctColor}{-1.98}{n2EDM}{no neutron dipole moment near $10^{-27}\,e$\,cm}{one that is seen there}
+\path[fill=ctColor, draw=ctColor!65!black, line width=0.4pt, rounded corners=2.4pt] (4.848,-2.55) rectangle (6.02,-2.31);
+\dfrow{ctNu}{-2.97}{JUNO, with NOvA}{normal order;\enspace $\Delta m^{2}_{21}=\valNuDmA{}\times10^{-5}$~eV$^{2}$}{inverted order, or less than $7.41$}
+\path[fill=ctNu, draw=ctNu!65!black, line width=0.4pt, rounded corners=2.4pt] (4.898,-3.54) rectangle (7.025,-3.3);
+\dfrow{ctNu}{-3.96}{Hyper-Kamiokande}{$\delta=\valNuDelta{}^{\circ}$;\enspace no proton decays}{another $\delta$, or a proton that decays}
+\path[fill=ctNu, draw=ctNu!65!black, line width=0.4pt, rounded corners=2.4pt] (5.685,-4.53) rectangle (9.035,-4.29);
+\dfrow{ctHiggs}{-4.95}{LHC at high luminosity}{no new particle;\enspace $\kappa_{\lambda}=1$}{any new particle}
+\path[fill=ctHiggs, draw=ctHiggs!65!black, line width=0.4pt, rounded corners=2.4pt] (10.495,-5.28) -- (6.522,-5.28) -- (6.522,-5.52) [sharp corners] -- (10.495,-5.52) -- (10.495,-5.6) -- (10.755,-5.4) -- (10.495,-5.2) -- cycle;
+\dfrow{ctNu}{-5.94}{DUNE}{$\delta=\valNuDelta{}^{\circ}$;\enspace normal order}{another $\delta$}
+\path[fill=ctNu, draw=ctNu!65!black, line width=0.4pt, rounded corners=2.4pt] (10.495,-6.27) -- (6.69,-6.27) -- (6.69,-6.51) [sharp corners] -- (10.495,-6.51) -- (10.495,-6.59) -- (10.755,-6.39) -- (10.495,-6.19) -- cycle;
+\dfrow{ctNu}{-6.93}{LEGEND-1000, CUPID}{$m_{\beta\beta}=\valNuMbb{}$~meV:\enspace no signal above $9$~meV}{a signal that needs a larger $m_{\beta\beta}$}
+\path[fill=ctNu, draw=ctNu!65!black, line width=0.4pt, rounded corners=2.4pt] (10.495,-7.26) -- (7.36,-7.26) -- (7.36,-7.5) [sharp corners] -- (10.495,-7.5) -- (10.495,-7.58) -- (10.755,-7.38) -- (10.495,-7.18) -- cycle;
+\dfrow{ctTick}{-7.92}{LiteBIRD}{no waves of gravity from inflation}{$r$ of $0.005$ or more}
+\path[fill=ctTick, draw=ctTick!65!black, line width=0.4pt, rounded corners=2.4pt] (8.532,-8.49) rectangle (9.872,-8.25);
+\end{tikzpicture}
+\caption{\label{fig:tests}The decisive tests of the next years. A bar runs from an experiment's first data, or from its first full set, to the year in which we expect its answer from its plans~\cite{schedules2026}, and an arrow marks one that goes on. What would speak against a prediction (gray) is a value $3\sexp$ or more from ours, and farther than our own uncertainty reaches, or a signal at $5\sigma$ (Sec.~\ref{p:reading-tests}).}
+\end{figure*}

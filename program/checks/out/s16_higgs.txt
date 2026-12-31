@@ -1,0 +1,141 @@
+custodial-symmetry-weak-bosons | the Standard Model's angle at alpha, G_F, M_Z | 0.23122 | 0.2312074 | agrees | before the shift to our charm, bottom, and alpha_s
+custodial-symmetry-weak-bosons | sin^2(M_Z) | 0.23127 | 0.2312703 | agrees
+custodial-symmetry-weak-bosons | errors | 0.7 | 0.6948647 | agrees
+custodial-symmetry-weak-bosons | % | 0.039 | 0.03907449 | agrees
+custodial-symmetry-weak-bosons | the last | 0.23118 | 0.23118 | agrees
+custodial-symmetry-weak-bosons | M_W | 80.361 | 80.36083 | agrees
+custodial-symmetry-weak-bosons | errors | -0.2 | -0.2300826 | agrees
+custodial-symmetry-weak-bosons | % | -0.0022 | -0.002204553 | agrees
+custodial-symmetry-weak-bosons | CDF above ours | 7.7 | 7.731025 | agrees
+custodial-symmetry-weak-bosons | % | 0.09 | 0.09043167 | agrees
+custodial-symmetry-weak-bosons | running width against the pole, MeV | 34 | 34.14323 | agrees
+custodial-symmetry-weak-bosons | M_Z | 91.197 | 91.19737 | agrees
+custodial-symmetry-weak-bosons | errors | 4.7 | 4.687108 | agrees
+custodial-symmetry-weak-bosons | % | 0.010 | 0.0102801 | agrees
+custodial-symmetry-weak-bosons | our error over the experiment's | 2.7 | 2.65 | agrees
+custodial-symmetry-weak-bosons | the top below, errors | 2.0 | 1.991582 | agrees
+custodial-symmetry-weak-bosons | % | 0.48 | 0.4835951 | agrees
+custodial-symmetry-weak-bosons | the share above, errors | 5.5 | 5.470821 | agrees
+custodial-symmetry-weak-bosons | % | 1.0 | 0.9919534 | agrees
+custodial-symmetry-weak-bosons | the share that M_Z asks for | 0.02774 | 0.02773615 | agrees
+custodial-symmetry-weak-bosons | of our error, the share's, MeV | 4.0 | 3.96831 | agrees
+custodial-symmetry-weak-bosons | isospin, 0.75e-5, MeV | 0.6 | 0.6200484 | agrees
+custodial-symmetry-weak-bosons | Al | 0.1465 | 0.146483 | agrees
+custodial-symmetry-weak-bosons | Ac | 0.668 | 0.667656 | agrees
+custodial-symmetry-weak-bosons | Ab | 0.935 | 0.934684 | agrees
+composite-ends | m_e/M_a, 1e-23 | 7 | 6.969272 | agrees
+mass-flip | u/v, 1e-10 | 4.62 | 4.62329 | agrees
+mass-flip | bits | 31.0 | 31.01036 | agrees
+mass-flip | to, % | 0.57 | 0.569955 | agrees
+mass-flip | S = 36^3 - 2^2, ppm | 514 | 514.3812 | agrees
+mass-flip | all of 36^3 | -686 | -685.7535 | agrees
+mass-flip | 36^3 - 8^2 | 2061 | 2061.501 | agrees
+mass-flip | no stored outcome | 4129 | 4128.51 | agrees
+mass-flip | times as much | 2.2 | 2.248457 | agrees
+self-coupling-top | top at 0.1185 and 125.09 | 171.20 | 171.2109 | agrees | our matching lies 0.03 above
+self-coupling-top | at 0.1180 and 125.20 | 171.05 | 171.0627 | agrees
+self-coupling-top | at our bit scale | 171.45 | 171.4564 | agrees
+self-coupling-top | m_H per GeV of the top | 2.1 | 2.075552 | agrees
+self-coupling-top | pole from the measured m_b | 171.2 | 171.1759 | agrees
+self-coupling-top | m_H | 124.5 | 124.4745 | agrees
+self-coupling-top | errors | -9.0 | -8.95298 | agrees
+self-coupling-top | % | -0.49 | -0.4888545 | agrees
+self-coupling-top | m_H with lambda = 1/4 higher by | 30 | 29.64635 | agrees
+self-coupling-top | m_H at the direct top | 128 | 127.9172 | agrees
+self-coupling-top | lambda at M_a, at 172.36 | -0.007 | -0.007415192 | agrees | at 172.60: -0.0089
+self-coupling-top | both conditions, m_H held: the top | 171.18 | 171.1842 | agrees
+self-coupling-top | at M_a: m_H | 131 | 130.7988 | agrees
+self-coupling-top | at M_a: the top | 174.4 | 174.0078 | agrees | 174.4 with one loop of beta at our scale
+self-coupling-top | y_t^2 over e^2 | 1.16 | 1.164129 | agrees
+self-coupling-top | y_t^2 = e^2: top | 165.6 | 165.5455 | agrees
+self-coupling-top | Higgs | 113 | 112.786 | agrees
+self-coupling-top | with the dressing: top | 168.2 | 168.1846 | agrees
+self-coupling-top | Higgs | 118 | 118.3153 | agrees
+self-coupling-top | the ratio to the bottom's at M_a | 73 | 72.6298 | agrees
+self-coupling-top | m_b(m_b) then | 5.0 | 4.997162 | agrees | estimate
+self-coupling-top | mass term stands | 166 | 165.8877 | agrees
+self-coupling-top | no quadratic term | 116 | 115.7808 | agrees
+self-coupling-top | the top's percent for each of its coupling | 0.44 | 0.443518 | agrees
+self-coupling-top | below, errors | 2.2 | 2.159801 | agrees
+self-coupling-top | % | 0.52 | 0.521918 | agrees
+self-coupling-top | pole | 171.53 | 171.5265 | agrees
+self-coupling-top | m_H | 125.18 | 125.1847 | agrees
+self-coupling-top | errors | 1.4 | 1.444388 | agrees
+self-coupling-top | % | 0.079 | 0.0788671 | agrees
+self-coupling-top | m_t/m_b | 59.41 | 59.41086 | agrees
+self-coupling-top | m_b | 4.194 | 4.194013 | agrees
+self-coupling-top | m_b with m_H held | 4.193 | 4.192919 | agrees
+self-coupling-top | m_c | 1.279 | 1.279341 | agrees
+self-coupling-top | m_s | 92.7 | 92.65677 | agrees
+self-coupling-top | v | 246.216 | 246.2162 | agrees
+self-coupling-top | D31 | 2.515 | 2.515202 | agrees
+self-coupling-top | D21 | 7.55 | 7.551603 | agrees
+self-coupling-top | v, errors | -58 | -58.00846 | agrees
+self-coupling-top | v, % | -0.0014 | -0.001413578 | agrees
+self-coupling-top | with the e+e- share: top | 171.33 | 171.3299 | agrees
+self-coupling-top | m_b | 4.185 | 4.184939 | agrees
+self-coupling-top | m_c | 1.274 | 1.274296 | agrees
+self-coupling-top | m_s | 92.3 | 92.30253 | agrees
+self-coupling-top | v | 246.219 | 246.2195 | agrees
+self-coupling-top | D31 | 2.514 | 2.513838 | agrees
+self-coupling-top | D21 | 7.55 | 7.547357 | agrees
+self-coupling-top | m_H at -2.1e-4 | 0.07 | 0.06815721 | agrees
+self-coupling-top | m_H at -3.9e-4 | 0.13 | 0.1267408 | agrees
+higgs-mass-state-art | the dip, 1e-4 | -1.7 | -1.716799 | agrees
+higgs-mass-state-art | its place, 1e17 GeV | 4.4 | 4.361616 | agrees
+higgs-mass-state-art | negative from, 1e16 GeV | 3.2 | 3.093284 | agrees
+higgs-mass-state-art | a lighter top, MeV | 30 | 26.67029 | agrees
+higgs-mass-state-art | errors | 5.3 | 5.329429 | agrees
+higgs-mass-state-art | % | 0.29 | 0.2909998 | agrees
+higgs-mass-state-art | sum of the errors | 0.67 | 0.6681317 | agrees
+higgs-mass-state-art | m_H at the direct top | 127.7 | 127.4355 | agrees
+higgs-mass-state-art | the top's 0.25 | 0.53 | 0.52832 | agrees
+higgs-mass-state-art | its 0.52 | 1.09 | 1.0816 | agrees
+higgs-mass-state-art | error | 1.2 | 1.212023 | agrees
+higgs-mass-state-art | errors from zero | 0.6 | 0.6315789 | agrees
+top-miss | the direct mass above ours | 1.07 | 1.067494 | agrees
+top-miss | the miss, from | 0.8 | 0.814 | agrees
+top-miss | to | 1.0 | 0.974 | agrees
+top-miss | errors with the calibration, from | 2.5 | 2.469889 | agrees
+top-miss | to | 3.0 | 2.955371 | agrees
+top-miss | by the fit alone, from | 3.2 | 3.204724 | agrees
+top-miss | to | 3.8 | 3.834646 | agrees
+top-miss | the top that v asks for | 171.3 | 171.2579 | agrees
+top-miss | a common factor: m_H off by | 33 | 33.45 | agrees
+top-miss | v off by | 525 | 524.3178 | agrees | tens
+top-miss | m_t(m_t) | 161.49 | 161.4892 | agrees
+vacuum-cloud | (M_a/v)^2, 1e32 | 8.87 | 8.868021 | agrees
+vacuum-cloud | the count | 247.62 | 247.621 | agrees
+vacuum-cloud | V(m_H) at the measured masses | 247.658 | 247.658 | agrees
+vacuum-cloud | the Landau vev | 247.482 | 247.4818 | agrees
+vacuum-cloud | the W's, % | 0.100 | 0.1001581 | agrees
+vacuum-cloud | the Z's, % | -0.029 | -0.02913754 | agrees
+vacuum-cloud | both | 0.071 | 0.07102055 | agrees
+vacuum-cloud | the scales over the measured | 0.999851 | 0.9998505 | agrees
+vacuum-cloud | v, % | -0.0149 | -0.01495329 | agrees
+vacuum-cloud | G_F, % | 0.030 | 0.02991328 | agrees
+vacuum-cloud | M_W | 80.351 | 80.35058 | agrees
+vacuum-cloud | M_Z | 91.174 | 91.17436 | agrees
+vacuum-cloud | M_W, errors | -1.6 | -1.56063 | agrees
+vacuum-cloud | M_Z, errors | -7 | -6.817802 | agrees
+vacuum-cloud | v, errors (tens) | -610 | -613.6322 | agrees
+vacuum-cloud | the top that v asks for | 171.3 | 171.2579 | agrees
+vacuum-cloud | the Landau vev alone, % | 0.056 | 0.05625759 | agrees
+vacuum-cloud | share of the measured error | 0.67 | 0.6363636 | agrees
+vacuum-cloud | the photon's part, the bottom's, % | 0.21 | 0.2131899 | agrees
+vacuum-cloud | second order, the top's part, GeV | 0.11 | 0.1114922 | agrees
+vacuum-cloud | cutoff that the measured v asks for | 126.6 | 126.5599 | agrees
+vacuum-cloud | above the pole | 1.5 | 1.473863 | agrees
+vacuum-cloud | V less v, MeV | 1403.3 | 1403.33 | agrees
+vacuum-cloud | first order | 1398.5 | 1398.5 | agrees
+vacuum-cloud | beyond | 4.8 | 4.8 | agrees
+vacuum-cloud | v | 246.2177 | 246.2177 | agrees
+vacuum-cloud | v, errors | -33 | -32.87362 | agrees
+vacuum-cloud | v, % | -0.0008 | -0.0008010803 | agrees
+vacuum-cloud | MeV of v for each GeV of m_H | 15 | 15.29357 | agrees
+vacuum-cloud | m_H that would close it | 125.31 | 125.3136 | agrees
+top-miss | left by the last fit, GeV | 0.44 | 0.444 | agrees
+higgs-mass-state-art | lambda, QCD alone | -0.0012 | -0.001153403 | agrees
+higgs-mass-state-art | lambda, the chain | 0.0019 | 0.001936069 | agrees | run directly: 0.0018
+scheme-tick | the same, 1e-3 | 1.9 | 1.936069 | agrees
+140 numbers: 140 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

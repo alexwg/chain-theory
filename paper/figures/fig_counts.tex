@@ -1,0 +1,546 @@
+\begin{figure*}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctYuk}{HTML}{CC79A7}
+\begin{tikzpicture}[x=0.655cm, y=0.655cm, every node/.style={font=\footnotesize},
+  site/.style={draw, line width=0.7pt, circle, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={site, minimum size=3.4mm}, d3/.style={site, minimum size=4.2mm}, d4/.style={site, minimum size=5.2mm},
+  light/.style={d2, fill=black, text=white},
+  readable/.style={black}, dark/.style={ctColor},
+  dock/.style={dash pattern=on 2pt off 1.3pt},
+  w4/.style={ctTick, line width=1pt}, w6/.style={ctLight, line width=1.6pt}, w8/.style={ctWeak, line width=2pt},
+  w9/.style={ctColor, line width=2.5pt}, w12/.style={ctYuk, line width=3.8pt},
+  lab/.style={font=\scriptsize, fill=white, inner sep=0.8pt, text=black},
+  struck/.style={font=\scriptsize, fill=white, inner sep=0.6pt, text=black!55},
+  open/.style={font=\footnotesize\bfseries},
+  sum/.style={font=\footnotesize, align=center},
+  r1/.style={line width=10pt, black!17, line cap=round, line join=round},
+  r2/.style={line width=0.6pt, black!60, double=white, double distance=9pt, line cap=round, line join=round}, m2/.style={circle, draw=black!50, line width=0.4pt, fill=white, inner sep=0pt, minimum size=1.5mm},
+  m3/.style={m2, minimum size=1.9mm}, m4/.style={m2, minimum size=2.3mm}, mlight/.style={m2, fill=black},
+  mlink/.style={black!28, line width=0.8pt}, mdock/.style={black!25, line width=0.6pt, dash pattern=on 1.4pt off 1pt},
+  mpick/.style={line width=2.4pt}, mend/.style={draw=black, line width=0.9pt},
+  mopen/.style={draw=black, line width=1.7pt, minimum size=2.8mm}]
+\newcommand{\cthubat}[6][1]{%
+  \begin{scope}[shift={(#2)}, rotate=#5, xscale=#1, scale=1.3]
+    \node[d4] (#4H) at (0,0) {4};
+    \node[d2] (#4q1) at (-1.05,0.55) {2};
+    \node[d2] (#4q2) at (-0.4,1.15) {2};
+    \node[d2] (#4q3) at (0.85,0.7) {2};
+    \coordinate (#4leaf) at (1.6,1.3);
+  \end{scope}
+  \draw[dark,w12] (#3) -- node[lab, fill=none, inner sep=5.5pt, #6] {12} (#4H);
+  \draw[dark,w8] (#4H) -- node[lab] {8} (#4q1); \draw[dark,w8] (#4H) -- node[lab] {8} (#4q2);
+  \draw[readable,w4] (#4q1) -- node[lab] {4} (#4q2);
+  \draw[dark,w8] (#4H) -- node[lab] {8} (#4q3);}
+\begin{scope}[shift={(-2.6,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctColor] (0, 1.25) -- (-1.1, -0.55);
+\node[m3, mend] at (0,1.25) {};
+\node[m3, mend] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (-2.6,-9.05) {$3\cdot3$};
+\begin{scope}[shift={(0.15,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctColor] (-1.1, -0.55) -- (1.1, -0.55);
+\node[m3] at (0,1.25) {};
+\node[m3, mend] at (-1.1,-0.55) {};
+\node[m3, mend] at (1.1,-0.55) {};
+\node[m4] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (0.15,-9.05) {$3\cdot3$};
+\node[font=\small] at (-1.225,-9.05) {$+$};
+\begin{scope}[shift={(2.9,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctColor] (1.1, -0.55) -- (0, 1.25);
+\node[m3, mend] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3, mend] at (1.1,-0.55) {};
+\node[m4] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (2.9,-9.05) {$3\cdot3$};
+\node[font=\small] at (1.525,-9.05) {$+$};
+\begin{scope}[shift={(5.65,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctYuk] (0, 1.25) -- (0, 2.35);
+\node[m3, mend] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mend] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (5.65,-9.05) {$3\cdot4$};
+\node[font=\small] at (4.275,-9.05) {$+$};
+\begin{scope}[shift={(8.4,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctWeak] (0, 2.35) -- (-1.365, 3.065);
+\node[m3] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mend] at (0,2.35) {};
+\node[m2, mend] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (8.4,-9.05) {$4\cdot2$};
+\node[font=\small] at (7.025,-9.05) {$+$};
+\begin{scope}[shift={(11.15,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctWeak] (0, 2.35) -- (-0.52, 3.845);
+\node[m3] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mend] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2, mend] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (11.15,-9.05) {$4\cdot2$};
+\node[font=\small] at (9.775,-9.05) {$+$};
+\begin{scope}[shift={(13.9,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctWeak] (0, 2.35) -- (1.105, 3.26);
+\node[m3] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mend] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2, mend] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (13.9,-9.05) {$4\cdot2$};
+\node[font=\small] at (12.525,-9.05) {$+$};
+\begin{scope}[shift={(16.65,-8.0)}, scale=0.42]
+\draw[mdock] (-1.1, -0.55) -- (-2.15, -1.35);
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctTick] (-1.365, 3.065) -- (-0.52, 3.845);
+\node[m3] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4] at (0,2.35) {};
+\node[m2, mend] at (-1.365,3.065) {};
+\node[m2, mend] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[mlight] at (-2.15,-1.35) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize] at (16.65,-9.05) {$2\cdot2$};
+\node[font=\small] at (15.275,-9.05) {$+$};
+\node[font=\small, anchor=west] at (17.65,-9.05) {$=67$};
+\node[font=\small, anchor=north west] at (-4.6,-6.05) {(b)};
+\node[font=\small, anchor=north west] at (-4.6,4.25) {(a)};
+\node at (-4.0,-11.85) {\scalebox{1.7}{$\Bigg($}};
+\begin{scope}[shift={(-2.4,-11.9)}, scale=0.32]
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mdock] (-2.972, -2.502) -- (-3.875, -3.365);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mlink] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mlink] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mlink] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mlink] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mlink] (-0.528, -2.093) -- (-1.303, -2.944);
+\draw[mpick, ctColor] (0, 1.25) -- (-1.1, -0.55);
+\draw[mpick, ctColor] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mpick, ctColor] (1.1, -0.55) -- (0, 1.25);
+\node[m3, mend] at (0,1.25) {};
+\node[m3, mend] at (-1.1,-0.55) {};
+\node[m3, mend] at (1.1,-0.55) {};
+\node[m4] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[m4] at (-1.95,-1.5) {};
+\node[m2] at (-0.528,-2.093) {};
+\node[m2] at (-1.303,-2.944) {};
+\node[m2] at (-2.972,-2.502) {};
+\node[m2] at (-3.875,-3.365) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize, align=center] at (-2.4,-13.65) {core\\$27$};
+\node[font=\small] at (-0.75,-12.15) {$+$};
+\begin{scope}[shift={(0.9,-11.9)}, scale=0.32]
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mdock] (-2.972, -2.502) -- (-3.875, -3.365);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mlink] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mlink] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mlink] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mlink] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mlink] (-0.528, -2.093) -- (-1.303, -2.944);
+\draw[mpick, ctYuk] (0, 1.25) -- (0, 2.35);
+\draw[mpick, ctWeak] (0, 2.35) -- (-1.365, 3.065);
+\draw[mpick, ctWeak] (0, 2.35) -- (-0.52, 3.845);
+\draw[mpick, ctWeak] (0, 2.35) -- (1.105, 3.26);
+\draw[mpick, ctTick] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctYuk] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mpick, ctWeak] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mpick, ctWeak] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mpick, ctWeak] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mpick, ctTick] (-0.528, -2.093) -- (-1.303, -2.944);
+\node[m3, mend] at (0,1.25) {};
+\node[m3, mend] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mend] at (0,2.35) {};
+\node[m2, mend] at (-1.365,3.065) {};
+\node[m2, mend] at (-0.52,3.845) {};
+\node[m2, mend] at (1.105,3.26) {};
+\node[m4, mend] at (-1.95,-1.5) {};
+\node[m2, mend] at (-0.528,-2.093) {};
+\node[m2, mend] at (-1.303,-2.944) {};
+\node[m2, mend] at (-2.972,-2.502) {};
+\node[m2] at (-3.875,-3.365) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize, align=center] at (0.9,-13.65) {two hubs\\$2\cdot40$};
+\node at (2.088,-11.85) {\scalebox{1.7}{$\Bigg)$}};
+\node[font=\small] at (2.738,-12.15) {$\times$};
+\begin{scope}[shift={(4.578,-11.9)}, scale=0.32]
+\draw[mdock] (1.1, -0.55) -- (2.15, -1.35);
+\draw[mdock] (-2.972, -2.502) -- (-3.875, -3.365);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mlink] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mlink] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mlink] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mlink] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mlink] (-0.528, -2.093) -- (-1.303, -2.944);
+\node[m3] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mopen] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[m4, mopen] at (-1.95,-1.5) {};
+\node[m2] at (-0.528,-2.093) {};
+\node[m2] at (-1.303,-2.944) {};
+\node[m2] at (-2.972,-2.502) {};
+\node[m2] at (-3.875,-3.365) {};
+\node[mlight] at (2.15,-1.35) {};
+\end{scope}
+\node[font=\scriptsize, align=center] at (4.578,-13.65) {two open labels\\$3^{2}$};
+\node[font=\small, anchor=west] at (5.466,-12.15) {$=963$};
+\node at (8.0,-11.85) {\scalebox{1.7}{$\Bigg($}};
+\begin{scope}[shift={(9.6,-11.9)}, scale=0.32]
+\draw[mdock] (2.972, -2.502) -- (3.875, -3.365);
+\draw[mdock] (-2.972, -2.502) -- (-3.875, -3.365);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mlink] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mlink] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mlink] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mlink] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mlink] (-0.528, -2.093) -- (-1.303, -2.944);
+\draw[mlink] (1.1, -0.55) -- (1.95, -1.5);
+\draw[mlink] (1.95, -1.5) -- (0.528, -2.093);
+\draw[mlink] (1.95, -1.5) -- (1.303, -2.944);
+\draw[mlink] (1.95, -1.5) -- (2.972, -2.502);
+\draw[mlink] (0.528, -2.093) -- (1.303, -2.944);
+\draw[mpick, ctColor] (0, 1.25) -- (-1.1, -0.55);
+\draw[mpick, ctColor] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mpick, ctColor] (1.1, -0.55) -- (0, 1.25);
+\node[m3, mend] at (0,1.25) {};
+\node[m3, mend] at (-1.1,-0.55) {};
+\node[m3, mend] at (1.1,-0.55) {};
+\node[m4] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[m4] at (-1.95,-1.5) {};
+\node[m2] at (-0.528,-2.093) {};
+\node[m2] at (-1.303,-2.944) {};
+\node[m2] at (-2.972,-2.502) {};
+\node[m2] at (-3.875,-3.365) {};
+\node[m2] at (3.875,-3.365) {};
+\node[m4] at (1.95,-1.5) {};
+\node[m2] at (0.528,-2.093) {};
+\node[m2] at (1.303,-2.944) {};
+\node[m2] at (2.972,-2.502) {};
+\end{scope}
+\node[font=\scriptsize, align=center] at (9.6,-13.65) {core\\$27$};
+\node[font=\small] at (11.25,-12.15) {$+$};
+\begin{scope}[shift={(12.9,-11.9)}, scale=0.32]
+\draw[mdock] (2.972, -2.502) -- (3.875, -3.365);
+\draw[mdock] (-2.972, -2.502) -- (-3.875, -3.365);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mlink] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mlink] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mlink] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mlink] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mlink] (-0.528, -2.093) -- (-1.303, -2.944);
+\draw[mlink] (1.1, -0.55) -- (1.95, -1.5);
+\draw[mlink] (1.95, -1.5) -- (0.528, -2.093);
+\draw[mlink] (1.95, -1.5) -- (1.303, -2.944);
+\draw[mlink] (1.95, -1.5) -- (2.972, -2.502);
+\draw[mlink] (0.528, -2.093) -- (1.303, -2.944);
+\draw[mpick, ctYuk] (0, 1.25) -- (0, 2.35);
+\draw[mpick, ctWeak] (0, 2.35) -- (-1.365, 3.065);
+\draw[mpick, ctWeak] (0, 2.35) -- (-0.52, 3.845);
+\draw[mpick, ctWeak] (0, 2.35) -- (1.105, 3.26);
+\draw[mpick, ctTick] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mpick, ctYuk] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mpick, ctWeak] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mpick, ctWeak] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mpick, ctWeak] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mpick, ctTick] (-0.528, -2.093) -- (-1.303, -2.944);
+\draw[mpick, ctYuk] (1.1, -0.55) -- (1.95, -1.5);
+\draw[mpick, ctWeak] (1.95, -1.5) -- (0.528, -2.093);
+\draw[mpick, ctWeak] (1.95, -1.5) -- (1.303, -2.944);
+\draw[mpick, ctWeak] (1.95, -1.5) -- (2.972, -2.502);
+\draw[mpick, ctTick] (0.528, -2.093) -- (1.303, -2.944);
+\node[m3, mend] at (0,1.25) {};
+\node[m3, mend] at (-1.1,-0.55) {};
+\node[m3, mend] at (1.1,-0.55) {};
+\node[m4, mend] at (0,2.35) {};
+\node[m2, mend] at (-1.365,3.065) {};
+\node[m2, mend] at (-0.52,3.845) {};
+\node[m2, mend] at (1.105,3.26) {};
+\node[m4, mend] at (-1.95,-1.5) {};
+\node[m2, mend] at (-0.528,-2.093) {};
+\node[m2, mend] at (-1.303,-2.944) {};
+\node[m2, mend] at (-2.972,-2.502) {};
+\node[m2] at (-3.875,-3.365) {};
+\node[m2] at (3.875,-3.365) {};
+\node[m4, mend] at (1.95,-1.5) {};
+\node[m2, mend] at (0.528,-2.093) {};
+\node[m2, mend] at (1.303,-2.944) {};
+\node[m2, mend] at (2.972,-2.502) {};
+\end{scope}
+\node[font=\scriptsize, align=center] at (12.9,-13.65) {three hubs\\$3\cdot40$};
+\node at (14.64,-11.85) {\scalebox{1.7}{$\Bigg)$}};
+\node[font=\small] at (15.29,-12.15) {$\times$};
+\begin{scope}[shift={(17.13,-11.9)}, scale=0.32]
+\draw[mdock] (2.972, -2.502) -- (3.875, -3.365);
+\draw[mdock] (-2.972, -2.502) -- (-3.875, -3.365);
+\draw[mlink] (0, 1.25) -- (-1.1, -0.55);
+\draw[mlink] (-1.1, -0.55) -- (1.1, -0.55);
+\draw[mlink] (1.1, -0.55) -- (0, 1.25);
+\draw[mlink] (0, 1.25) -- (0, 2.35);
+\draw[mlink] (0, 2.35) -- (-1.365, 3.065);
+\draw[mlink] (0, 2.35) -- (-0.52, 3.845);
+\draw[mlink] (0, 2.35) -- (1.105, 3.26);
+\draw[mlink] (-1.365, 3.065) -- (-0.52, 3.845);
+\draw[mlink] (-1.1, -0.55) -- (-1.95, -1.5);
+\draw[mlink] (-1.95, -1.5) -- (-0.528, -2.093);
+\draw[mlink] (-1.95, -1.5) -- (-1.303, -2.944);
+\draw[mlink] (-1.95, -1.5) -- (-2.972, -2.502);
+\draw[mlink] (-0.528, -2.093) -- (-1.303, -2.944);
+\draw[mlink] (1.1, -0.55) -- (1.95, -1.5);
+\draw[mlink] (1.95, -1.5) -- (0.528, -2.093);
+\draw[mlink] (1.95, -1.5) -- (1.303, -2.944);
+\draw[mlink] (1.95, -1.5) -- (2.972, -2.502);
+\draw[mlink] (0.528, -2.093) -- (1.303, -2.944);
+\node[m3] at (0,1.25) {};
+\node[m3] at (-1.1,-0.55) {};
+\node[m3] at (1.1,-0.55) {};
+\node[m4, mopen] at (0,2.35) {};
+\node[m2] at (-1.365,3.065) {};
+\node[m2] at (-0.52,3.845) {};
+\node[m2] at (1.105,3.26) {};
+\node[m4, mopen] at (-1.95,-1.5) {};
+\node[m2] at (-0.528,-2.093) {};
+\node[m2] at (-1.303,-2.944) {};
+\node[m2] at (-2.972,-2.502) {};
+\node[m2] at (-3.875,-3.365) {};
+\node[m2] at (3.875,-3.365) {};
+\node[m4, mopen] at (1.95,-1.5) {};
+\node[m2] at (0.528,-2.093) {};
+\node[m2] at (1.303,-2.944) {};
+\node[m2] at (2.972,-2.502) {};
+\end{scope}
+\node[font=\scriptsize, align=center] at (17.13,-13.65) {three open labels\\$3^{3}$};
+\node[font=\small, anchor=west] at (18.57,-12.15) {$=3969$};
+\node[font=\small, anchor=north west] at (-4.6,-10.0) {(c)};
+\node[font=\small, anchor=north west] at (7.4,-10.0) {(d)};
+\begin{scope}[shift={(0,0)}]
+\node[d3] (A) at (0,1.25) {3}; \node[d3] (B) at (-1.1,-0.55) {3}; \node[d3] (C) at (1.1,-0.55) {3};
+\draw[dark,w9] (A) -- node[lab] {9} (B); \draw[dark,w9] (B) -- node[lab] {9} (C); \draw[dark,w9] (C) -- node[lab] {9} (A);
+\cthubat{0,2.35}{A}{a}{0}{auto=right}
+\node[light] (w1) at (-2.15,-1.35) {2};
+\draw[readable,w6,dock] (B) -- node[struck] {\makebox[0pt][l]{\kern-0.06em\rule[0.75ex]{0.62em}{0.6pt}}6} (w1);
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w6,dock] (C) -- node[struck] {\makebox[0pt][l]{\kern-0.06em\rule[0.75ex]{0.62em}{0.6pt}}6} (w2);
+\node[font=\scriptsize, text=black!70, anchor=north] at ($(w1.south)+(0,-0.04)$) {$w_{1}$};
+\node[font=\scriptsize, text=black!70, anchor=north] at ($(w2.south)+(0,-0.04)$) {$w_{2}$};
+\begin{scope}[on background layer]
+\draw[r1, line width=4.4pt] ([xshift=-3.6pt]w1.center) -- ([xshift=-3.6pt]B.center) -- ([xshift=-3.6pt]A.center) -- ([xshift=-3.6pt]aH.center);
+\draw[r2, double distance=3.6pt] ([xshift=3.6pt]w2.center) -- ([xshift=3.6pt]C.center) -- ([xshift=3.6pt]A.center) -- ([xshift=3.6pt]aH.center);
+\end{scope}
+\node[font=\scriptsize\itshape, text=black!60, anchor=west] at ($(aH)+(0.42,0)$) {fixed};
+\node[font=\small\bfseries] at (0,-4.15) {the electron network};
+\node[sum] at (0,-4.95) {$\mu-\sigma=79-12=27+40$\\[1pt]$S_{1}=67\cdot3^{0}=67$};
+\end{scope}
+\begin{scope}[shift={(8.2,0)}]
+\node[d3] (A) at (0,1.25) {3}; \node[d3] (B) at (-1.1,-0.55) {3}; \node[d3] (C) at (1.1,-0.55) {3};
+\draw[dark,w9] (A) -- node[lab] {9} (B); \draw[dark,w9] (B) -- node[lab] {9} (C); \draw[dark,w9] (C) -- node[lab] {9} (A);
+\cthubat{0,2.35}{A}{a}{0}{auto=right}
+\cthubat[1]{-1.95,-1.5}{B}{b}{185}{auto=right, inner sep=4.5pt, pos=0.55}
+\node[d2] (w1) at (bleaf) {2};
+\draw[readable,w4,dock] (bq3) -- node[struck] {\makebox[0pt][l]{\kern-0.06em\rule[0.75ex]{0.62em}{0.6pt}}4} (w1);
+\node[light] (w2) at (2.15,-1.35) {2};
+\draw[readable,w6,dock] (C) -- node[struck] {\makebox[0pt][l]{\kern-0.06em\rule[0.75ex]{0.62em}{0.6pt}}6} (w2);
+\node[font=\scriptsize, text=black!70, anchor=north] at ($(w1.south)+(0,-0.04)$) {$w_{1}$};
+\node[font=\scriptsize, text=black!70, anchor=north] at ($(w2.south)+(0,-0.04)$) {$w_{2}$};
+\begin{scope}[on background layer]
+\draw[r1] (w1.center) -- (bq3.center) -- (bH.center);
+\draw[r2] (w2.center) -- (C.center) -- (A.center) -- (aH.center) (C.center) -- (B.center) -- (bH.center);
+\end{scope}
+\node[open, anchor=west] at ($(aH)+(0.42,0)$) {$\times3$};
+\node[open, anchor=east] at ($(bH)+(-0.42,0.02)$) {$\times3$};
+\node[font=\small\bfseries] at (0,-4.15) {the muon network};
+\node[sum] at (0,-4.95) {$\mu-\sigma=117-10=27+2\cdot40$\\[1pt]$S_{1}=107\cdot3^{2}=963$};
+\end{scope}
+\begin{scope}[shift={(16.8,0)}]
+\node[d3] (A) at (0,1.25) {3}; \node[d3] (B) at (-1.1,-0.55) {3}; \node[d3] (C) at (1.1,-0.55) {3};
+\draw[dark,w9] (A) -- node[lab] {9} (B); \draw[dark,w9] (B) -- node[lab] {9} (C); \draw[dark,w9] (C) -- node[lab] {9} (A);
+\cthubat{0,2.35}{A}{a}{0}{auto=right}
+\cthubat[1]{-1.95,-1.5}{B}{b}{185}{auto=right, inner sep=4.5pt, pos=0.55}
+\node[d2] (w1) at (bleaf) {2};
+\draw[readable,w4,dock] (bq3) -- node[struck] {\makebox[0pt][l]{\kern-0.06em\rule[0.75ex]{0.62em}{0.6pt}}4} (w1);
+\cthubat[-1]{1.95,-1.5}{C}{c}{-185}{auto=left, inner sep=4.5pt, pos=0.55}
+\node[d2] (w2) at (cleaf) {2};
+\draw[readable,w4,dock] (cq3) -- node[struck] {\makebox[0pt][l]{\kern-0.06em\rule[0.75ex]{0.62em}{0.6pt}}4} (w2);
+\node[font=\scriptsize, text=black!70, anchor=north] at ($(w1.south)+(0,-0.04)$) {$w_{1}$};
+\node[font=\scriptsize, text=black!70, anchor=north] at ($(w2.south)+(0,-0.04)$) {$w_{2}$};
+\begin{scope}[on background layer]
+\draw[r1] (w1.center) -- (bq3.center) -- (bH.center);
+\draw[r2] (w2.center) -- (cq3.center) -- (cH.center);
+\end{scope}
+\node[open, anchor=west] at ($(aH)+(0.42,0)$) {$\times3$};
+\node[open, anchor=east] at ($(bH)+(-0.42,0.02)$) {$\times3$};
+\node[open, anchor=west] at ($(cH)+(0.42,0.02)$) {$\times3$};
+\node[font=\small\bfseries] at (0,-4.15) {the tau network};
+\node[sum] at (0,-4.95) {$\mu-\sigma=155-8=27+3\cdot40$\\[1pt]$S_{1}=147\cdot3^{3}=3969$};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:counts}The counts of the charged leptons, Eq.~(\ref{eq:S1}). (a)~The networks, with each link in the color of its type (Fig.~\ref{fig:types}) and labeled by its number of ways, $d_{a}d_{b}$. The links at the docks $w_{1}$ and $w_{2}$, which the measurements fix, are crossed out, and bands show how far each measurement reaches (shaded from $w_{1}$, outlined from $w_{2}$). (b)~The $67$ ways of the electron, one link at a time. (c),~(d)~The same sum for the muon and the tau, with a factor of $3$ for each open label (Sec.~\ref{p:reading-counts}).}
+\end{figure*}

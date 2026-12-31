@@ -1,0 +1,75 @@
+atoms-levels | loss of the magnet, ppm | 17.75 | 17.75045 | agrees
+atoms-levels | E/m, ball of charge | 0.464 | 0.4639338 | agrees
+atoms-levels | O, ball of charge | 0.486 | 0.4864617 | agrees
+joined-pairs | hydrogen, binding with delta | 5e-5 | 5.325206e-05 | agrees
+joined-pairs | positronium, binding with delta | 1.1e-4 | 0.0001065084 | agrees
+joined-pairs | photons of a bell curve | 1 | 1 | agrees
+joined-pairs | photons of exp(-|t|), 2/pi | 0.6366 | 0.6366198 | agrees, not found in the passage
+atoms-pair | two formulas for the 1S-2S line, Hz | 0.3 | 0.3395661 | agrees
+atom-as-pair | entropy constant of the pair of places | 4.46 | 4.46048 | agrees
+atom-as-pair | Bohr radius in roots of an area a | 2e24 | 1.966294e+24 | agrees
+atom-as-pair | bits in a cubic centimeter | 78 | 78.02033 | agrees
+atom-as-pair | bits left after green light (one wavelength, 520 nm) | 35 | 35.32694 | agrees
+atom-as-pair | hyperfine splitting, micro-eV | 5.9 | 5.874326 | agrees
+atom-as-pair | temperature of the spins' entanglement, K | 0.062 | 0.06204985 | agrees
+atom-as-pair | bits for each atom at 300 K | 0.37 | 0.3736339 | agrees | h of the proton less h of the atom
+atom-as-pair | highest temperature over the binding energy, 1/3 | 0.333 | 0.3335149 | agrees
+atom-as-pair | bits with the center fixed to a tenth of a Bohr radius | below 0.1 | 0.09629834 | agrees
+atom-as-pair | half of the flux passes farther out than | 0.87 | 0.8660254 | agrees
+atom-as-pair | joint energy inside the ball, (pi-2)/4 | 0.2854 | 0.2853982 | agrees, not found in the passage
+atom-as-pair | R^2 K^2 for the two nuclei of H2, without the correlation of the electrons | 5.2 | 4.996323 | agrees | mean square distance 2.127, kinetic energy 1.1745, published; the correlation of the two electrons adds about 0.2
+atoms-numbers | (11/48) alpha^2 | 1.22e-5 | 1.220344e-05 | agrees
+atoms-numbers | left for the Lamb shifts, MHz | 7128 | 7127.749 | agrees
+atoms-numbers | move of the line with our constants | 1.0e-15 | 1.003127e-15 | agrees | Eq. (71) alone; the loops, as alpha^3, add 7.95e-16
+atoms-numbers | measured error of the line | 4.5e-15 | 4.460554e-15 | agrees
+atoms-numbers | hyperfine line, leading order low by | -1.1e-3 | -0.001102263 | agrees
+atoms-numbers | with a_e, high by | 5.6e-5 | 5.611074e-05 | agrees
+atoms-numbers | size of the proton | -4e-5 | -3.947378e-05 | agrees
+atoms-numbers | speed and loops | -1.6e-5 | -1.634033e-05 | agrees
+atoms-numbers | line with the lattice moment, MHz | 1409 | 1408.786 | agrees
+atoms-numbers | its error, from the unrounded 0.0557 | 28 | 28.32829 | agrees
+atoms-numbers | its difference | -0.8% | -0.008180664 | agrees
+atoms-numbers | positronium, leading, GHz | 204.387 | 204.3866 | agrees
+atoms-numbers | first correction | 0.99508 | 0.9950804 | agrees
+atoms-numbers | corrected, GHz | 203.381 | 203.3811 | agrees
+atoms-numbers | the other measurements low by, sigma | 2.5 | 2.517816 | agrees
+atoms-numbers | mean of all, GHz | 203.3892 | 203.3892 | agrees
+atoms-numbers | its error widened | 0.0016 | 0.001607123 | agrees
+atoms-numbers | 2 3S1 to 2 3P0, less by | 0.015% | 0.0001497215 | agrees
+atoms-numbers | printed uncertainties | 4.2 | 4.19697 | agrees
+atoms-numbers | with 4 MHz more | -0.7 | -0.6832616 | agrees
+atoms-numbers | 4 MHz over the published error | 6 | 6.060606 | agrees
+atoms-numbers | the published error | 0.66 | 0.6551557 | agrees
+atoms-numbers | by it alone, chi-squared of the atoms | 24 | 24.32216 | agrees
+atoms-numbers | its p | 0.004 | 0.003820015 | agrees
+atoms-numbers | by it alone, chi-squared of the further values | 261 | 261.284 | agrees
+atoms-numbers | uranium, binding, keV | 132.28 | 132.2799 | agrees
+atoms-numbers | angle, degrees | 42 | 42.17184 | agrees
+atoms-numbers | bound by less | 0.35% | 0.003478986 | agrees
+atoms-numbers | computed rest, eV | 265.3 | 265.3 | agrees
+atoms-numbers | measured rest, eV | 261.7 | 261.7 | agrees
+atoms-numbers | root of m_e/m_p against 67/2871, ppm | 9 | 9.199177 | agrees
+atoms-numbers | the latest m_p/m_e below ours, sigma | 0.5 | 0.4880794 | agrees
+atoms-numbers | the same, percent | 1e-9% | 1.249337e-11 | agrees
+reactions | gain of a ring of 4 spins | 50% | 0.5 | agrees
+reactions | gain of a ring of 6 spins | 43% | 0.4342585 | agrees
+reactions | gap of p=2 | 0 | 1.224647e-16 | agrees
+reactions | gain of p=2 | 0% | 0 | agrees
+reactions | gap of p=3 | 1.00 | 1 | agrees
+reactions | gain of p=3 | 33% | 0.3333333 | agrees
+reactions | gap of p=4 | 0 | 1.224647e-16 | agrees
+reactions | gain of p=4 | 21% | 0.2071068 | agrees
+reactions | gap of p=5 | 0.62 | 0.618034 | agrees
+reactions | gain of p=5 | 29% | 0.2944272 | agrees
+atoms-numbers | uranium, the rest, more by | 1.4% | 0.01375621 | agrees
+atoms-numbers | uranium, the whole shift, more by | 0.8% | 0.007822686 | agrees
+atoms-numbers | CODATA m_p/m_e below ours, sigma | 0.3 | 0.3418634 | agrees
+atoms-numbers | m_p/m_e, mean at a correlation of 0.5 | 1836.152673424 | 1836.153 | agrees
+atoms-numbers | its error | 31e-9 | 3.132427e-08 | agrees
+atoms-numbers | below ours, sigma | 0.4 | 0.4095072 | agrees
+atoms-numbers | m_p/m_e, mean of two independent | 1836.152673422 | 1836.153 | agrees
+atoms-numbers | its error | 26e-9 | 2.645118e-08 | agrees
+atoms-numbers | below ours, sigma | 0.6 | 0.5572685 | agrees
+vacuum-pairs-body | muonium, the slower clock | 6e-10 | 6.227774e-10 | agrees
+vacuum-pairs-body | muonium, into two neutrinos | 7e-12 | 6.628806e-12 | agrees
+74 numbers: 72 agree, 0 with another number of the passage, 2 not found there, 0 not printed there, 0 differ

@@ -1,0 +1,10 @@
+condensation-end | from where a unit frees H to the end, e-folds | 0.16 | 0.1609562 | agrees
+condensation-end | units left where the expansion turns, over j_end | 1.95 | 1.951371 | agrees
+condensation-end | from the turn to the heat, e-folds | 1.3e-4 | 0.0001340527 | agrees
+condensation-end | units left when all but 1% is heat | 1.01 | 1.009844 | agrees
+condensation-end | the pivot's H over the end's | 1.012 | 1.012336 | agrees
+condensation-end | e-folds to the pivot | 54.39 | 54.39317 | agrees
+condensation-end | A_s at that pace | 2.081 | 2.080389 | agrees | on the edge between 2.080 and 2.081
+condensation-end | the same row, sigma | -0.6 | -0.6300465 | agrees
+condensation-end | the same row, percent | -0.9% | -0.008820651 | agrees
+9 numbers: 9 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

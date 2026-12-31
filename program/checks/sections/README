@@ -1,0 +1,18 @@
+One script for each part of the Supplement computes its typed numbers again, from the program itself, from the
+formulas of the text, or by a small calculation of its own. sNN_*.py belongs to Sec. SNN, and a second number in the
+name to a second section. ledger.py compares each number with the passage of the paper where it stands, ours.py gives
+short names to the program's values, and the other files are parts that several scripts share.
+
+    python3 checks/run.py --sections              all of them (ten minutes)
+    python3 checks/sections/s24_decays.py         one of them
+
+A line of the output gives the passage (its label in the paper's source) or the table, what the number is, the number
+as printed, the number as computed, and whether they agree. A passage can show a number in another form, such as a
+product of powers. Then the line says "not found in the passage". The measured numbers and the published results that a
+passage compares with are typed in the scripts, as they are in the paper.
+
+No script computes
+- the tables of Sec. S42, which python3 chain_theory.py --check compares with the run;
+- the hydrogen rings of Sec. S23 in which one link of the ring has the other sign;
+- the fit of Sec. S4 for a constant between the strong and the electric coupling;
+- the numbers from a census of networks, a drawing, or a simulation, and those that the paper takes from its sources.

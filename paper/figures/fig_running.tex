@@ -1,0 +1,78 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}\definecolor{ctWeak}{HTML}{009E73}
+\begin{tikzpicture}[every node/.style={font=\footnotesize, inner sep=1.5pt}, ln/.style={line width=1.2pt, line cap=round}, ax/.style={line width=0.5pt}, tk/.style={font=\scriptsize}, dot/.style={circle, fill=#1, draw=white, line width=0.5pt, inner sep=0pt, minimum size=2.1mm}, mea/.style={circle, fill=white, draw=#1, line width=0.9pt, inner sep=0pt, minimum size=1.7mm}, sp/.style={{Stealth[length=1.5mm,width=1.3mm]}-{Stealth[length=1.5mm,width=1.3mm]}, line width=0.6pt}]
+\node[anchor=north west, font=\small, inner sep=0pt] at (-0.95,4.650) {(a)};
+\fill[black!5] (5.665,1.799) rectangle (6.750,2.667);
+\draw[ax] (0,4.300) -- (0,0) -- (7.300,0);
+\draw[ax] (0,0.000) -- (-0.08,0.000) node[left, tk] {$0$};
+\draw[ax] (0,1.034) -- (-0.08,1.034) node[left, tk] {$25$};
+\draw[ax] (0,2.067) -- (-0.08,2.067) node[left, tk] {$50$};
+\draw[ax] (0,3.101) -- (-0.08,3.101) node[left, tk] {$75$};
+\draw[ax] (0,4.135) -- (-0.08,4.135) node[left, tk] {$100$};
+\draw[ax] (1.501,0) -- (1.501,-0.08) node[below, tk] {$10^{5}$};
+\draw[ax] (3.394,0) -- (3.394,-0.08) node[below, tk] {$10^{10}$};
+\draw[ax] (5.287,0) -- (5.287,-0.08) node[below, tk] {$10^{15}$};
+\draw[ax] (0.350,0) -- (0.350,-0.08) node[below, tk] {$M_{Z}$};
+\draw[ctTick, line width=0.7pt] (6.750,-0.08) node[below, tk, text=ctTick] {$M_{a}$} -- (6.750,4.300);
+\node at (3.550,-0.62) {energy $\mu$ (GeV)};
+\node[rotate=90] at (-0.78,2.150) {inverse strength};
+\draw[ln, ctLight, densely dashed] (0.350,2.648) -- (0.883,2.606) -- (1.417,2.565) -- (1.950,2.524) -- (2.483,2.484) -- (3.017,2.444) -- (3.550,2.403) -- (4.083,2.363) -- (4.617,2.323) -- (5.150,2.283) -- (5.683,2.243) -- (6.217,2.203) -- (6.750,2.163);
+\draw[ln, black] (0.350,4.070) -- (0.883,3.921) -- (1.417,3.773) -- (1.950,3.626) -- (2.483,3.478) -- (3.017,3.331) -- (3.550,3.184) -- (4.083,3.037) -- (4.617,2.890) -- (5.150,2.743) -- (5.683,2.597) -- (6.217,2.450) -- (6.750,2.303);
+\draw[ln, ctWeak] (0.350,1.226) -- (0.883,1.291) -- (1.417,1.357) -- (1.950,1.423) -- (2.483,1.489) -- (3.017,1.556) -- (3.550,1.623) -- (4.083,1.689) -- (4.617,1.756) -- (5.150,1.823) -- (5.683,1.890) -- (6.217,1.957) -- (6.750,2.024);
+\draw[ln, ctColor] (0.350,0.350) -- (0.883,0.504) -- (1.417,0.656) -- (1.950,0.808) -- (2.483,0.959) -- (3.017,1.110) -- (3.550,1.261) -- (4.083,1.412) -- (4.617,1.562) -- (5.150,1.713) -- (5.683,1.863) -- (6.217,2.013) -- (6.750,2.163);
+\node[mea=black] at (0.350,4.067) {};
+\node[mea=ctLight] at (0.350,2.645) {};
+\node[mea=ctWeak] at (0.350,1.223) {};
+\node[mea=ctColor] at (0.350,0.350) {};
+\node[dot=black] at (6.750,2.303) {};
+\node[dot=ctWeak] at (6.750,2.024) {};
+\node[dot=ctColor] at (6.750,2.163) {};
+\node[anchor=south west] at (1.577,3.779) {hypercharge, $1/\alpha_{Y}$};
+\node[anchor=south west] at (1.122,2.608) {light, $1/2\alpha$};
+\node[anchor=south west] at (1.122,1.464) {weak, $1/\alpha_{2}$};
+\node[anchor=north west] at (2.712,0.974) {color, $1/\alpha_{s}$};
+\node[anchor=south, tk] at (0.450,4.320) {measured};
+\node[anchor=south, tk] at (6.750,4.320) {derived};
+\end{tikzpicture}
+
+\vspace{6pt}
+\begin{tikzpicture}[every node/.style={font=\footnotesize, inner sep=1.5pt}, ln/.style={line width=1.4pt, line cap=round}, ax/.style={line width=0.5pt}, tk/.style={font=\scriptsize}, dot/.style={circle, fill=#1, draw=white, line width=0.5pt, inner sep=0pt, minimum size=2.4mm}, sp/.style={{Stealth[length=1.5mm,width=1.3mm]}-{Stealth[length=1.5mm,width=1.3mm]}, line width=0.6pt}]
+\node[anchor=north west, font=\small, inner sep=0pt] at (-0.95,5.050) {(b)};
+\fill[black!5] (0,0) rectangle (2.750,4.700);
+\draw[ax] (0,4.700) -- (0,0) -- (2.750,0);
+\draw[ax] (0,0.235) -- (-0.08,0.235) node[left, tk] {$45$};
+\draw[ax] (0,1.410) -- (-0.08,1.410) node[left, tk] {$50$};
+\draw[ax] (0,2.585) -- (-0.08,2.585) node[left, tk] {$55$};
+\draw[ax] (0,3.760) -- (-0.08,3.760) node[left, tk] {$60$};
+\draw[ax] (0.000,0) -- (0.000,-0.08) node[below, tk] {$10^{16}$};
+\draw[ax] (0.960,0) -- (0.960,-0.08) node[below, tk] {$10^{17}$};
+\draw[ax] (1.920,0) -- (1.920,-0.08) node[below, tk] {$10^{18}$};
+\draw[ctTick, line width=0.7pt] (2.750,-0.08) node[below, tk, text=ctTick] {$M_{a}$} -- (2.750,4.700);
+\draw[ln, ctLight, densely dashed] (0.000,2.417) -- (1.375,2.186) -- (2.750,1.956);
+\draw[ln, black] (0.000,4.446) -- (1.375,3.598) -- (2.750,2.749);
+\draw[ln, ctWeak] (0.000,0.388) -- (1.375,0.775) -- (2.750,1.162);
+\draw[ln, ctColor] (0.000,0.220) -- (1.375,1.088) -- (2.750,1.956);
+\node[anchor=south west] at (0.02,2.397) {light};
+\draw[ln, black] (2.750,2.749) -- (5.050,2.749);
+\draw[black, line width=0.8pt, densely dotted] (5.110,2.749) -- (6.440,1.956);
+\node[anchor=south west] at (2.870,2.769) {hypercharge, $55.7$};
+\draw[ln, ctWeak] (2.750,1.162) -- (5.050,1.162);
+\draw[ctWeak, line width=0.8pt, densely dotted] (5.110,1.162) -- (6.440,1.956);
+\node[anchor=south west] at (2.870,1.182) {weak, $48.9$};
+\draw[ln, ctColor] (2.750,1.956) -- (5.050,1.956);
+\draw[ctColor, line width=0.8pt, densely dotted] (5.110,1.956) -- (6.440,1.956);
+\node[anchor=south west] at (2.870,1.976) {color, $52.3$};
+\draw[ln, line width=2pt] (6.500,1.956) -- (7.300,1.956);
+\node[anchor=south, align=center] at (6.900,2.016) {one\\strength};
+\node[anchor=north] at (6.900,1.876) {$2\alpha$};
+\draw[sp] (5.070,2.699) -- (5.070,2.006);
+\node[anchor=west, fill=white, inner sep=1pt] at (5.120,2.352) {$3.4$};
+\draw[sp] (5.070,1.906) -- (5.070,1.212);
+\node[anchor=west, fill=white, inner sep=1pt] at (5.120,1.559) {$3.4$};
+\node[dot=black] at (2.750,2.749) {};
+\node[dot=ctWeak] at (2.750,1.162) {};
+\node[dot=ctColor] at (2.750,1.956) {};
+\end{tikzpicture}
+\caption{\label{fig:running}One strength, split. (a)~The forces, and light, run with the energy $\mu$ as in the Standard Model, whose particles are ours too. What is ours is where they start, the dots at the bit scale $M_{a}$. The circles are measured, at the $Z$. (b)~The shaded part, enlarged. Before the weak dressing, the three forces have one strength at $M_{a}$, twice that of light [Eq.~(\ref{eq:alphas})]. The dressing splits it in two even parts [Eq.~(\ref{eq:evensteps})].}
+\end{figure}

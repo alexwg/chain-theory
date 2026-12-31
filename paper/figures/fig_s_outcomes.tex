@@ -1,0 +1,31 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1.15cm, y=0.78cm, every node/.style={font=\footnotesize}]
+\draw[fill=black!40] (-0.50,-0.50) rectangle (0.50,0.50);
+\node at (0,0) {$\openone$};
+\draw[fill=black!14] (0.50,-0.50) rectangle (1.50,0.50);
+\node at (1,0) {$Z$};
+\draw[fill=black!14] (1.50,-0.50) rectangle (2.50,0.50);
+\node at (2,0) {$Z^{2}$};
+\draw[fill=white] (-0.50,-1.50) rectangle (0.50,-0.50);
+\node at (0,-1) {$X$};
+\draw[fill=white] (0.50,-1.50) rectangle (1.50,-0.50);
+\node at (1,-1) {$XZ$};
+\draw[fill=white] (1.50,-1.50) rectangle (2.50,-0.50);
+\node at (2,-1) {$XZ^{2}$};
+\draw[fill=white] (-0.50,-2.50) rectangle (0.50,-1.50);
+\node at (0,-2) {$X^{2}$};
+\draw[fill=white] (0.50,-2.50) rectangle (1.50,-1.50);
+\node at (1,-2) {$X^{2}Z$};
+\draw[fill=white] (1.50,-2.50) rectangle (2.50,-1.50);
+\node at (2,-2) {$X^{2}Z^{2}$};
+\node[font=\scriptsize] at (1,0.95) {phase $b$};
+\foreach \b in {0,1,2} {\node[font=\scriptsize, text=black!70] at (\b,0.62) {$\b$};}
+\node[font=\scriptsize, rotate=90] at (-1.05,-1) {shift $a$};
+\foreach \a in {0,1,2} {\node[font=\scriptsize, text=black!70] at (-0.68,-\a) {$\a$};}
+\draw[decorate, decoration={brace, amplitude=4pt}] (2.6,0.5) -- (2.6,-0.5) node[midway, right=6pt, align=left, font=\scriptsize] {diagonal: $\tfrac{3}{9}$;\\ agreement, across the pairing: $\tfrac{1}{9}+\tfrac{2}{9}$};
+\draw[decorate, decoration={brace, amplitude=4pt}] (2.6,-0.5) -- (2.6,-2.5) node[midway, right=6pt, align=left, font=\scriptsize] {shifts: $\tfrac{6}{9}$};
+\node[font=\scriptsize, align=center] at (1,-3.05) {off the identity: $\tfrac{8}{9}$\quad agreement averaged over bases: pair ket $1$, each orthogonal direction $\tfrac{1}{4}$};
+\end{tikzpicture}
+\caption{\label{fig:s-outcomes}The nine outcomes of a swap on two $(3,3)$ links, the displacements $X^{a}Z^{b}$ (Lemma~\ref{lem:s-outcomes}): rows by the shift $a$, columns by the phase $b$. Each comes with the chance $1/9$ in every basis. The identity (dark) is the singlet. Together with the two phases (light), it spans the operators that are diagonal in a basis, while the six shifts (white) change the basis. The top row, $3$ of $9$, spans the agreement at a junction, where two measurements, one at a ket end and one at a bra end, meet in one direction. If each measurement's direction belongs to its own way, as in the pairing of a count, they agree in $1/9+2/9$ of the paired ways. These are the singlet in full and, averaged over bases, each of the eight directions orthogonal to it with the chance $1/4$. The $8$ of $9$ outcomes beside the identity are $\kappa$'s nontrivial class. The pseudoscalars fill the same grid: the singlet on the identity, $\pi^{0}$ and $\eta_{8}$ on the phases, and $\pi^{\pm}$, $K^{\pm}$, $K^{0}$, and $\bar{K}^{0}$ on the shifts (\pref{p:pseudoscalars-string-outcomes}{The pseudoscalars as the string's outcomes}, Sec.~\ref{sec:s-hadrons}).}
+\end{figure}

@@ -1,0 +1,33 @@
+sec:s-observables | orders of the monomial groups | (32, 384) | (32, 384) | agrees
+composites-reads-fix | m_p/m_e without the nine ways of the string | 22.7 | 22.66897 | agrees
+composites-reads-fix | the electron with a hub label | 201 | 201 | agrees
+composites-reads-fix | m_mu/m_e then | 23 | 22.95411 | agrees
+composites-reads-fix | m_mu/m_e by 873 and 56 | 243 | 243.0258 | agrees
+certainty-ends | eigenvalues of the partial transpose of the average | [0.017863279, 0.066666667, 0.248803387] | [0.017863279, 0.066666667, 0.248803387] | agrees
+certainty-ends | realigned norm over 17/15 | 1.0000 | 1 | agrees, not found in the passage
+where-cap-sits | mutual information of the five pairs (bits) | 0.85 | 0.8479969 | agrees
+where-cap-sits | bits of a full pair at the in-leg | 1.58 | 1.584963 | agrees
+why-dark-undistillable | least chance of the five on unjoined ends | 0.2 | 0.2 | agrees
+why-dark-undistillable | trace of the state | 1 | 1 | agrees
+why-dark-undistillable | Choi's combination over -1/14 | 1.000 | 1 | agrees, not found in the passage
+where-cap-sits | v with the 16 operators of the pair (GeV) | 49 | 48.59389 | agrees
+where-cap-sits | 1/alpha(0) then | 79 | 79.18656 | agrees
+where-cap-sits | one way on every qubit link | 177 | 176.8503 | agrees
+where-cap-sits | the leg keeps four ways | 191 | 191.4299 | agrees
+where-cap-sits | recorded on a tick alone | 166 | 165.7249 | agrees
+where-cap-sits | the pair's place | 207 | 206.587 | agrees
+where-cap-sits | ways if the place is left out | (52, 657, 2538) | (52, 657, 2538) | agrees
+where-cap-sits | m_mu/m_e then | 160 | 159.6335 | agrees
+valence-law-exclusion | 1/alpha(0) with six links | 1.9e6 | 1894386 | agrees
+fermion-loop-causal-order | the constant 6<x(1-x)ln x(1-x)> over -5/3 | 1.0000 | 1 | agrees, not found in the passage
+relays | the electron with a relay at one dock | 73 | 73 | agrees
+relays | an out-leg settled by its leaf | (891, 3537, 20) | (891, 3537, 20) | agrees
+relays | measured at the one bare leg | (195, 927, 945, 3861) | (195, 927, 945, 3861) | agrees
+relays | two legs on one qubit | (63, 891, 3645, 32) | (63, 891, 3645, 32) | agrees
+relays | m_mu/m_e then | 200 | 200.0204 | agrees
+definitions-any-body | measures of the neutral networks | (79, 113, 151) | (79, 113, 151) | agrees
+why-pairs | bits that two copies of a full site share | 1.585 | 1.584963 | agrees
+act-penrose-crossing | 1/alpha(0) | 137.035999190 | 137.036 | agrees
+composites-reads-fix | without the ways that the measurements' outcomes exclude | (873, 3753) | (873, 3753) | agrees
+definitions-any-body | first powers | (67, 963, 3969, 85, 1125, 4455) | (67, 963, 3969, 85, 1125, 4455) | agrees
+32 numbers: 29 agree, 0 with another number of the passage, 3 not found there, 0 not printed there, 0 differ

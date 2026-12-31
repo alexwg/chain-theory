@@ -1,0 +1,34 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  dot/.style={circle, fill=black, inner sep=0pt, minimum size=1.7mm},
+  ar/.style={-{Stealth[length=4.5pt]}, line width=0.7pt, black!45, shorten >=3.2pt, shorten <=3.2pt},
+  long/.style={-{Stealth[length=6.5pt]}, line width=2pt, ctTick, shorten >=3.2pt, shorten <=3.2pt},
+  ax/.style={-{Stealth[length=5pt]}, line width=0.8pt}, card/.style={rounded corners=5pt},
+  hd/.style={font=\small, anchor=base west, inner sep=0pt}, lb/.style={font=\footnotesize, inner sep=0pt}, ln/.style={lb, anchor=base west}]
+\fill[card, ctTick!12] (0,0) rectangle (4.225,-6.0); \fill[card, ctTick!12] (4.375,0) rectangle (8.6,-6.0);
+\begin{scope}[shift={(1.10,-3.62)}]
+\coordinate (p) at (1.05,0); \coordinate (l1) at (0.25,0.80); \coordinate (r1) at (1.85,0.75); \coordinate (m) at (0.95,1.50);
+\coordinate (r2) at (2.50,1.62); \coordinate (l2) at (0.18,2.10); \coordinate (m2) at (1.55,2.32); \coordinate (q) at (1.05,3.18);
+\draw[ar] (p) -- (l1); \draw[ar] (l1) -- (m); \draw[ar] (r1) -- (r2); \draw[ar] (l1) -- (l2); \draw[ar] (r2) -- (m2); \draw[ar] (l2) -- (q); \draw[ar] (m) -- (l2);
+\draw[long] (p) -- (r1); \draw[long] (r1) -- (m); \draw[long] (m) -- (m2); \draw[long] (m2) -- (q);
+\foreach \n in {p,l1,r1,m,r2,l2,m2,q} \node[dot] at (\n) {};
+\node[lb, anchor=west] at (1.25,-0.02) {$p$}; \node[lb, anchor=west] at (1.25,3.22) {$q$};
+\end{scope}
+\draw[ax, black!70] (0.42,-3.62) -- (0.42,-0.62); \node[lb, rotate=90, anchor=south, fill=ctTick!12, inner sep=2pt] at (0.56,-2.1) {order of swaps};
+\node[hd] at (0.2,-4.43) {(a)~\textbf{Proper time}};
+\node[ln] at (0.2,-4.88) {The order is acyclic. The}; \node[ln] at (0.2,-5.26) {longest chain counts the}; \node[ln] at (0.2,-5.64) {proper time from $p$ to $q$.};
+\begin{scope}[shift={(6.49,-2.03)}]
+\fill[ctLight!30] (-1.25,1.25) -- (0,0) -- (1.25,1.25) -- cycle; \fill[ctLight!18] (0,1.25) ellipse (1.25 and 0.23);
+\fill[ctLight!30] (-1.25,-1.25) -- (0,0) -- (1.25,-1.25) arc[start angle=0, end angle=-180, x radius=1.25, y radius=0.23] -- cycle;
+\draw[ctLight, line width=1.4pt] (-1.25,1.25) -- (1.25,-1.25) (-1.25,-1.25) -- (1.25,1.25);
+\draw[ctLight, line width=1pt] (0,1.25) ellipse (1.25 and 0.23); \draw[ctLight, line width=1pt] (-1.25,-1.25) arc[start angle=180, end angle=360, x radius=1.25, y radius=0.23]; \draw[ctLight, line width=0.8pt, densely dashed] (-1.25,-1.25) arc[start angle=180, end angle=0, x radius=1.25, y radius=0.23];
+\draw[ax] (0,-1.62) -- (0,1.78); \node[lb, anchor=west] at (0.12,1.70) {$t=\tfrac{1}{2}\mathrm{tr}\,X$};
+\node[lb, anchor=west] at (0.62,0) {$\det X=0$}; \node[lb, fill=ctLight!30, inner sep=1pt] at (0,0.78) {$\det X>0$};
+\end{scope}
+\node[hd] at (4.575,-4.43) {(b)~\textbf{The interval}};
+\node[ln] at (4.575,-4.88) {$X=t+\vec{x}\cdot\vec{\sigma}$}; \node[ln] at (4.575,-5.26) {$\det X=t^{2}-|\vec{x}|^{2}$}; \node[ln] at (4.575,-5.64) {$X\to AXA^{\dagger}$, $A\in SL(2,\mathbb{C})$};
+\end{tikzpicture}
+\caption{\label{fig:spacetime}Spacetime from records (Sec.~\ref{sec:spacetime}). (a)~The order of the recorded swaps (dots), with a longest chain between two of them (blue). (b)~A qubit's Hermitian operator $X$ taken as an interval. The changes of basis in $SL(2,\mathbb{C})$, the Lorentz group, keep its determinant $t^{2}-|\vec{x}|^{2}$, zero on the light cone (amber) (Sec.~\ref{p:reading-spacetime}).}
+\end{figure}

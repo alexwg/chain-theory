@@ -1,0 +1,92 @@
+ququarts-scaffold | edges of the seed at L=4 | 448 | 448 | agrees
+ququarts-scaffold | tetrahedra round an edge | 5.10 | 5.104299 | agrees
+coherent-vacuum | Page's entropy, 8 qubits of 16 | 7.3 | 7.278665 | agrees
+coherent-vacuum | Page's entropy, 10 of 20 | 9.3 | 9.278653 | agrees
+knitting-dimension | spectral dimension of srs, L=16, t=10 | 3.02 | 3.020486 | agrees | from all 32768 levels, one step for each unit of time
+knitting-dimension | spectral dimension of srs, L=16, t=30 | 3.20 | 3.198814 | agrees | from all 32768 levels, one step for each unit of time
+knitting-dimension | spectral dimension of srs, L=16, t=100 | 3.14 | 3.137962 | agrees | from all 32768 levels, one step for each unit of time
+hierarchy | one factor 1-alpha^3, errors off | 2.5e3 | 2535.779 | agrees
+hierarchy | one photon shuts both measurements, G times | 2.7 | 2.717992 | agrees
+hierarchy | a proton lighter by | 1.5% | 0.01454145 | agrees
+hierarchy | and G times | 7 | 7.334551 | agrees
+hierarchy | G, no factor | 6.673628 | 6.673628 | agrees
+hierarchy | G, one event | 6.673984 | 6.673984 | agrees
+hierarchy | G, one for each | 6.674339 | 6.674339 | agrees
+hierarchy | tie of the two sides, bits | 9e-6 | 8.83582e-06 | agrees
+hierarchy | Lambda larger, parts in 10^4 | 1 | 1.065027 | agrees | with two factors, 2.1
+hierarchy | chance on a short flight | 0.0098 | 0.009800473 | agrees
+hierarchy | more than 35 short flights, % of the turns | 36 | 36.271 | agrees
+hierarchy | 1-36x | 0.74 | 0.7372951 | agrees
+hierarchy | recorded of a proton | 0.890 | 0.8903145 | agrees
+hierarchy | recorded of a pion | 0.918 | 0.9181243 | agrees
+hierarchy | electron if a proton recorded one | 1.11 | 1.109685 | agrees
+hierarchy | electron if a pion recorded one | 1.08 | 1.081876 | agrees
+hierarchy | the proton's R shorter by | 0.12% | 0.00120735 | agrees | the term of the two measurements together, alpha^2(1-alpha)/3 (eq:proton)
+hierarchy | G with that term | 0.24% | 0.002417617 | agrees, not found in the passage
+hierarchy | last photon, the microwave background | 0.99995 | 0.9999484 | agrees
+hierarchy | its error | 8e-5 | 7.666672e-05 | agrees
+hierarchy | last photon, with DESI | 0.99981 | 0.9998112 | agrees | G Lambda = 2.991(38)e-122, the latest fit with DESI
+hierarchy | its error | 5e-5 | 4.635563e-05 | agrees
+hierarchy | a closing, by omega_b | 0.998 | 0.9983128 | agrees
+hierarchy | its error | 0.004 | 0.004225039 | agrees
+hierarchy | turn of an electron, by G | 1.0000000 | 1 | agrees
+hierarchy | its error | 2e-7 | 1.605418e-07 | agrees
+hierarchy | strength at one bit, inverse | 104.6 | 104.6431 | agrees
+hierarchy | ratio asked of QCD | 0.373 | 0.3733379 | agrees
+hierarchy | below it by, of its uncertainties | 1.4 | 1.366015 | agrees
+hierarchy | its error, percent | 2.3 | 2.292818 | agrees
+hierarchy | G by the entropy alone | 0.22% | 0.002205299 | agrees
+hierarchy | sum of (v) at color's scale | 0.9995 | 0.9995473 | agrees
+hierarchy | its error | 0.0004 | 0.0003575703 | agrees
+hierarchy | nothing recorded at R | 0.368 | 0.3678794 | agrees, not found in the passage
+hierarchy | nothing recorded at 2R | 0.364 | 0.3641766 | agrees, not found in the passage
+hierarchy | G by a proton | 3e-7 | 2.966077e-07 | agrees
+hierarchy | a unit of a Delta++ | 0.886 | 0.8863396 | agrees, not found in the passage
+hierarchy | the same with the squares | 1.18 | 1.181786 | agrees
+hierarchy | short flights for a proton | 50.03 | 50.03089 | agrees, not found in the passage
+hierarchy | strength at a proton, inverse | 122 | 122.0051 | agrees
+hierarchy | pairs of a sphere, G times | 12.6 | 12.56637 | agrees, not found in the passage
+hierarchy | a whole wave, G times | 39 | 39.47842 | agrees
+hierarchy | without the 35 | 6e-16 | 6.305117e-16 | agrees
+hierarchy | all 36 states | 2.7 | 2.718282 | agrees
+hierarchy | without the way back | 5e-45 | 4.857075e-45 | agrees
+hierarchy | 15 pairs | 2e-9 | 2.061154e-09 | agrees
+hierarchy | measurements always free, parts in 10^4 | 1.07 | 1.06497 | agrees, not found in the passage
+hierarchy | one qutrit for both, half | 0.53 | 0.5324992 | agrees
+hierarchy | ln(a^-1/2/v) | 37.93 | 37.93259 | agrees
+hierarchy | ln(a^-1/2/m_p) | 43.50 | 43.50252 | agrees
+hierarchy | v/m_p by the counts | 263.91 | 263.9069 | agrees
+hierarchy | ln(v/m_p) by the counts | 5.58 | 5.575596 | agrees
+hierarchy | v/m_p measured | 262.42 | 262.4182 | agrees
+hierarchy | v in bits below the bit | -54.73 | -54.72516 | agrees
+hierarchy | QCD's bits | 62.8 | 62.76087 | agrees
+hierarchy | the counts' bits | 8.0 | 8.043885 | agrees
+hierarchy | path of color less its two parts | 43.5 | 43.5 | agrees
+hierarchy | v/M_a | 3.4e-17 | 3.358046e-17 | agrees
+L sec:gravity | the product without G, ours, 10^-27 | 1.851 | 1.850921 | agrees, not found in the passage
+L sec:gravity | the product, measured, 10^-27 | 1.856 | 1.856329 | agrees, not found in the passage
+L sec:gravity | ours below by, sigma | 0.5 | 0.4916607 | agrees, not found in the passage
+L sec:gravity | ours below by, percent | 0.3% | 0.002913421 | agrees
+hierarchy | 1.843 against the measured, sigma | 1.3 | 1.272727 | agrees
+hierarchy | the same, percent | 0.8% | 0.007539041 | agrees
+hierarchy | alpha_s above the measured, sigma | 1.3 | 1.258217 | agrees
+hierarchy | the same, percent | 0.52% | 0.005202314 | agrees
+hierarchy | where light and color agree | 136.8 | 136.8206 | agrees
+hierarchy | its error | 0.2 | 0.1701389 | agrees
+gravity-threshold-tick | lambda(M_a) that the measured mass needs | -0.0011 | -0.001133956 | agrees
+gravity-threshold-tick | its error | 0.0021 | 0.002098044 | agrees
+hierarchy | G for the ratio 0.345 | 1.18 | 1.171441 | agrees
+hierarchy | G for the ratio 0.379 | 0.97 | 0.9706895 | agrees
+tick-share | G by color | 1.064 | 1.063967 | agrees
+hierarchy | G smaller, a quark's end a quarter stronger | 3.1% | 0.03068419 | agrees
+hierarchy | strength at which color finds the G of light, times ours | 1.6 | 1.558861 | agrees
+vacuum-curvature | condensate, GeV^4 | 1.19e8 | 1.187481e+08 | agrees
+vacuum-curvature | vacuum of the measured Lambda, GeV^4 | 2.55e-47 | 2.547192e-47 | agrees
+vacuum-curvature | its root, meV | 2.25 | 2.246547 | agrees
+vacuum-curvature | excess | 4.7e54 | 4.66192e+54 | agrees
+vacuum-curvature | Lambda, m^-2 | 1.103e-52 | 1.102681e-52 | agrees
+vacuum-curvature | G Lambda | 2.88e-122 | 2.880512e-122 | agrees
+vacuum-curvature | entropy | 3.27e122 | 3.271911e+122 | agrees
+vacuum-curvature | N_t | 4.72e122 | 4.720369e+122 | agrees
+vacuum-curvature | Nariai's areas over the bound | 0.667 | 0.6666667 | agrees
+91 numbers: 81 agree, 0 with another number of the passage, 10 not found there, 0 not printed there, 0 differ

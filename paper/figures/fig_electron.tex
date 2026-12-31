@@ -1,0 +1,52 @@
+\begin{figure}[t]
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}\definecolor{ctColor}{HTML}{D55E00}
+\definecolor{ctWeak}{HTML}{009E73}\definecolor{ctYuk}{HTML}{CC79A7}
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  qd/.style={draw, circle, line width=0.7pt, fill=white, inner sep=0pt, font=\scriptsize},
+  q2/.style={qd, minimum size=3.8mm}, q3/.style={qd, minimum size=4.5mm}, q4/.style={qd, minimum size=5.3mm},
+  dk/.style={q2, fill=black, text=white},
+  l22/.style={ctTick, line width=1.4pt}, l23/.style={ctLight, line width=2.2pt, dash pattern=on 3pt off 1.6pt},
+  l24/.style={ctWeak, line width=2.8pt}, l33/.style={ctColor, line width=3.2pt}, l34/.style={ctYuk, line width=4.2pt},
+  wy/.style={font=\scriptsize, fill=white, text=black, inner sep=0.9pt},
+  pt/.style={font=\footnotesize, anchor=west, inner sep=0pt, align=left},
+  ar/.style={line width=0.75pt},
+  sg/.style={font=\scriptsize, inner sep=0pt}, bt/.style={font=\footnotesize, inner sep=0pt}]
+\begin{scope}[scale=0.86]
+\coordinate (A) at (0,1.25); \coordinate (B) at (-1.1,-0.55); \coordinate (C) at (1.1,-0.55); \coordinate (H) at (0,2.45);
+\coordinate (p) at (-1.4,3.15); \coordinate (q) at (-0.45,3.95); \coordinate (d) at (1.2,3.35); \coordinate (u) at (-2.3,-1.40); \coordinate (v) at (2.3,-1.40);
+\end{scope}
+\draw[l33] (A) -- node[wy] {9} (B); \draw[l33] (B) -- node[wy] {9} (C); \draw[l33] (C) -- node[wy] {9} (A);
+\draw[l34] (A) -- node[wy, fill=none, right=3pt] {12} (H);
+\draw[l24] (H) -- node[wy] {8} (p); \draw[l24] (H) -- node[wy] {8} (q); \draw[l24] (H) -- node[wy] {8} (d);
+\draw[l22] (p) -- node[wy] {4} (q);
+\draw[l23] (B) -- node[wy] {6} (u); \draw[l23] (C) -- node[wy] {6} (v);
+\foreach \n in {A,B,C} \node[q3] (n\n) at (\n) {3};
+\node[q4] (nH) at (H) {4};
+\foreach \n in {p,q,d} \node[q2] (n\n) at (\n) {2};
+\node[dk] (nu) at (u) {2}; \node[dk] (nv) at (v) {2};
+\draw[ar, -{Stealth[length=4.4pt, width=4pt]}] (nu) -- ++(-0.40,-0.31);
+\draw[ar, {Stealth[length=4.4pt, width=4pt]}-] (nv) -- ++(0.40,-0.31);
+\draw[ar, -{Stealth[length=4.4pt, width=4pt]}] (nd) -- ++(0.42,0.32);
+\node[font=\scriptsize\itshape, inner sep=0pt] at ($(A)+(0,-0.36)$) {A};
+\node[font=\scriptsize\itshape, inner sep=0pt] at ($(B)+(0.36,0.20)$) {B};
+\node[font=\scriptsize\itshape, inner sep=0pt] at ($(C)+(-0.36,0.20)$) {C};
+\node[pt] at (1.66,3.02) {\textbf{dark doublet},\\an open end,\\not measured};
+\node[pt] at (0.62,2.02) {\textbf{hub}, a ququart};
+\node[pt] at (1.25,0.55) {\textbf{ring} of three qutrits,\\the core of the body};
+\node[pt, anchor=east, align=right] at (-1.52,3.02) {\textbf{tick}};
+\node[pt, anchor=north] at ($(nu)+(0.10,-0.42)$) {\textbf{dock} $w_{1}$, a ket end};
+\node[pt, anchor=north] at ($(nv)+(-0.10,-0.42)$) {\textbf{dock} $w_{2}$, a bra end};
+\begin{scope}[shift={(-4.1,-2.90)}, x=0.098cm]
+  \foreach \x/\w/\c/\t in {0/9/ctColor/9, 9/9/ctColor/9, 18/9/ctColor/9, 27/12/ctYuk/12, 39/8/ctWeak/8, 47/8/ctWeak/8, 55/8/ctWeak/8, 63/4/ctTick/4} {
+    \fill[\c!55] (\x,0) rectangle ++(\w,0.42); \draw[white, line width=0.8pt] (\x,0) -- ++(0,0.42); \node[sg] at (\x+\w/2,0.21) {\t};}
+  \foreach \x in {71,77} {\draw[ctLight, line width=0.9pt, dash pattern=on 2pt off 1.2pt] (\x+0.25,0.02) rectangle ++(5.5,0.38); \node[sg] at (\x+3,0.21) {6};}
+  \foreach \a/\b/\t in {0/27/ring, 27/39/ring to hub, 39/63/hub to qubits, 71/83/docks} \node[sg, anchor=base] at (\a/2+\b/2,-0.27) {\t};
+  \node[sg, anchor=base] at (65,-0.27) {tick};
+  \draw[line width=0.5pt] (0.3,-0.45) -- (66.7,-0.45) (71.2,-0.45) -- (82.8,-0.45);
+  \node[bt, anchor=north] at (33.5,-0.55) {open: $27+12+24+4=67$ ways};
+  \node[bt, anchor=north] at (77,-0.55) {fixed: $12$};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:electron}The electron. Each link has the color of its type (Fig.~\ref{fig:types}) and is labeled by its number of ways, $d_{1}d_{2}$. Arrows leave ket ends and enter bra ends. The two measurements, at the black qubits, fix the dashed links and leave the others open. Below, the ways are added link by link.}
+\end{figure}

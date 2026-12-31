@@ -1,0 +1,64 @@
+beginning-without-inflation | photons of the Hubble volume | 4.5e87 | 4.467949e+87 | agrees
+beginning-without-inflation | their N^(-1/2) | 1.5e-44 | 1.496049e-44 | agrees
+beginning-without-inflation | the same over ours | 2e-35 | 2.431033e-35 | agrees
+least-flux-beginning | units in the Hubble volume | 1e79 | 9.436124e+78 | agrees
+least-flux-beginning | the excess if each closing drew its sign, over ours | 3e-40 | 3.255391e-40 | agrees
+beginning-without-inflation | exponent of what thins the first network, 3 N_* | 163 | 163.2831 | agrees
+beginning-without-inflation | units if all were u_R d_R d_R | 11.44 | 11.44497 | agrees
+beginning-without-inflation | units if all were QQd_R | 10.46 | 10.46464 | agrees
+beginning-without-inflation | units if all were antileptons | 2.44 | 2.441398 | agrees
+beginning-without-inflation | share left of one kind | 0.95 | 0.9537476 | agrees
+beginning-without-inflation | share left of one kind | 0.87 | 0.8720531 | agrees
+beginning-without-inflation | share left of one kind | 0.20 | 0.2034499 | agrees
+beginning-without-inflation | omega_b if the units on leptons had the other sign | 0.0220 | 0.02196721 | agrees
+beginning-without-inflation | units with an even weight to a network, 18 and 3 | 9.74 | 9.738603 | agrees
+beginning-without-inflation | omega_b of these | 0.0209 | 0.02087174 | agrees
+beginning-without-inflation | f_BL | 0.8756 | 0.8755608 | agrees | the network's, by its three shares
+beginning-without-inflation | units left | 10.51 | 10.50673 | agrees
+relic-closure | scatter of what is left of one horizon's twelve | 0.6 | 0.5657947 | agrees
+relic-closure | horizons for one relic | 6e11 | 5.630176e+11 | agrees
+L sec:baryogenesis | scatter of what is left of twelve units | 0.6 | 0.5657947 | agrees
+L sec:darkmatter | horizons for one relic | 6e11 | 5.630176e+11 | agrees
+condensation-end | e-folds to equilibrium, color | 0.15 | 0.1496518 | agrees
+condensation-end | e-folds to equilibrium, the weak force | 0.3 | 0.3123078 | agrees
+beginning-without-inflation | f_BL if the reactions begin 0.3 e-folds later, more by | 0.0005 | 0.0004907972 | agrees
+beginning-without-inflation | f_BL if the reactions begin 1 e-folds later, more by | 0.003 | 0.003321542 | agrees
+beginning-without-inflation | their error | 0.03 | 0.0312 | agrees
+beginning-without-inflation | units that Planck asks for | 10.456 | 10.45647 | agrees
+beginning-without-inflation | units that the latest data ask for | 10.491 | 10.49134 | agrees
+beginning-without-inflation | error, Planck | 0.070 | 0.0699889 | agrees
+beginning-without-inflation | error, latest | 0.044 | 0.0443263 | agrees
+beginning-without-inflation | e-folds of a matter-like phase that halve the densities | 0.92 | 0.9241962 | agrees
+beginning-without-inflation | quarks alone | 10.95 | 10.9548 | agrees
+beginning-without-inflation | with one multiplet of each of five sterile networks | 9.66 | 9.659413 | agrees
+beginning-without-inflation | leptons alone | 2.44 | 2.441398 | agrees
+beginning-without-inflation | B_f/B_i at L/B = 0 | 0.18 | 0.179712 | agrees | from the rounded share
+beginning-without-inflation | B_f/B_i at L/B = -0.5 | 0.21 | 0.209664 | agrees | from the rounded share
+beginning-without-inflation | B_f/B_i at L/B = -1 | 0.25 | 0.246272 | agrees | from the rounded share
+beginning-without-inflation | T_*, at 1 times the rate | 1.6e13 | 1.556588e+13 | agrees
+beginning-without-inflation | T_*, at 6 times the rate | 2.6e12 | 2.594314e+12 | agrees
+beginning-without-inflation | loss of the Higgs quanta's susceptibility, % | 15 | 15.35689 | agrees
+beginning-without-inflation | photons for one electron left | 1e16 | 1.306307e+16 | agrees | about; Lee and Weinberg's equation, pi alpha^2/m^2
+beginning-without-inflation | photons for one nucleon left | 2e18 | 2.637848e+18 | agrees | about; a rate of 1 to 2 over the pion's mass squared
+beginning-without-inflation | electrons in the Hubble volume | 5e71 | 4.467949e+71 | agrees | some
+beginning-without-inflation | the electron over light at last scattering | 7e5 | 738536.5 | agrees
+helium | helium against 0.2458 | -1.8 | -1.761119 | agrees
+helium | the same, % | -0.93 | -0.9314298 | agrees
+helium | helium against 0.2448 | -0.4 | -0.3907438 | agrees
+helium | the same, % | -0.53 | -0.526738 | agrees
+helium | against 0.2402(40), in errors | 0.8 | 0.8276364 | agrees
+deuterium-lithium | eta | 6.15 | 6.153966 | agrees
+deuterium-lithium | D/H, the first network here | 2.45 | 2.45245 | agrees
+deuterium-lithium | Li/H, the first | 4.94 | 4.93741 | agrees
+deuterium-lithium | D/H, the second | 2.41 | 2.408661 | agrees
+deuterium-lithium | Li/H, the second | 5.45 | 5.445177 | agrees
+deuterium-lithium | D/H, the first group's latest | 2.45 | 2.454035 | agrees
+deuterium-lithium | share of the neutron's lifetime in deuterium, % | 0.8 | 0.7604017 | agrees
+deuterium-lithium | D/H with the measured lifetime, the first | 2.47 | 2.471242 | agrees
+deuterium-lithium | the second | 2.43 | 2.427117 | agrees
+deuterium-lithium | errors of eta and the lifetime, deuterium | 0.02 | 0.01968698 | agrees
+deuterium-lithium | the mean of the two | 2.416 | 2.41629 | agrees
+deuterium-lithium | its error, with our share | 0.039 | 0.03870734 | agrees
+deuterium-lithium | the same with common errors | 0.048 | 0.04825969 | agrees
+deuterium-lithium | the same, lithium | 0.05 | 0.04746803 | agrees
+63 numbers: 63 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

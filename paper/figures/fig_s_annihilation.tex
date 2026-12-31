@@ -1,0 +1,42 @@
+\begin{figure}[t]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[every node/.style={font=\footnotesize},
+  s/.style={draw, circle, line width=0.6pt, inner sep=0pt, font=\scriptsize, fill=white},
+  d2/.style={s, minimum size=3.4mm}, d3/.style={s, minimum size=4.3mm}, d4/.style={s, minimum size=5.4mm}, dkk/.style={d2, fill=black, text=white},
+  oend/.style={d2, draw=black!55, dash pattern=on 1.3pt off 1pt},
+  tk/.style={ctTick, line width=1.1pt}, l/.style={line width=0.8pt}, dk/.style={black!38, line width=2.2pt}, dh/.style={black!38, line width=3.2pt}, dl/.style={black!38, line width=1.7pt},
+  ph/.style={ctLight, line width=2pt}, cpt/.style={anchor=base, align=center}, pan/.style={anchor=base west}, mv/.style={-{Stealth[length=5.5pt, width=5pt]}, line width=0.9pt}]
+\newcommand{\side}[2]{
+  \begin{scope}[xscale=#2]
+  \node[d2] (#1h) at (3.55,0) {2}; \node[oend] (#1o) at (4.05,0) {}; \node[dkk] (#1u) at (1.1,0.62) {2}; \node[dkk] (#1v) at (1.1,-0.62) {2}; \node[d3] (#1A) at (2.2,0) {3};
+  \node[d3] (#1C) at (1.68,0.4) {3}; \node[d3] (#1B) at (1.68,-0.4) {3}; \node[d4] (#1H) at (2.9,0) {4}; \node[d2] (#1x) at (2.58,0.64) {2}; \node[d2] (#1y) at (3.22,0.64) {2};
+  \end{scope}
+  \draw[l] (#1h) -- (#1o); \draw[dk] (#1A) -- (#1B) -- (#1C) -- (#1A); \draw[l] (#1C) -- (#1u) (#1B) -- (#1v);
+  \draw[dh] (#1A) -- (#1H); \draw[dl] (#1H) -- (#1h) (#1H) -- (#1x) (#1H) -- (#1y); \draw[tk] (#1x) -- (#1y);}
+\newcommand{\qline}[4]{
+  \begin{scope}[xscale=#2, yscale=#3]
+  \node[d2] (#1q#4) at (0.78,1.24) {2}; \node[d3] (#1z#4) at (0.42,1.85) {3}; \node[oend] (#1c#4) at (0.85,2.35) {};
+  \end{scope} \draw[dk] (#1z#4) -- (#1c#4);}
+\newcommand{\bound}{\side{e}{-1}\side{f}{1}\qline{e}{-1}{1}{1}\qline{f}{1}{1}{1}\qline{e}{-1}{-1}{2}\qline{f}{1}{-1}{2}
+  \draw[dk] (ez1) -- (fz1) (ez2) -- (fz2); \draw[l] (eq1) -- (ez1) (eq2) -- (ez2); \draw[tk] (fu) -- (fq1) (fv) -- (fq2); \node[cpt] at (-2.75,-1.0) {$e^{-}$}; \node[cpt] at (2.75,-1.0) {$e^{+}$};}
+\newcommand{\before}[2]{\draw[tk] (e#2) -- (eq#1); \draw[l] (fz#1) -- (fq#1);}
+\newcommand{\after}[2]{\draw[ph] (eq#1) -- (fz#1); \draw[tk] (e#2) -- (fq#1);}
+\begin{scope}
+\node[pan] at (-4.3,2.2) {(a)}; \bound\before{1}{u}\before{2}{v} \node[cpt] at (0,-3.05) {bound};
+\end{scope}
+\begin{scope}[shift={(8.9,0)}]
+\node[pan] at (-4.3,2.2) {(b)}; \bound\after{1}{u}\before{2}{v} \node at (-0.05,2.42) {$\gamma_{1}$}; \node[cpt] at (0,-3.05) {after the first exchange};
+\end{scope}
+\begin{scope}[shift={(0,-6)}]
+\node[pan] at (-4.3,2.2) {(c)}; \bound\after{1}{u}\after{2}{v} \node at (-0.05,2.42) {$\gamma_{1}$}; \node at (-0.05,-2.42) {$\gamma_{2}$}; \node[cpt] at (0,-3.05) {after the second};
+\end{scope}
+\begin{scope}[shift={(8.9,-6)}]
+\node[pan] at (-4.3,2.2) {(d)}; \side{e}{-1}\side{f}{1} \node[d2] (r1) at (0.78,1.24) {2}; \node[d2] (r2) at (0.78,-1.24) {2}; \draw[tk] (eu) -- (r1) -- (fu) (ev) -- (r2) -- (fv);
+\node[d2] (a) at (-0.4,2.2) {2}; \node[d3] (b) at (0.4,2.2) {3}; \draw[ph] (a) -- (b); \draw[mv] (0.8,2.2) -- (1.5,2.2); \node at (-0.85,2.2) {$\gamma_{1}$};
+\node[d2] (c) at (-0.4,-2.2) {2}; \node[d3] (d) at (0.4,-2.2) {3}; \draw[ph] (c) -- (d); \draw[mv] (-0.8,-2.2) -- (-1.5,-2.2); \node at (0.9,-2.2) {$\gamma_{2}$};
+\node[cpt] at (0,-3.05) {the photons leave a tied pair};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:s-annihilation}Positronium's annihilation link by link, in our model, and, from~(d) to~(a), pair production. (a)~An electron and a positron, joined through the lines at their docks (black). (b),~(c)~Two exchanges, one at each pair of docks, distill the photons (amber). Numbers are the dimensions of the qudits, blue lines ticks, and thick gray lines dark links. Dashed circles are ends outside the bodies.}
+\end{figure}

@@ -1,0 +1,22 @@
+what-ends-allow | sets of up to six ends of four types | 210 | 210 | agrees
+conservation-per-act | swaps on qubits alone and on qutrits alone | 86856 | 86856 | agrees
+flip | flips from member to member, at the weak dock and at the singlet dock | 1121 | 1121 | agrees
+flip | flips in all | 1149 | 1149 | agrees
+acts-squares | swaps that the rank rule leaves | 45424 | 45424 | agrees
+exchanges | electromagnetic swaps | 2160 | 2160 | agrees
+what-exchanges-carry | electromagnetic swaps of the second walk | 12100 | 12100 | agrees
+carriers-carriers | color swaps of the three orbits over 13 | (486, 1152, 648) | (486, 1152, 648) | agrees
+carriers-carriers | those that consume a gluon | (5832, 13824, 7776) | (5832, 13824, 7776) | agrees
+acts-squares | W pairs moved along a (2,3) link, a third of those on a tick | 25460 | 25460 | agrees
+nine-records | outcomes of two like measurements at the qutrit | 136 | 136 | agrees
+nine-records | the same as ways | 136 | 136 | agrees
+nine-records | without the like ones | 120 | 120 | agrees
+nine-records | four ways each | 144 | 144 | agrees
+count-by-slots | even and odd records of a solid edge of 8 | (36, 28) | (36, 28) | agrees
+count-by-slots | of 3 | (6, 3) | (6, 3) | agrees
+count-by-slots | pairs of a dashed edge | 24 | 24 | agrees
+why-whole-r | the sizes | (79, 48, 42, 3) | (79, 48, 42, 3) | agrees
+mat-matchings | orders of the two groups | (32, 384) | (32, 384) | agrees
+under-acts | color swaps that the rings would refuse | (486, 1152, 648) | (486, 1152, 648) | agrees
+contact-census | three generations with a string and without: products of the pieces | (75, 225) | (75, 225) | agrees
+21 numbers: 21 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

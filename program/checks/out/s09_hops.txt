@@ -1,0 +1,54 @@
+massive-sum-continuum-limit | Im m_c at m = 4 and l = 0.07 | 0.20592 | 0.2059175 | agrees
+growing-mode-kernel-profile | the pole with one more hop | 4.06751 | 4.067512 | agrees
+growing-mode-kernel-profile | its imaginary part | 0.00492 | 0.004915592 | agrees
+docks-sprinkling | Re Z of a carrier at m l = 0.3 | 1.13 | 1.130944 | agrees
+docks-sprinkling | Re Z of a carrier at m l = 0.1 | 1.04 | 1.036066 | agrees
+docks-sprinkling | Re Z of a carrier at m l = 0.05 | 1.01 | 1.011732 | agrees
+growing-mode-kernel-profile | Re Z at m l = 0.1 | 1.008 | 1.008023 | agrees
+growing-mode-kernel-profile | Re Z at m l = 0.02 | 1.0003 | 1.000312 | agrees
+growing-mode-kernel-profile | the dock's real shift at m l = 0.1 | 0.633 | 0.6325718 | agrees
+growing-mode-kernel-profile | with the first weight | 2.98 | 2.980051 | agrees
+growing-mode-kernel-profile | the dock's real shift at m l = 0.05 | 0.618 | 0.6181618 | agrees
+growing-mode-kernel-profile | with the first weight | 3.83 | 3.826614 | agrees
+growing-mode-kernel-profile | the dock's real shift at m l = 0.02 | 0.613 | 0.6134689 | agrees
+growing-mode-kernel-profile | with the first weight | 4.92 | 4.924906 | agrees
+growing-mode-kernel-profile | the rate of a carrier, over m^5 l^4 | 0.1875 | 0.1875537 | agrees, not found in the passage
+growing-mode-kernel-profile | of a dock | 0.75 | 0.7510134 | agrees, not found in the passage
+docks-sprinkling | the rate of a dock, over m^3 l^2 | 1.92 | 1.927954 | agrees
+massive-sum-continuum-limit | of a carrier | 0.6124 | 0.6126778 | agrees, not found in the passage
+growing-mode-kernel-profile | no growing mode for a carrier up to | 1.14 | 1.143126 | agrees
+growing-mode-kernel-profile | for a dock up to | 0.34 | 0.3384928 | agrees
+discreteness-lorentz | for a dock up to | 0.34 | 0.3384928 | agrees
+discreteness-lorentz | for a carrier up to | 1.14 | 1.143126 | agrees
+docks-sprinkling | ninety hundredths of the continuum of a carrier below (1/l^2) | 4.3 | 4.32387 | agrees
+docks-sprinkling | of a dock | 2.3 | 2.279293 | agrees
+even-light | bits that the link as it was shares with the link as it comes back | 0.14 | 0.1382379 | agrees
+ring-where-records-lie | bits that the outcomes of two closing swaps share | 1.19 | 1.186872 | agrees
+ring-where-records-lie | pairs that turn the color and are not alike; undone; not commuting | (56, 8, 48) | (56, 8, 48) | agrees
+walk-spins | the lower spin after 2 ticks | 0.25 | 0.25 | agrees
+walk-spins | the higher | 0.75 | 0.75 | agrees
+walk-spins | the lower spin after 3 ticks | 0.333 | 0.3333333 | agrees
+walk-spins | the higher | 0.667 | 0.6666667 | agrees
+walk-spins | the lower spin after 4 ticks | 0.375 | 0.375 | agrees
+walk-spins | the higher | 0.625 | 0.625 | agrees
+walk-spins | the lower spin after 5 ticks | 0.4 | 0.4 | agrees
+walk-spins | the higher | 0.6 | 0.6 | agrees
+number-volume | links per element at N = 1000 | 17.2 | 18.11383 | agrees | by random draws; one draw scatters by 4%
+number-volume | links per element at N = 2000 | 26.8 | 27.87067 | agrees | by random draws; one draw scatters by 4%
+results-map | para-positronium | 7989.62 | 7989.618 | agrees
+results-map | m_p/m_e | 1836.15267344 | 1836.153 | agrees
+results-map | m_mu/m_e | 206.7682849 | 206.7683 | agrees
+results-map | |V_us| | 0.2243 | 0.2243123 | agrees
+results-map | phi_3 | 63.9 | 63.85664 | agrees
+results-map | delta | 264 | 264.4869 | agrees
+results-map | 1/alpha(0) | 137.035999190 | 137.036 | agrees
+results-map | sin^2 theta_W(M_Z) | 0.23127 | 0.2312703 | agrees
+one-orientation | sin 2 phi_1 | 0.726 | 0.7264473 | agrees
+whole-numbers | Table: 1/alpha(0) | 137.0360 | 137.036 | agrees
+thirty | sin^2 theta_W(M_Z) if a closed qubit responded as in a bath, 0.208 | 0.237 | 0.2373461 | agrees
+closure-dressing | the same | 0.237 | 0.2373461 | agrees
+one-rule-principles | sin^2 theta_W(M_Z) with three to two | 0.226 | 0.226012 | agrees
+closure-dressing | the singlet weight in a bath | 0.68 | 0.6791308 | agrees
+closure-dressing | the response there | 0.208 | 0.2082544 | agrees
+closure-dressing | the response of the closed one | 0.271 | 0.2705053 | agrees
+53 numbers: 50 agree, 0 with another number of the passage, 3 not found there, 0 not printed there, 0 differ

@@ -1,0 +1,94 @@
+acts-curvature-formed-later | curvature on a tick at a Bohr radius from an electron | 6.61e-96 | 6.612796e-96 | agrees
+acts-curvature-formed-later | the same at Gravity Probe B | 1.85e-92 | 1.851185e-92 | agrees
+history-acts-spin-foam | gamma = ln2/(pi sqrt3) | 0.1274 | 0.127384 | agrees, not found in the passage
+area-law-field-equation | one quantum in the mode, more bits shared | 0.92 | 0.9182958 | agrees
+area-law-field-equation | rubidium in two places, difference, bits | 1.0e18 | 1.004099e+18 | agrees
+boundary-centre-record | rubidium at half a meter, bits | 2e18 | 2.008198e+18 | agrees
+area-law-field-equation | G at fixed radius | 0.6 | 0.6 | agrees
+area-law-field-equation | induced term of one scalar, sharp cutoff | 0.010 | 0.009567169 | agrees
+area-law-field-equation | links severed for each unit of area, c | 2.727 | 2.726588 | agrees
+area-law-field-equation | density of the records | 0.1345 | 0.134512 | agrees
+area-law-field-equation | pairs in a square meter | 1.4e69 | 1.380686e+69 | agrees
+area-law-field-equation | their spread, 10^35 | 1e35 | 1.08332e+35 | agrees
+size | mean square of a link's interval, over a bit | 2.35 | 2.352574 | agrees
+size | G with the spacing | 0.39 | 0.3902313 | agrees
+size | G with a link's interval | 0.45 | 0.4522706 | agrees
+size | G with one link to a volume | 1.14 | 1.14297 | agrees
+size | G with the area 4 pi T | 13.4 | 13.37062 | agrees
+size | G with the strip (its ratio as printed) | 0.60 | 0.5955208 | agrees
+size | G with the area that a closed line winds round | 1.11 | 1.114218 | agrees
+size | G with 1/4pi of a chain in the cube | 13.4 | 13.37062 | agrees
+size | G with a sphere's radius for a swap | 13.4 | 13.37062 | agrees
+size | G with two bits | 0.53 | 0.532 | agrees
+area-law-field-equation | G with the molecules' count | 6.1 | 6.143007 | agrees
+tick-share | G by color, errors of the measurement | 2910 | 2905.789 | agrees
+size | neutrinos' step at 4 pi swaps | 3.5 | 3.544908 | agrees
+size | bits to a swap by the data | 0.996 | 0.9962617 | agrees
+size | chains in a cube at most | 0.27 | 0.2721655 | agrees
+size | 1/e | 0.37 | 0.3678794 | agrees
+size | 1/alpha for two passes | 68.5 | 68.518 | agrees
+size | links sqrt3 long | 0.87 | 0.8660254 | agrees
+size | ends sqrt3 apart | 0.58 | 0.5773503 | agrees
+any-matter | surprisal of one lump, nats | 1.8 | 1.772454 | agrees
+any-matter | surprisal of two lumps | 12.6 | 12.56637 | agrees
+any-matter | rate on cells, xi=5.5 | 0.9979 | 0.9979378 | agrees
+any-matter | rate on cells, xi=10.5 | 0.9994 | 0.9994334 | agrees
+any-matter | rate on cells, xi=20.5 | 0.99985 | 0.9998513 | agrees
+count-chance | ties that end after one link | 0.941 | 0.9408622 | agrees | the range of one link
+count-chance | uneven ways after a passage of light | 545 | 545.144 | agrees
+count-chance | share at a TeV | 1e-32 | 1.860094e-32 | agrees
+count-chance | bits shared by a mode | 2.16 | 2.163408 | agrees
+count-chance | pairs that it severs | 0.67 | 0.6666667 | agrees
+count-chance | one link of rank three | 1.585 | 1.584963 | agrees
+count-chance | two patches | 3.170 | 3.169925 | agrees
+count-chance | split of nine | 2.6667 | 2.666667 | agrees
+count-chance | G with the pattern counted, h = 1.55 | 0.4 | 0.3921569 | agrees
+count-chance | relic paid by the plasma | 0.992 | 0.9919144 | agrees
+count-chance | once in | 535 | 535.4917 | agrees
+count-chance | G m_e^2 at least | 1.7518e-45 | 1.75182e-45 | agrees
+count-chance | G Lambda at least | 2.840e-122 | 2.840139e-122 | agrees
+count-chance | k by the splittings | 1.001 | 1.001342 | agrees
+count-chance | k by the measured G | 0.99999 | 0.9999854 | agrees
+count-chance | pairs that an electron takes | 3.9e39 | 3.89933e+39 | agrees
+count-chance | bits at 1/m | 9.1 | 9.06472 | agrees
+count-chance | bits of a passage | 7.1 | 7.098411 | agrees
+count-chance | light finds nothing in a proton | 0.110 | 0.1096855 | agrees
+falling | where rays meet behind the Earth, ly | 0.24 | 0.2418429 | agrees
+falling | behind the Sun, AU | 550 | 547.7575 | agrees
+falling | shear, share of the loss after a second | 7e-8 | 6.5514e-08 | agrees
+falling | cells that a proton takes in a bit time | 3e-19 | 2.899951e-19 | agrees
+falling | its first whole cell, s | 2e-34 | 1.667009e-34 | agrees
+flows | a cell splits inside the Earth, s | 190 | 189.8476 | agrees
+flows | just outside, s | 380 | 379.6952 | agrees
+tick-share | a relic's entropy | 30.23 | 30.23463 | agrees, not found in the passage
+tick-share | dark matter if closings take ticks alone, share 0.33 | 3.4 | 3.44774 | agrees
+tick-share | dark matter if closings take ticks alone, share 0.60 | 1.8 | 1.776722 | agrees
+tick-share | share of spokes on two qubits | 0.667 | 0.6666667 | agrees
+tick-share | on four | 0.4 | 0.4 | agrees
+size | a radian for a cycle, power of ten | 100 | 100.0841 | agrees
+size | a wave to each e-fold of area, power of ten | 63 | 63.16613 | agrees
+size | bits of the horizon of the end | 1.6e14 | 1.621491e+14 | agrees
+size | bits of a relic's sphere | 7e12 | 7.002689e+12 | agrees
+size | nothing found at the final horizon, power of ten | -125 | -124.8169 | agrees
+size | one outcome more | 136.036 | 136.036 | agrees
+size | mean of the neutral networks' counts, masses | 2.55 | 2.550457 | agrees
+size | the most | 4.81 | 4.813767 | agrees
+size | weak angle with two ends | 0.205 | 0.2048694 | agrees
+size | neutrinos' scale with a step of a recorded length, meV | 34 | 33.91535 | agrees | 4/pi: a square step severs so many of straight ones
+size | quarks at half the strength of the slot | 36% | 0.36079 | agrees
+lineups-spin-connection | Einstein and Cartan, neutrons, g/cm^3 | 6.48e54 | 6.478518e+54 | agrees
+lineups-spin-connection | electrons | 1.9e48 | 1.916292e+48 | agrees
+lineups-spin-connection | at nuclear density | 3.6e-41 | 3.550195e-41 | agrees | 2.3e14 g/cm^3
+quantum-corrections | wavelength of the lightest neutrino, mm | 0.39 | 0.3881843 | agrees
+quantum-corrections | of the next, um | 23 | 22.67957 | agrees
+quantum-corrections | at a meter, of Newton's | 2e-71 | 2.217372e-71 | agrees
+superposed-masses | pull toward the mean, m/s^2 | 5.3e-18 | 5.33944e-18 | agrees
+coherent-carrier | field energy that falls at a jump, eV | 1.4e-14 | 1.416903e-14 | agrees | balls of diamond
+coherent-carrier | horizon of a closing today, m | 1.5 | 1.49964 | agrees
+kept-for-sure | photons for one in N_t^4, one bit each | 1.6e3 | 1630.138 | agrees
+kept-for-sure | time for them, a square centimeter, s | 4e-16 | 4.262212e-16 | agrees
+kept-for-sure | 1/N_t | 2e-123 | 2.088786e-123 | agrees
+kept-for-sure | one in N_t for each | 0.39 | 0.3934693 | agrees
+kept-for-sure | photons at a hundredth of a kelvin in an hour | 1e13 | 3.28428e+13 | agrees
+coherent-carrier | strain of a kilogram at a meter | 1e-27 | 1.485232e-27 | agrees
+93 numbers: 91 agree, 0 with another number of the passage, 2 not found there, 0 not printed there, 0 differ

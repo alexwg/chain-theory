@@ -1,0 +1,10 @@
+agreement | the measured alpha_s(M_Z), 0.1185(5), lets 1/alpha_s(M_a) move, least | 0.009 | 0.008649248 | agrees | from our own 0.1191, which the measured G gives too; -0.019 to 0.111 belongs to a tie at 0.1186
+agreement | most | +0.076 | 0.07628143 | agrees | the same
+record-principle-proofs | MS-bar at M_a exp(-1/2): alpha_s against 0.1185(5), errors | -19 | -19.12818 | agrees | from the measured couplings and G, 0.1186; from our own, -18.2
+record-principle-proofs | the same (%) | -8 | -7.908874 | agrees | on the edge of the digit
+no-length-in-count | the ball as one link, alpha_s(M_Z) | 0.112 | 0.111667 | agrees | from our own 0.1191
+reading-premises | the weak angle, for each unit of w_2 - w_Y | 0.0048 | 0.004788288 | agrees
+reading-premises | alpha_s(M_Z), for each unit of w | 0.018 | 0.01794398 | agrees | one loop above 10^16 GeV, the whole running below
+reading-premises | w that the measured alpha_s gives, with this slope | 0.97 | 0.9656416 | agrees
+reading-premises | its error | 0.03 | 0.02730721 | agrees
+9 numbers: 9 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

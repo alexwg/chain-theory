@@ -1,0 +1,128 @@
+tab_alternatives | G, no measurement shut out (1e-11) | 6.673628 | 6.673628 | agrees
+tab_alternatives | G, both measurements at once (1e-11) | 6.673984 | 6.673984 | agrees
+bits-rules | G, no measurement shut out (1e-11) | 6.673628 | 6.673628 | agrees
+bits-rules | G, both measurements at once (1e-11) | 6.673984 | 6.673984 | agrees
+bits-rules | G, ours (1e-11) | 6.674339 | 6.674339 | agrees
+tab_alternatives | G, a measurement shut out by one photon | 4.9e-10 | 4.895328e-10 | agrees
+tab_alternatives | the turn of a proton, over its value | 3e-7 | 2.966077e-07 | agrees
+tab_alternatives | no passages at the docks | 6e-16 | 6.305117e-16 | agrees
+tab_alternatives | 15 | 2e-9 | 2.061154e-09 | agrees
+tab_alternatives | all 36 | 2.7 | 2.718282 | agrees
+tab_alternatives | no way back | 5e-45 | 4.856558e-45 | agrees
+tab_alternatives | a path from one pair of a sphere | 12.6 | 12.56637 | agrees
+tab_alternatives | out to a whole wave | 39 | 39.47842 | agrees
+tab_alternatives | price | 2.32 | 2.321928 | agrees
+tab_alternatives | sin^2 with no response | 0.258 | 0.2575684 | agrees
+questions-of-formula | sin^2 with no response | 0.258 | 0.2575684 | agrees
+questions-of-formula | sin^2 with no response | 0.258 | 0.2575684 | agrees
+bits-rules | sin^2 with no response | 0.258 | 0.2575684 | agrees
+tab_alternatives | sin^2 with a charge's response | 0.28 | 0.2838759 | agrees
+bits-rules | sin^2 with a charge's response | 0.28 | 0.2838759 | agrees
+tab_alternatives | the neutrinos' scale then, % | 4 | 3.97835 | agrees | by 2 sin^2(M_a) alone, without the running, 6.9
+tab_alternatives | with a charge's response, % | 8 | 8.166742 | agrees | by 2 sin^2(M_a) alone 13.8
+stiffness-ways | the neutrinos' scale with a charge's response, % | 8 | 8.166742 | agrees
+neutrinos-scale-dressing | the scale with no dressing anywhere, % | 4 | 3.97835 | agrees
+tab_alternatives | the unmeasured step (M_a) | 1.07 | 1.069 | agrees
+questions-of-formula | sin^2, ours | 0.23127 | 0.2312703 | agrees
+questions-of-formula | counts of an unmeasured link | 24 | 24 | agrees
+questions-of-formula | one direction of the closed qubit alone | 0.249 | 0.2488024 | agrees
+input-budget | v with the unit 36^3 - 3, % | +0.055 | 0.05495283 | agrees
+input-budget | the same in errors | +2300 | 2255.078 | agrees
+input-budget | v with the unit 36^3 - 15, % | +0.0035 | 0.00348713 | agrees
+input-budget | the same in errors | +143 | 143.1 | agrees
+input-budget | v with the unit 36^3 - 6, % | +0.042 | 0.04208516 | agrees
+input-budget | the same in errors | +1700 | 1727.032 | agrees
+input-budget | v with the unit 36^3 - 64, % | -0.21 | -0.2065271 | agrees
+input-budget | the same in errors | -8500 | -8475.17 | agrees
+input-budget | v with the unit 36^3 - 7, % | +0.038 | 0.03779613 | agrees
+input-budget | the same in errors | +1500 | 1551.025 | agrees
+input-budget | ours, % | -0.0008 | -0.0008010803 | agrees
+input-budget | ours, errors | -33 | -32.87362 | agrees
+input-budget | MS, the loop at (M_a) | 2.66 | 2.656221 | agrees
+bits-rules | bits that the constants hold | 247.2 | 247.19 | agrees
+bits-rules | bits returned of them | 223 | 222.9008 | agrees
+bits-rules | with the proton's mass | 252 | 252.0908 | agrees
+L sec:assumed | bits of the constants not returned | 24 | 24.29917 | agrees
+L sec:assumed | both parts, ours | 36 | 35.93917 | agrees
+L sec:assumed | both parts in the code, the standard theories | 431 | 430.73 | agrees
+L sec:assumed | both parts in the code, ours | 94 | 93.64 | agrees
+description-length | bits of the constants not returned | 24 | 24.29917 | agrees
+description-length | both parts, ours | 36 | 35.93917 | agrees
+description-length | both parts in the code, the standard theories | 431 | 430.73 | agrees
+description-length | both parts in the code, ours | 94 | 93.64 | agrees
+description-length | both parts, shorter by | 234 | 233.9908 | agrees
+description-length | the constants in the code, the standard theories | 408 | 408 | agrees
+description-length | the constants in the code, ours, on the grid from zero | 85 | 85 | agrees
+description-length | the constants in the code | 29 | 29 | agrees
+L sec:assumed | both parts, the ratio | 7.5 | 7.510747 | agrees
+L sec:assumed | both parts in the code, the ratio | 4.6 | 4.59985 | agrees
+description-length | the receiver's largest error, in sigma | below 1 | 0.9431695 | agrees
+description-length | the constants in the code, ours | 82 | 82 | agrees
+description-length | against their first part alone, shorter by | 176 | 176.29 | agrees
+tab_s_inputs | the last column | 284.88 | 284.88 | agrees
+L sec:assumed | the prices of all steps | 285 | 284.88 | agrees
+bits-rules | the prices of all steps | 285 | 284.88 | agrees
+L sec:assumed | what the standard theories state | 22.7 | 22.73 | agrees
+L sec:assumed | their price over ours, about | 20 | 23.18986 | agrees
+bits-rules | 1/alpha without the three commutators | 141.6 | 141.621 | agrees
+bits-rules | m_p/m_e then | 1635 | 1634.814 | agrees
+bits-rules | with the odd products' weight | 138.9 | 138.8715 | agrees | the three odd products of the qubits' letters take the commutators' six ways
+bits-rules | m_p/m_e then | 1802 | 1801.812 | agrees | the same
+bits-rules | ways of the muon | 177 | 176.8503 | agrees
+bits-rules | of the tau | 2787 | 2786.894 | agrees
+bits-rules | one family more (MeV) | 1.1 | 1.07106 | agrees
+bits-rules | three loops with a network each | 4999 | 4999 | agrees
+bits-rules | masses smaller by | 4489 | 4489 | agrees
+bits-rules | the insertion's eight ways | 70 | 70.14062 | agrees
+bits-rules | Lambda larger by | 4489 | 4489 | agrees
+bits-rules | and | 891 | 891 | agrees
+bits-rules | and | 3537 | 3537 | agrees
+bits-rules | |V_us|, no color where the ring is closed | 0.2255 | 0.2255118 | agrees
+bits-rules | |V_us|, the records counted by states, errors low | 62 | 61.74926 | agrees
+counting-by-idea | the up quark of the first generation alone (MeV) | 9.7 | 9.686252 | agrees
+counting-by-idea | ours | 2.9 | 2.898315 | agrees
+bits-rules | chi-squared lower with the published averages | 2.9 | 2.893174 | agrees
+bits-rules | higher with the latest | 0.4 | 0.366212 | agrees
+tab_alternatives | omega_b, one closing in all | 0.0017 | 0.001654023 | agrees
+tab_alternatives | omega_b, both spins at a closing | 0.0217 | 0.02171401 | agrees
+tab_alternatives | omega_b, each bit at every placement | 0.0198 | 0.01984828 | agrees
+tab_alternatives | omega_b, five independent states | 0.0090 | 0.008962776 | agrees
+tab_alternatives | omega_b, six | 0.0109 | 0.010857 | agrees
+tab_alternatives | A_s before the 0.4%, ours | 2.142 | 2.142333 | agrees
+tab_alternatives | A_s, unlike pairs of ways | 2.105 | 2.105062 | agrees
+tab_alternatives | A_s, a source spread through the relic | 2.98 | 2.982549 | agrees
+tab_alternatives | A_s, the relic's own three ticks (1e-5) | 9 | 9.055568 | agrees
+tab_alternatives | A_s, an end where the expansion stops accelerating | 2.116 | 2.116103 | agrees
+tab_alternatives | A_s, an end where light ceases to leave | 2.131 | 2.131122 | agrees
+tab_alternatives | Lambda with unlike pairs alone, % larger | 1.5 | 1.515152 | agrees
+bits-rules | G from color, bits | 2.97 | 2.965784 | agrees
+bits-rules | m_p/m_e, bits | 34.74 | 34.73982 | agrees
+bits-rules | less what lattice QCD gives | 29.19 | 29.19 | agrees
+bits-rules | the strong phase | 1.58 | 1.584963 | agrees
+bits-rules | one alternative more | 0.58 | 0.5849625 | agrees
+reading-nested | BMW at 10 GeV^2 | 865.0 | 865.0178 | agrees
+reading-nested | the mean | 869.6 | 869.6094 | agrees
+reading-nested | its error | 3.1 | 3.104269 | agrees
+bits-rules | the first above the second, % | 0.8 | 0.7724966 | agrees
+bits-rules | the same, sigma | 1.1 | 1.131121 | agrees
+bits-rules | the step to the mean (1e-5) | -2.1 | -2.09063 | agrees
+bits-rules | the parts add up to | 2785 | 2785 | agrees
+bits-rules | our share | 0.02785 | 0.02784954 | agrees
+bits-rules | above the data, errors | 5.5 | 5.470821 | agrees
+bits-rules | the same, % | 1.0 | 0.9919534 | agrees
+input-budget | sets of kinds | 64 | 64 | agrees
+input-budget | free of anomalies | 20 | 20 | agrees
+cosmology-account | the angle's power of the temperature | 0.32 | 0.3209683 | agrees
+cosmology-account | the date, bits | 9 | 8.843999 | agrees
+L sec:assumed | the ratio with the date and the signs, about | 13 | 13.06898 | agrees
+cosmology-account | the ratio with the date and the signs, about | 13 | 13.06898 | agrees
+cosmology-account | with the signs alone | 21.5 | 21.51345 | agrees
+bits-rules | one sentence for both | 3.32 | 3.321928 | agrees
+bits-rules | the electron's ways | 67 | 67 | agrees
+bits-rules | a muon as often as an electron | 207 | 206.587 | agrees
+bits-rules | six answers | 2.58 | 2.584963 | agrees
+tab_alternatives | light at a slot swap by swap: m_p/m_e off, errors | 8e3 | 7805.379 | agrees
+first-web-uniform | triangles of a random cubic network | 1.33 | 1.333333 | agrees
+first-web-uniform | its distances, 1/ln nu | 2.47 | 2.466303 | agrees
+first-web-uniform | open ends of an even pairing | 3e61 | 3.09434e+61 | agrees
+127 numbers: 127 agree, 0 with another number of the passage, 0 not found there, 0 not printed there, 0 differ

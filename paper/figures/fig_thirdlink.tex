@@ -1,0 +1,24 @@
+\begin{figure}[!tb]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=0.448cm,y=1cm,
+  old/.style={ctTick!55, line width=1pt}, new/.style={ctTick, line width=3pt}, end/.style={circle, draw=ctTick, line width=0.7pt, fill=white, inner sep=0pt, minimum size=1.5mm}, body/.style={circle, fill=black, inner sep=0pt, minimum size=2.6mm},
+  ray/.style={ctLight, line width=1.7pt, -{Stealth[length=5.5pt]}}, off/.style={ray, dash pattern=on 1.5pt off 1.5pt},
+  tt/.style={anchor=base west, inner sep=0pt, font=\footnotesize\bfseries}, tx/.style={anchor=north west, inner sep=0pt, align=left, text width=4.12cm, font=\scriptsize}, ln/.style={font=\footnotesize, inner sep=0pt}, sm/.style={font=\scriptsize, inner sep=0pt}]
+\foreach \y/\n in {0/a,-1.2/b,-2.4/c} {\fill[ctTick!8] (-2.0,\y+0.62) rectangle (5,\y-0.41); \fill[ctTick!20] (5,\y+0.62) rectangle (17.2,\y-0.41); \node[ln, anchor=base west] at (-1.65,\y-0.08) {(\n)};}
+\foreach \y in {-0.495,-1.695} \fill[black!45] (-1.09,\y+0.05) -- (-1.33,\y-0.05) -- (-1.57,\y+0.05) -- cycle;
+\draw[black!75, line width=0.8pt, densely dashed] (5,0.62) -- (5,-2.81); \node[sm, anchor=base west] at (5.25,0.36) {final horizon, at $1/h_{t}$};
+\foreach \y/\n in {0/6,-1.2/10,-2.4/16} \draw[old] (0,\y) -- (\n,\y);
+\foreach \k in {1,4,6,9} \draw[new] (\k,-1.2) -- (\k+1,-1.2);
+\foreach \k in {1,4,7,9,12,15} \draw[new] (\k,-2.4) -- (\k+1,-2.4);
+\foreach \y/\n/\a/\b/\r/\o in {0/6/4/6/4/6, -1.2/10/7/10/3.35/6.65, -2.4/16/11/16/2.28/7.72} {
+  \foreach \k in {1,...,\n} \node[end] at (\k,\y) {};
+  \foreach \k in {0,\a,\b} \node[body] at (\k,\y) {};
+  \draw[ray] (\r,\y+0.26) -- (\r-1.0,\y+0.26);}
+\foreach \y/\o in {0/6.35,-1.2/6.65,-2.4/7.72} \draw[off] (\o,\y+0.26) -- (\o-1.0,\y+0.26);
+\node[sm, anchor=base] at (0,-0.33) {we};
+\node[tt] at (-2.0,-3.24) {Space grows}; \node[tx] at (-2.0,-3.40) {Thick ticks have just joined, all along the line. So each body (black) drifts away, the faster the farther it is.};
+\node[tt] at (7.95,-3.24) {Light}; \node[tx] at (7.95,-3.40) {from nearer than the horizon reaches us, and from farther away, it is carried off (dotted).};
+\end{tikzpicture}
+\caption{\label{fig:thirdlink}Dark energy, link by link: one line of ticks, the qubit pairs of space, at three times, (a) to (c). Not to scale: $1/h_{t}$ is $6\times10^{60}$ sides of a bit (Sec.~\ref{p:reading-thirdlink}).}
+\end{figure}

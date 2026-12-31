@@ -1,0 +1,42 @@
+\begin{figure}[!tb]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  wave/.style={ctLight, line width=1.4pt}, cut/.style={ctTick, line width=1.6pt, line cap=round}, hz/.style={black!75, line width=0.8pt, densely dashed},
+  ax/.style={-{Stealth[length=5pt]}, line width=0.7pt, black!75}, tk/.style={line width=0.7pt, black!75}, dot/.style={circle, fill=black, inner sep=0pt, minimum size=2.2mm},
+  tt/.style={anchor=base west, inner sep=0pt, font=\footnotesize\bfseries}, tx/.style={anchor=north west, inner sep=0pt, align=left, text width=8.6cm, font=\scriptsize}, sm/.style={font=\scriptsize, inner sep=0pt}]
+\fill[ctTick!9] (0,0) rectangle (8.6,-2.65);
+\begin{scope}[shift={(0.55,-1.10)}]
+\fill[ctTick!24] (0.93,0) ++(-7.18:6) arc[start angle=-7.18, end angle=10.56, radius=6] -- (8.05,1.10) -- (8.05,-0.75) -- cycle;
+\draw[hz] (0.93,0) ++(-7.18:6) arc[start angle=-7.18, end angle=10.56, radius=6];
+\foreach \a in {-1.7,1.7,4.9,8.1} \draw[cut] ($(0.93,0)+(\a:5.86)$) -- ($(0.93,0)+(\a:6.14)$);
+\draw[wave] plot[domain=0:3, samples=121, variable=\t] ({0.77*\t},{0.29*sin(360*\t)});
+\draw[wave] plot[domain=0:5, samples=201, variable=\t] ({3.08+0.77*\t},{0.29*sin(360*\t)});
+\draw[wave, -{Stealth[length=5.5pt]}] (6.93,0) -- (7.75,0);
+\node[ctLight, sm] at (2.695,0) {$\cdots$};
+\node[dot] at (0,0) {}; \node[sm, anchor=base] at (0.05,0.50) {charge}; \node[sm, anchor=base east] at (6.62,0.74) {final horizon};
+\foreach \x in {0,1,2,4,5,6,7,8} \node[sm] at (0.77*\x+0.385,-0.58) {$\alpha(0)$};
+\draw[tk] (0,-0.93) -- (2.5,-0.93) (2.89,-0.93) -- (6.93,-0.93); \node[black!75, sm] at (2.695,-0.93) {$\cdots$};
+\foreach \x in {0,...,9} \draw[tk] (0.77*\x,-0.86) -- (0.77*\x,-1.00);
+\node[sm, anchor=base] at (0,-1.32) {$67$}; \node[sm, anchor=base] at (6.93,-1.32) {$67\,e^{1/\alpha(0)}$}; \node[sm, anchor=base] at (3.27,-1.32) {$\sqrt{N}$, one mark to an $e$-fold};
+\end{scope}
+\node[tt] at (0,-3.03) {(a)~The path of the last photon};
+\node[tx] at (0,-3.20) {In each wave, $e$ times the one before, it leaves with the chance $\alpha(0)$.};
+\begin{scope}[shift={(0,-3.75)}]
+\fill[black!5] (0,0) rectangle (8.6,-3.15);
+\begin{scope}[shift={(0.75,-2.55)}]
+\fill[ctLight!16] (0,0) -- (5.2,1.95) -- (5.2,0) -- cycle; \fill[black!13] (0,0) -- (0,1.95) -- (5.2,1.95) -- cycle;
+\draw[ctTick, line width=1.2pt] (5.2,0) -- (5.2,1.95); \draw[tk, densely dotted] (0,1.95) -- (7.4,1.95);
+\draw[ax] (0,0) -- (7.55,0); \draw[ax] (0,0) -- (0,2.4);
+\draw[ctLight, line width=2pt] (0,0) -- (5.2,1.95); \draw[ctLight, line width=2pt, densely dashed] (5.2,1.95) -- (6.32,2.37);
+\node[dot] at (5.2,1.95) {};
+\node[sm, anchor=east] at (-0.12,1.95) {$1$}; \node[sm, anchor=east] at (-0.12,0) {$0$}; \node[sm, rotate=90, anchor=base] at (-0.36,0.98) {chance to cross};
+\node[sm, anchor=base] at (5.2,-0.36) {$1/\alpha(0)$}; \node[sm, anchor=base] at (2.3,-0.36) {length of the path in $e$-folds};
+\node[sm, anchor=north west, align=left] at (0.15,1.80) {perhaps no photon crosses:\\one bit, or many?}; \node[sm, anchor=north west, align=left] at (5.38,1.70) {more than one\\photon's chances};
+\end{scope}
+\node[tt] at (0,-3.53) {(b)~One photon, sure to cross};
+\node[tx] at (0,-3.70) {This sets the length of the path, and so the size of the final horizon.};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:lastphoton}Why the universe has the size that it has (Proposition~\ref{prop:last}). (a)~The path of the photon that measures the final horizon around a charge, on a logarithmic scale. Blue strokes are the $N$ pairs that the horizon cuts. (b)~The chance that the photon crosses, against the length of its path (Sec.~\ref{p:reading-lastphoton}).}
+\end{figure}

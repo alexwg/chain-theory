@@ -1,0 +1,33 @@
+\begin{figure}[!tb]
+\centering
+\definecolor{ctTick}{HTML}{0072B2}\definecolor{ctLight}{HTML}{E69F00}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cut/.style={ctTick, line width=1.5pt, line cap=round}, sph/.style={black!75, line width=0.7pt, dash pattern=on 3.2pt off 2pt},
+  dock/.style={circle, fill=black, inner sep=0pt, minimum size=2mm},
+  ray/.style={ctLight, line width=1.2pt, decorate, decoration={snake, amplitude=1.6pt, segment length=6.5pt, pre length=1pt, post length=1pt}},
+  pan/.style={font=\small, anchor=base west, inner sep=0pt}, ln/.style={font=\footnotesize, inner sep=0pt, align=center}]
+\begin{scope}[shift={(2.0,0)}]
+\node[pan] at (-2.0,1.45) {(a)};
+\draw[sph] (0,0) circle (1.45);
+\foreach \k in {0,...,17} \draw[cut] (10+20*\k:1.31) -- (10+20*\k:1.59);
+\draw[line width=1.2pt] (-0.5,-0.15) -- (0.5,-0.15);
+\draw[ray] (-0.5,-0.15) .. controls (-0.62,0.95) and (0.62,0.95) .. (0.5,-0.15);
+\node[dock] at (-0.5,-0.15) {}; \node[dock] at (0.5,-0.15) {};
+\node[ln, anchor=north] at (0,-0.38) {electron};
+\node[ln, anchor=north] at (0,-1.82) {still held,\\in one of $67^{2}$ ways};
+\end{scope}
+\begin{scope}[shift={(6.35,0)}]
+\node[pan] at (-2.0,1.45) {(b)};
+\draw[sph] (0,0) circle (1.45);
+\foreach \k in {0,...,17} \draw[cut] (10+20*\k:1.31) -- (10+20*\k:1.59);
+\draw[line width=1.2pt] (-0.5,-0.15) -- (0.5,-0.15);
+\draw[ray] (0.5,-0.15) -- (10:1.31);
+\draw[ctLight, line width=2.4pt] (10:1.28) -- (10:1.62);
+\draw[ray, decoration={post length=4pt}, -{Stealth[length=5pt]}] (10:1.62) -- (10:2.25);
+\node[dock] at (-0.5,-0.15) {}; \node[dock] at (0.5,-0.15) {};
+\node[ln, anchor=north] at (0,-0.38) {electron};
+\node[ln, anchor=north] at (0,-1.82) {out,\\at one of the $N$ pairs};
+\end{scope}
+\end{tikzpicture}
+\caption{\label{fig:heldout}Where the electron's last photon can be. (a)~Held, it runs between the electron's two docks, in $67^{2}$ ways. (b)~Out, it crosses one of the $N$ pairs (blue) that a sphere around the electron severs, in $N$ ways. Not to scale (Sec.~\ref{p:reading-closedreads}).}
+\end{figure}
